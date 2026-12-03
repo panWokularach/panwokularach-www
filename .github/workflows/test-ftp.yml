@@ -7,12 +7,11 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Gdzie trafiają pliki
+      - name: Lista domen i folderów
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
         run: |
           sudo apt-get install -y -qq lftp >/dev/null
-          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '--- katalog startowy konta FTP:'; pwd; echo '--- zawartość:'; cls -1 --sort=name; echo '--- folder docelowy (FTP_SERVER_DIR):'; cd \"$FTP_SERVER_DIR\"; pwd; cls -1 | head -20"
+          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== domains/'; cls -1 domains/; echo '=== domains/*/'; cls -1 domains/*/; echo '=== public_html/'; cls -1 public_html/ | head -30" 2>&1 | sed 's/^/| /'
