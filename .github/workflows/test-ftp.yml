@@ -7,11 +7,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Lista domen i folderów
+      - name: Diagnostyka
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          sudo apt-get install -y -qq lftp >/dev/null
-          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== domains/'; cls -1 domains/; echo '=== domains/*/'; cls -1 domains/*/; echo '=== public_html/'; cls -1 public_html/ | head -30" 2>&1 | sed 's/^/| /'
+          sudo apt-get install -y -qq lftp dnsutils >/dev/null
+          {
+          echo "=== DNS"
+          for d in panwokularach.pl www.panwokularach.pl panwokularach.com; do echo "$d -> $(dig +short A $d | tr '\n' ' ')"; done
+          echo "serwer FTP -> $(dig +short A $FTP_SERVER | tr '\n' ' ')"
+          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== ls -la domains/'; ls -la domains/; echo '=== ls -la domains/panwokularach.com/'; ls -la domains/panwokularach.com/; echo '=== ls -la public_html/'; ls -la public_html/; echo '=== index.html'; cat public_html/index.html; echo '=== .htaccess'; cat public_html/.htaccess"
+          } 2>&1 | sed 's/^/| /'
