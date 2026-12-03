@@ -1,0 +1,19 @@
+/* Wspólne style strony panWokularach (z makiety, wersja 3) */
+body { margin: 0; background: #F3EFE6; color: #111; font-family: Archivo, system-ui, sans-serif; }
+a { color: #111; }
+a:hover { color: #FF3B1F; }
+img { max-width: 100%; }
+.w { max-width: 1360px; margin: 0 auto; padding: 0 40px; box-sizing: border-box; }
+.m { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; line-height: 1.5; }
+.a { font-family: Anton, Impact, sans-serif; text-transform: uppercase; font-weight: 400; letter-spacing: .005em; }
+.sec { display: grid; grid-template-columns: 56px minmax(0, 1fr); border-top: 1px solid #111; }
+.num { font-family: 'IBM Plex Mono', monospace; font-size: 12px; padding-top: 18px; border-right: 1px solid #111; }
+.row { display: flex; align-items: center; gap: 20px; padding: 18px 0; border-top: 1px solid #111; text-decoration: none; color: #111; }
+[hidden] { display: none !important; }
+
+@media (max-width: 720px) {
+  .w { padding: 0 20px; }
+  .sec { grid-template-columns: 1fr; }
+  .num { border-right: 0; padding-top: 14px; }
+  .sec > div { padding-left: 0 !important; }
+}

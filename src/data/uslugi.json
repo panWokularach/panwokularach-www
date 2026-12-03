@@ -1,0 +1,1199 @@
+[
+ {
+  "slug": "diagnoza",
+  "no": "1.1",
+  "seg": "b2b",
+  "name": "Diagnoza: czy i jak wejść w online",
+  "lead": "Zanim wydasz pieniądze na platformę, sprawdzam, czy sprzedaż w internecie ma u Ciebie sens i od czego zacząć.",
+  "price": "od 5 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "2–3 tygodnie",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 20 godzin mojej pracy",
+  "quotes": [
+   "„Wiemy, że trzeba, ale nie wiemy, od czego zacząć.”",
+   "„Zarząd pyta, ile to będzie kosztować, a my nie mamy odpowiedzi.”",
+   "„Handlowcy mówią, że nasi klienci nie kupią przez internet.”"
+  ],
+  "P": "Wiesz, że trzeba sprzedawać w internecie, ale nie wiesz, od czego zacząć, ile to kosztuje i czy klienci w ogóle z tego skorzystają.",
+  "W": "Rozmawiam z Tobą, handlowcami i kilkoma klientami. Rozpisuję, jak dziś wygląda zamówienie od telefonu do faktury, i sprawdzam, co da się przenieść do sieci.",
+  "E": "Decyzja „tak, nie albo jeszcze nie” oparta na faktach, z budżetem i planem na 90 dni.",
+  "steps": [
+   {
+    "name": "Rozmowa startowa",
+    "time": "dzień 1",
+    "desc": "Cele, obawy i lista danych do zebrania. Półtorej godziny online albo u Ciebie."
+   },
+   {
+    "name": "Rozmowy w firmie",
+    "time": "tydzień 1",
+    "desc": "Do 5 krótkich rozmów z handlowcami, obsługą klienta i magazynem."
+   },
+   {
+    "name": "Rozmowy z klientami",
+    "time": "tydzień 1–2",
+    "desc": "Do 5 rozmów z Twoimi klientami: jak dziś zamawiają i co by im pomogło."
+   },
+   {
+    "name": "Mapa zamówienia",
+    "time": "tydzień 2",
+    "desc": "Rysuję drogę zamówienia od telefonu do faktury i zaznaczam, gdzie ginie czas i pieniądze."
+   },
+   {
+    "name": "Raport i spotkanie",
+    "time": "tydzień 3",
+    "desc": "Dwie godziny: omawiamy wyniki i podejmujemy decyzję."
+   }
+  ],
+  "deliv": [
+   "Mapa procesu zamówień, od telefonu do faktury",
+   "Lista ryzyk: dystrybutorzy, handlowcy, dane, programy w firmie",
+   "Orientacyjny budżet na start i na utrzymanie",
+   "Plan na pierwsze 90 dni",
+   "Rekomendacja: tak, nie albo jeszcze nie, z uzasadnieniem"
+  ],
+  "incl": [
+   "Do 5 rozmów w firmie i do 5 z klientami",
+   "Raport i dwugodzinne spotkanie",
+   "30 dni na pytania po raporcie"
+  ],
+  "excl": [
+   "Wyboru platformy i wykonawcy (to usługa 1.3)",
+   "Kosztów dojazdu poza Kraków, ustalamy je przed startem"
+  ],
+  "factors": "Cena rośnie z liczbą rozmów, oddziałów i grup klientów, na przykład gdy sprzedajesz i do dystrybutorów, i do klientów końcowych.",
+  "forwho": [
+   "Producenci i hurtownie, którzy przyjmują zamówienia telefonem i mailem",
+   "Zarządy, które muszą zdecydować o budżecie",
+   "Firmy po nieudanej pierwszej próbie"
+  ],
+  "notfor": [
+   "Masz już platformę i wykonawcę. Lepszy będzie audyt (1.5) albo prowadzenie wdrożenia (1.4).",
+   "Szukasz kogoś, kto od razu zbuduje sklep."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Co, jeśli wyjdzie, że to nie ma sensu?",
+    "a": "Dostaniesz to na piśmie, z uzasadnieniem. To też dobra decyzja, bo nie wydasz pieniędzy na platformę, która by nie zarobiła."
+   },
+   {
+    "q": "Czy cena diagnozy przepada, jeśli pójdziemy dalej?",
+    "a": "Nie. Jeśli w ciągu 60 dni zamówisz strategię (1.2) albo projekt funkcjonalny (1.3), odejmuję połowę ceny diagnozy."
+   },
+   {
+    "q": "Ile czasu zajmie to mojemu zespołowi?",
+    "a": "Łącznie około 6–8 godzin: krótkie rozmowy i jedno spotkanie podsumowujące."
+   }
+  ],
+  "next": [
+   "strategia-bez-konfliktu-z-dystrybutorami",
+   "projekt-funkcjonalny-i-wybor-wykonawcy"
+  ],
+  "key": "Diagnoza"
+ },
+ {
+  "slug": "strategia-bez-konfliktu-z-dystrybutorami",
+  "no": "1.2",
+  "seg": "b2b",
+  "name": "Strategia sprzedaży online bez konfliktu z dystrybutorami",
+  "lead": "Ustalam zasady, dzięki którym sklep wzmacnia partnerów i handlowców, zamiast zabierać im klientów.",
+  "price": "od 13 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "4–6 tygodni",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 45 godzin mojej pracy",
+  "quotes": [
+   "„Boimy się, że dystrybutorzy obrażą się na sklep.”",
+   "„Handlowcy będą przeciw, bo stracą premię.”",
+   "„Każdy klient ma inny rabat i nikt nad tym nie panuje.”"
+  ],
+  "P": "Boisz się, że sklep lub platforma odbierze klientów Twoim partnerom i handlowcom. Ten strach potrafi blokować decyzję latami.",
+  "W": "Ustalam, kto co sprzedaje w sieci, jedną politykę cenową dla wszystkich kanałów, nową rolę handlowców i to, co zyskują partnerzy.",
+  "E": "Kanał online, który wzmacnia partnerów, zamiast im szkodzić.",
+  "steps": [
+   {
+    "name": "Warsztat startowy",
+    "time": "dzień 1",
+    "desc": "Cele, kanały sprzedaży i obawy zarządu oraz działu handlowego."
+   },
+   {
+    "name": "Podział klientów",
+    "time": "tydzień 1–2",
+    "desc": "Grupuję klientów według obrotu i sposobu zamawiania. Ustalam, kto zostaje przy handlowcu, a kto może zamawiać sam."
+   },
+   {
+    "name": "Zasady cenowe",
+    "time": "tydzień 2–3",
+    "desc": "Jeden porządek cen i rabatów dla sklepu, partnerów i handlowców."
+   },
+   {
+    "name": "Rola i premie handlowców",
+    "time": "tydzień 3–4",
+    "desc": "Propozycja premii, która nie karze handlowca za zamówienia przez internet."
+   },
+   {
+    "name": "Plan komunikacji",
+    "time": "tydzień 4–5",
+    "desc": "Jak i kiedy powiedzieć o zmianach partnerom i zespołowi."
+   },
+   {
+    "name": "Spotkanie z zarządem",
+    "time": "tydzień 5–6",
+    "desc": "Dwie do trzech godzin: decyzje i plan wdrożenia."
+   }
+  ],
+  "deliv": [
+   "Model kanałów: kto, co, komu i gdzie sprzedaje",
+   "Zasady cen i rabatów dla wszystkich kanałów",
+   "Propozycja premii dla handlowców",
+   "Plan komunikacji do partnerów i zespołu",
+   "Plan wdrożenia na 6–12 miesięcy"
+  ],
+  "incl": [
+   "Warsztat startowy u Ciebie albo online",
+   "Do 4 spotkań roboczych",
+   "Spotkanie z zarządem i 30 dni na pytania"
+  ],
+  "excl": [
+   "Wyboru platformy (to usługa 1.3)",
+   "Przeliczania cenników w systemie, to robi Twój zespół według ustalonych zasad"
+  ],
+  "factors": "Cena zależy od liczby kanałów (sklep, dystrybutorzy, marketplace, eksport), liczby grup cenowych i wielkości działu handlowego.",
+  "forwho": [
+   "Producenci, którzy sprzedają przez dystrybutorów lub dealerów",
+   "Hurtownie z dużym działem handlowym",
+   "Firmy, w których temat sklepu wraca od lat i kończy się na obawach"
+  ],
+  "notfor": [
+   "Firma bez partnerów i handlowców. Wystarczy diagnoza (1.1)."
+  ],
+  "proof": {
+   "big": "80%",
+   "text": "zamówień na platformie B2B w 2 lata. Ponad 250 partnerów i dostawców w jednym systemie.",
+   "who": "Xpartner / LATEX OPONY"
+  },
+  "faq": [
+   {
+    "q": "Czy muszę od razu informować dystrybutorów?",
+    "a": "Nie. Plan komunikacji mówi, kiedy i jak to zrobić. Ustalimy kolejność, na przykład najpierw kilku kluczowych partnerów, potem reszta."
+   },
+   {
+    "q": "Czy zaprojektujesz system premiowy?",
+    "a": "Tak, w formie propozycji: co nagradzamy, z jaką wagą i od jakiego progu. Ostateczne kwoty ustala zarząd."
+   },
+   {
+    "q": "A jeśli handlowcy i tak będą przeciw?",
+    "a": "Dlatego włączam ich od pierwszego tygodnia. Premia, która liczy także zamówienia z internetu, usuwa główny powód oporu."
+   }
+  ],
+  "next": [
+   "projekt-funkcjonalny-i-wybor-wykonawcy",
+   "prowadzenie-wdrozenia"
+  ],
+  "key": "Strategia"
+ },
+ {
+  "slug": "projekt-funkcjonalny-i-wybor-wykonawcy",
+  "no": "1.3",
+  "seg": "b2b",
+  "name": "Projekt funkcjonalny platformy B2B i wybór wykonawcy",
+  "lead": "Spisuję prostym językiem, co platforma ma robić, i pomagam wybrać wykonawcę. Nie biorę prowizji od firm programistycznych.",
+  "price": "od 17 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "7–12 tygodni",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 55–60 godzin mojej pracy",
+  "quotes": [
+   "„Mamy trzy oferty i każda wycenia coś innego.”",
+   "„Wykonawca pyta, czego chcemy, a my nie wiemy, jak to opisać.”",
+   "„Boimy się, że w połowie projektu koszty się podwoją.”"
+  ],
+  "P": "Masz kilka ofert od firm programistycznych i każda wycenia coś innego. Nie wiesz, którą wybrać ani czego brakuje w każdej z nich.",
+  "W": "Spisuję prostym językiem, co platforma ma robić: ceny indywidualne, limity kupieckie, płatności odroczone, połączenie z programem magazynowym. Przygotowuję zapytanie ofertowe, porównuję oferty i pomagam w negocjacjach.",
+  "E": "Wszyscy wyceniają to samo, a Ty wybierasz świadomie i masz mniej niespodzianek w trakcie.",
+  "steps": [
+   {
+    "name": "Warsztaty z zespołem",
+    "time": "tydzień 1–2",
+    "desc": "Sprzedaż, obsługa, magazyn, księgowość, IT. Zbieram, jak ma działać zamówienie."
+   },
+   {
+    "name": "Projekt funkcjonalny",
+    "time": "tydzień 2–6",
+    "desc": "Opis funkcji, ról i ekranów oraz makiety najważniejszych widoków."
+   },
+   {
+    "name": "Zapytanie ofertowe",
+    "time": "tydzień 6–7",
+    "desc": "Jeden dokument dla wszystkich wykonawców, z kryteriami oceny."
+   },
+   {
+    "name": "Zbieranie ofert",
+    "time": "tydzień 7–10",
+    "desc": "Od 4 do 6 wykonawców: pytania, prezentacje, referencje."
+   },
+   {
+    "name": "Porównanie i wybór",
+    "time": "tydzień 10–12",
+    "desc": "Tabela porównawcza, rekomendacja i pomoc w negocjacjach umowy."
+   }
+  ],
+  "deliv": [
+   "Projekt funkcjonalny: co platforma ma robić, dla kogo i w jakiej kolejności",
+   "Makiety najważniejszych ekranów",
+   "Zapytanie ofertowe gotowe do wysłania",
+   "Porównanie ofert z rekomendacją",
+   "Uwagi do umowy: zakres, odbiory, terminy, prawa do kodu"
+  ],
+  "incl": [
+   "Do 6 warsztatów z zespołem",
+   "Kontakt z 4–6 wykonawcami i udział w prezentacjach",
+   "Dwie rundy poprawek projektu"
+  ],
+  "excl": [
+   "Projektu graficznego i programowania",
+   "Opinii prawnej o umowie, to zadanie prawnika"
+  ],
+  "factors": "Cena zależy od liczby połączeń z innymi programami (magazyn, księgowość, kurierzy, marketplace), typów klientów i wersji językowych.",
+  "forwho": [
+   "Firmy przed wyborem wykonawcy platformy B2B",
+   "Firmy, które mają już oferty i chcą je porównać",
+   "Zarządy, które chcą znać pełny koszt przed podpisaniem umowy"
+  ],
+  "notfor": [
+   "Prosty sklep na gotowym abonamencie bez połączeń z innymi programami. Wystarczą konsultacje."
+  ],
+  "proof": {
+   "big": "80%",
+   "text": "zamówień na platformie B2B w 2 lata. Ponad 250 partnerów i dostawców w jednym systemie.",
+   "who": "Xpartner / LATEX OPONY"
+  },
+  "faq": [
+   {
+    "q": "Czy dostajesz prowizję od wykonawcy?",
+    "a": "Nie. Nie mam umów z dostawcami platform ani z firmami programistycznymi. Płacisz tylko mnie."
+   },
+   {
+    "q": "Czy projekt zostaje mój?",
+    "a": "Tak. Możesz go przekazać dowolnemu wykonawcy, także temu, którego wybierzesz beze mnie."
+   },
+   {
+    "q": "Ile kosztuje sama platforma?",
+    "a": "To zależy od rozwiązania: od kilkuset złotych abonamentu miesięcznie do dużych wdrożeń z połączeniami do innych programów. Rozpisałem to w artykule na blogu."
+   }
+  ],
+  "next": [
+   "prowadzenie-wdrozenia",
+   "audyt-platformy-b2b"
+  ],
+  "key": "Projekt"
+ },
+ {
+  "slug": "prowadzenie-wdrozenia",
+  "no": "1.4",
+  "seg": "b2b",
+  "name": "Prowadzenie wdrożenia po Twojej stronie",
+  "lead": "Pilnuję wykonawcy, terminów i budżetu, a Twój zespół robi swoją pracę.",
+  "price": "od 5 900 zł",
+  "unit": "netto miesięcznie",
+  "time": "zwykle 3–9 miesięcy",
+  "fmt": "Abonament, minimum 3 miesiące",
+  "hours": "do 18 godzin w miesiącu",
+  "quotes": [
+   "„Wykonawca mówi, że wszystko idzie dobrze, ale termin już się przesunął.”",
+   "„Nikt u nas nie ma czasu sprawdzać, co dostaliśmy.”",
+   "„Platforma ruszyła, a klienci dalej dzwonią.”"
+  ],
+  "P": "Wykonawca pracuje, ale nikt w firmie nie ma czasu ani wiedzy, żeby go pilnować. Odbiory są na słowo, a terminy się przesuwają.",
+  "W": "Pilnuję harmonogramu i odbiorów, połączenia z programem magazynowym, testów, szkolenia handlowców i startu. Jestem po Twojej stronie, nie wykonawcy.",
+  "E": "Platforma rusza, a klienci zamawiają sami. W LATEX OPONY pomyłki w zamówieniach spadły praktycznie do zera.",
+  "steps": [
+   {
+    "name": "Start",
+    "time": "miesiąc 1",
+    "desc": "Przegląd umowy, harmonogramu i ryzyk. Ustalam rytm spotkań z wykonawcą."
+   },
+   {
+    "name": "Praca w cyklu",
+    "time": "co tydzień",
+    "desc": "Status z wykonawcą, decyzje i lista otwartych spraw."
+   },
+   {
+    "name": "Odbiory i testy",
+    "time": "przed każdym etapem",
+    "desc": "Sprawdzam, czy dostarczono to, co jest w projekcie."
+   },
+   {
+    "name": "Przygotowanie zespołu",
+    "time": "przed startem",
+    "desc": "Szkolenie handlowców i obsługi oraz plan wprowadzenia klientów na platformę."
+   },
+   {
+    "name": "Start i pierwsze tygodnie",
+    "time": "po starcie",
+    "desc": "Pilnuję błędów, pierwszych zamówień i aktywacji kont klientów."
+   }
+  ],
+  "deliv": [
+   "Krótki status co tydzień: co zrobione, co zagrożone, jakie decyzje",
+   "Protokoły odbiorów",
+   "Plan startu i plan awaryjny",
+   "Szkolenie dla handlowców i obsługi",
+   "Raport po pierwszych 30 dniach od startu"
+  ],
+  "incl": [
+   "Do 18 godzin pracy w miesiącu",
+   "Cotygodniowe spotkanie z wykonawcą",
+   "Kontakt mailowy i telefoniczny w dni robocze"
+  ],
+  "excl": [
+   "Programowania i pracy wykonawcy",
+   "Licencji na platformę i programy"
+  ],
+  "factors": "Liczba godzin zależy od wielkości projektu. Duże wdrożenie z wieloma połączeniami wymaga więcej czasu, wtedy cena rośnie proporcjonalnie.",
+  "forwho": [
+   "Firmy w trakcie wdrożenia platformy B2B lub sklepu",
+   "Zarządy, które przyznały budżet, ale nie mają w firmie doświadczenia we wdrożeniach"
+  ],
+  "notfor": [
+   "Nikt po Twojej stronie nie może podejmować decyzji. Wtedy lepiej sprawdzi się interim manager."
+  ],
+  "proof": {
+   "big": "80%",
+   "text": "zamówień na platformie B2B w 2 lata, a pomyłki w zamówieniach praktycznie do zera.",
+   "who": "Xpartner / LATEX OPONY"
+  },
+  "faq": [
+   {
+    "q": "Co, jeśli wykonawca się nie wywiązuje?",
+    "a": "Zgłaszam to od razu, z faktami. Pomagam w rozmowie o terminach i kosztach, a jeśli trzeba, w decyzji o zmianie wykonawcy."
+   },
+   {
+    "q": "Jak długo się wiążemy?",
+    "a": "Minimum 3 miesiące, potem miesiąc wypowiedzenia."
+   },
+   {
+    "q": "Czy przyjeżdżasz do firmy?",
+    "a": "Pracuję głównie zdalnie. Przyjeżdżam na start i przed uruchomieniem platformy. Koszty dojazdu ustalamy z góry."
+   }
+  ],
+  "next": [
+   "audyt-platformy-b2b",
+   "interim-manager"
+  ],
+  "key": "Wdrozenie"
+ },
+ {
+  "slug": "audyt-platformy-b2b",
+  "no": "1.5",
+  "seg": "b2b",
+  "name": "Audyt platformy B2B",
+  "lead": "Sprawdzam, dlaczego klienci dalej dzwonią i piszą maile, zamiast zamawiać na platformie.",
+  "price": "od 7 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "2–4 tygodnie",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 25 godzin mojej pracy",
+  "quotes": [
+   "„Mamy platformę, a klienci dalej dzwonią.”",
+   "„Klient nie widzi swojego rabatu, więc pyta handlowca.”",
+   "„Konta założone, ale prawie nikt się nie loguje.”"
+  ],
+  "P": "Platforma działa, ale klienci dalej wolą telefon i maila. Nie wiesz, czy winna jest platforma, ceny, dane czy ludzie.",
+  "W": "Sprawdzam liczby, przechodzę zamówienie oczami klienta, oceniam opisy produktów, ceny indywidualne i połączenia z innymi programami. Rozmawiam z handlowcami i kilkoma klientami. Audyt robię osobiście.",
+  "E": "Wiesz, dlaczego klienci nie zamawiają sami i co zmienić najpierw.",
+  "steps": [
+   {
+    "name": "Start i dostępy",
+    "time": "tydzień 1",
+    "desc": "Dostęp tylko do odczytu i umowa o poufności."
+   },
+   {
+    "name": "Analiza danych",
+    "time": "tydzień 1–2",
+    "desc": "Logowania, zamówienia, porzucone koszyki. Kto zamawia, a kto nie."
+   },
+   {
+    "name": "Zamówienie oczami klienta",
+    "time": "tydzień 2",
+    "desc": "Rejestracja, ceny, wyszukiwanie, koszyk, płatność i faktura."
+   },
+   {
+    "name": "Rozmowy",
+    "time": "tydzień 2–3",
+    "desc": "Handlowcy, obsługa klienta i 3–5 klientów."
+   },
+   {
+    "name": "Raport i spotkanie",
+    "time": "tydzień 3–4",
+    "desc": "Dwie godziny: kolejność zmian, z Tobą i wykonawcą."
+   }
+  ],
+  "deliv": [
+   "Raport z 10–20 najważniejszymi zmianami według wpływu na wynik",
+   "Przy każdej zmianie: problem, co zrobić, priorytet i nakład pracy",
+   "Lista szybkich poprawek do zrobienia od razu",
+   "Spotkanie z Tobą i wykonawcą"
+  ],
+  "incl": [
+   "Analiza platformy i danych z ostatnich 12 miesięcy",
+   "Do 5 rozmów",
+   "Raport, spotkanie i 30 dni na pytania"
+  ],
+  "excl": [
+   "Wdrożenia poprawek. Możesz je zrobić z wykonawcą albo ze mną (1.4)."
+  ],
+  "factors": "Cena zależy od liczby typów klientów, wersji językowych i połączeń z innymi programami.",
+  "forwho": [
+   "Firmy z działającą platformą B2B, z której klienci mało korzystają",
+   "Firmy przed rozbudową lub zmianą platformy"
+  ],
+  "notfor": [
+   "Firma bez platformy. Zacznij od diagnozy (1.1)."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czy potrzebujesz dostępu do systemów?",
+    "a": "Tak, tylko do odczytu. Niczego nie zmieniam. Podpisujemy umowę o poufności."
+   },
+   {
+    "q": "Co, jeśli znajdziesz coś pilnego?",
+    "a": "Mówię od razu, tego samego dnia, bez czekania na raport."
+   },
+   {
+    "q": "Czy mój zespół zrozumie raport?",
+    "a": "Tak. Piszę bez żargonu, a przy każdej zmianie jest opis, co zrobić."
+   }
+  ],
+  "next": [
+   "prowadzenie-wdrozenia",
+   "projekt-funkcjonalny-i-wybor-wykonawcy"
+  ],
+  "key": "AudytB2B"
+ },
+ {
+  "slug": "audyt-sklepu-internetowego",
+  "no": "2.1",
+  "seg": "shop",
+  "name": "Audyt sklepu internetowego",
+  "lead": "Pokazuję, gdzie uciekają klienci i pieniądze, i co poprawić najpierw.",
+  "price": "od 4 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "2–3 tygodnie",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 18 godzin mojej pracy",
+  "quotes": [
+   "„Reklamy przynoszą zamówienia, ale z każdego zostaje coraz mniej.”",
+   "„Ruch jest, a sprzedaży nie ma.”",
+   "„Agencja mówi, że wszystko działa, a wynik stoi.”"
+  ],
+  "P": "Sklep działa, ale nie wiesz, gdzie uciekają klienci i pieniądze. Każdy wykonawca ma inną teorię.",
+  "W": "Analizuję liczby, miejsca, w których klient odpada, koszt pozyskania zamówienia i to, ile z niego zostaje. Sprawdzam drogę do zakupu, wersję na telefon, opisy produktów, szybkość, pomiar i maile. Audyt robię osobiście.",
+  "E": "Wiesz, co poprawić najpierw, żeby wynik ruszył, i nie przepalasz budżetu.",
+  "steps": [
+   {
+    "name": "Rozmowa startowa",
+    "time": "30–60 minut",
+    "desc": "Cele, liczby i to, co już wiesz o swoim sklepie."
+   },
+   {
+    "name": "Dostępy",
+    "time": "dzień 1–2",
+    "desc": "Tylko do odczytu, z umową o poufności."
+   },
+   {
+    "name": "Analiza",
+    "time": "2–3 tygodnie",
+    "desc": "Kilkanaście obszarów: od koszyka i płatności po widoczność w Google i maile."
+   },
+   {
+    "name": "Raport",
+    "time": "koniec analizy",
+    "desc": "Uporządkowany według priorytetów, a nie setki punktów."
+   },
+   {
+    "name": "Spotkanie",
+    "time": "1,5–2 godziny",
+    "desc": "Z osobą decyzyjną, osobą wdrażającą i agencją, jeśli ją masz."
+   }
+  ],
+  "deliv": [
+   "Raport z 10–20 najważniejszymi zadaniami, reszta w osobnej liście",
+   "Przy każdym zadaniu: problem, działanie, priorytet, szacowany wpływ i nakład pracy",
+   "Pilne błędy zgłaszane od razu, bez czekania na raport",
+   "Spotkanie omówienia"
+  ],
+  "incl": [
+   "Droga do zakupu, koszyk i płatności, wersja na telefon",
+   "Opisy produktów, kategorie, widoczność w Google, szybkość",
+   "Pomiar, reklama, maile, bezpieczeństwo i regulaminy",
+   "30 dni na pytania po raporcie"
+  ],
+  "excl": [
+   "Wdrożenia zmian",
+   "Przeglądu kodu sklepu"
+  ],
+  "factors": "Cena zależy od liczby produktów, wersji językowych i kanałów sprzedaży. Sklep z częścią dla firm to jeden audyt z dwiema częściami.",
+  "forwho": [
+   "Sklepy, w których sprzedaż stoi albo rośnie koszt pozyskania klienta",
+   "Sklepy przed zmianą agencji lub platformy",
+   "Nowi właściciele przejętego sklepu"
+  ],
+  "notfor": [
+   "Sklep przed startem. Lepszy będzie projekt nowego sklepu (2.3).",
+   "Masz jedno pytanie. Wystarczą konsultacje."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czy mogę wdrożyć zmiany sam?",
+    "a": "Tak. Raport jest napisany tak, żeby dało się go zrozumieć bez mnie. Część klientów wdraża sama, część wraca po pomoc."
+   },
+   {
+    "q": "Co, jeśli sklep działa dobrze?",
+    "a": "Wtedy raport kończy się kilkoma drobnymi poprawkami, a problem może leżeć poza sklepem: w ofercie, cenie albo ruchu."
+   },
+   {
+    "q": "Czego potrzebujesz ode mnie?",
+    "a": "Dostępów tylko do odczytu, jednej rozmowy na start i jednej osoby do kontaktu."
+   }
+  ],
+  "next": [
+   "warsztat-szybkich-wygranych",
+   "zewnetrzny-dzial-e-commerce"
+  ],
+  "key": "AudytSklepu"
+ },
+ {
+  "slug": "warsztat-szybkich-wygranych",
+  "no": "2.2",
+  "seg": "shop",
+  "name": "Warsztat szybkich wygranych",
+  "lead": "Trzy spotkania i lista zmian, które wdrożysz w najbliższych tygodniach.",
+  "price": "od 2 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "1–2 tygodnie",
+  "fmt": "Trzy spotkania online",
+  "hours": "ok. 9 godzin mojej pracy",
+  "quotes": [
+   "„Mam krótką listę pytań i mały budżet.”",
+   "„Pełny audyt to na razie za dużo.”",
+   "„Chcę wiedzieć, od czego zacząć w tym miesiącu.”"
+  ],
+  "P": "Masz krótką listę pytań i mały budżet, a pełny audyt to na razie za dużo.",
+  "W": "Trzy spotkania i krótki przegląd najważniejszych miejsc w sklepie: strona główna, kategoria, karta produktu i koszyk.",
+  "E": "Lista szybkich wygranych, które wdrożysz sam albo z obecnym wykonawcą.",
+  "steps": [
+   {
+    "name": "Spotkanie 1",
+    "time": "1,5 godziny",
+    "desc": "Cele, liczby i Twoje pytania."
+   },
+   {
+    "name": "Przegląd sklepu",
+    "time": "2–4 dni",
+    "desc": "Najważniejsze miejsca w sklepie i podstawowe dane."
+   },
+   {
+    "name": "Spotkanie 2",
+    "time": "1,5 godziny",
+    "desc": "Co znalazłem i co poprawić najpierw."
+   },
+   {
+    "name": "Spotkanie 3",
+    "time": "1 godzina, po 2 tygodniach",
+    "desc": "Co się udało i co dalej."
+   }
+  ],
+  "deliv": [
+   "Lista 5–10 szybkich wygranych w kolejności",
+   "Plan zmian na 4–6 tygodni",
+   "Notatki ze spotkań"
+  ],
+  "incl": [
+   "Trzy spotkania online",
+   "Przegląd czterech kluczowych miejsc w sklepie"
+  ],
+  "excl": [
+   "Pełnej analizy danych i raportu (to audyt 2.1)"
+  ],
+  "factors": "Cena jest stała dla jednego sklepu w jednym języku. Każda kolejna wersja językowa podnosi cenę.",
+  "forwho": [
+   "Małe i średnie sklepy",
+   "Właściciele, którzy rozwijają sklep sami albo z jedną agencją"
+  ],
+  "notfor": [
+   "Duży sklep z wieloma kanałami. Lepszy będzie audyt (2.1)."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czy cena warsztatu przepada, jeśli zamówię audyt?",
+    "a": "Nie. Jeśli w ciągu 30 dni zamówisz audyt, odejmuję cenę warsztatu."
+   },
+   {
+    "q": "Czy warsztat mi wystarczy?",
+    "a": "Często tak. Jeśli nie, powiem to wprost na drugim spotkaniu."
+   },
+   {
+    "q": "Czy pracujesz na moich danych?",
+    "a": "Tak, potrzebuję podglądu statystyk sklepu tylko do odczytu."
+   }
+  ],
+  "next": [
+   "audyt-sklepu-internetowego",
+   "konsultacje"
+  ],
+  "key": "Warsztat"
+ },
+ {
+  "slug": "nowy-sklep-lub-zmiana-platformy",
+  "no": "2.3",
+  "seg": "shop",
+  "name": "Nowy sklep lub zmiana platformy",
+  "lead": "Najpierw układam sprzedaż, potem dobieram technologię. Nie sprzedaję platform.",
+  "price": "od 11 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "6–10 tygodni",
+  "fmt": "Projekt, nadzór nad wdrożeniem osobno",
+  "hours": "ok. 38 godzin mojej pracy",
+  "quotes": [
+   "„Każda agencja poleca inną platformę.”",
+   "„Boję się, że po zmianie platformy spadnę w Google.”",
+   "„Wydaliśmy wszystko na nowy sklep. Na reklamę już nie starczyło.”"
+  ],
+  "P": "Chcesz zbudować nowy sklep albo zmienić platformę, ale każda agencja poleca inne rozwiązanie.",
+  "W": "Najpierw układam sprzedaż: komu, co i za ile. Potem piszę projekt funkcjonalny i porównuję oferty. Przy zmianie platformy pilnuję przekierowań, żeby nie stracić ruchu z Google.",
+  "E": "Sklep zbudowany pod Twoją sprzedaż. Feelgood: rok po starcie 25% przychodu firmy z nowego kanału.",
+  "steps": [
+   {
+    "name": "Warsztat",
+    "time": "dzień 1",
+    "desc": "Cele, klienci, oferta i budżet."
+   },
+   {
+    "name": "Plan sprzedaży i budżet",
+    "time": "tydzień 1–3",
+    "desc": "Ile wydać na sklep, a ile na reklamę od pierwszego dnia."
+   },
+   {
+    "name": "Wybór platformy",
+    "time": "tydzień 3–5",
+    "desc": "Porównanie 2–3 opcji z kosztem na 3 lata."
+   },
+   {
+    "name": "Projekt funkcjonalny",
+    "time": "tydzień 4–8",
+    "desc": "Co sklep ma robić i jak, z makietami najważniejszych stron."
+   },
+   {
+    "name": "Wybór wykonawcy",
+    "time": "tydzień 7–10",
+    "desc": "Zapytanie ofertowe, porównanie ofert i rekomendacja."
+   }
+  ],
+  "deliv": [
+   "Plan sprzedaży i budżet na pierwszy rok, razem z reklamą",
+   "Rekomendacja platformy z kosztem na 3 lata",
+   "Projekt funkcjonalny i makiety",
+   "Porównanie ofert wykonawców",
+   "Plan przenosin bez utraty ruchu z Google (przy zmianie platformy)"
+  ],
+  "incl": [
+   "Warsztat i do 4 spotkań roboczych",
+   "Kontakt z 3–5 wykonawcami"
+  ],
+  "excl": [
+   "Projektu graficznego i programowania",
+   "Nadzoru nad wdrożeniem, osobno od 5 900 zł netto miesięcznie"
+  ],
+  "factors": "Cena zależy od liczby produktów, wersji językowych, połączeń (magazyn, księgowość, marketplace) i od tego, czy przenosisz dane ze starego sklepu.",
+  "forwho": [
+   "Firmy, które zaczynają sprzedaż w internecie",
+   "Sklepy, które doszły do granic platformy",
+   "Sklepy łączące sprzedaż do klientów i do firm"
+  ],
+  "notfor": [
+   "Masz już platformę i wykonawcę. Lepszy będzie nadzór nad wdrożeniem."
+  ],
+  "proof": {
+   "big": "25%",
+   "text": "przychodu firmy z nowego kanału online rok po starcie sklepu.",
+   "who": "Feelgood.pl"
+  },
+  "faq": [
+   {
+    "q": "Którą platformę polecasz?",
+    "a": "Tę, która pasuje do Twojej sprzedaży i budżetu na 3 lata. Nie mam umów z dostawcami, więc nie zarabiam na żadnej."
+   },
+   {
+    "q": "Czy stracę pozycje w Google?",
+    "a": "Ryzyko jest zawsze, ale da się je mocno ograniczyć: pełna lista starych adresów i przekierowania przed przełączeniem."
+   },
+   {
+    "q": "Ile trwa całość?",
+    "a": "Projekt 6–10 tygodni. Samo wdrożenie zwykle 3–9 miesięcy, zależnie od połączeń z innymi programami."
+   }
+  ],
+  "next": [
+   "prowadzenie-wdrozenia",
+   "audyt-sklepu-internetowego"
+  ],
+  "key": "NowySklep"
+ },
+ {
+  "slug": "zewnetrzny-dzial-e-commerce",
+  "no": "2.4",
+  "seg": "shop",
+  "name": "Zewnętrzny dział e-commerce",
+  "lead": "Prowadzę sklep razem z Twoim zespołem: ustawiam priorytety, pilnuję agencji i co miesiąc sprawdzam wyniki.",
+  "price": "od 6 900 zł",
+  "unit": "netto miesięcznie",
+  "time": "minimum 3 miesiące",
+  "fmt": "Abonament",
+  "hours": "do 21 godzin w miesiącu",
+  "quotes": [
+   "„Sklep rośnie, a nikt nie pilnuje całości.”",
+   "„Agencja raportuje kliknięcia, a ja chcę wiedzieć, ile zarobiłem.”",
+   "„Rozwijam sklep według pomysłu tygodnia.”"
+  ],
+  "P": "Sklep rośnie, a nie masz kogoś, kto pilnuje całości: oferty, kategorii, agencji i wyników.",
+  "W": "Prowadzę sklep razem z Twoim zespołem: ustawiam priorytety, nadzoruję agencje i co miesiąc sprawdzam wyniki. Ponad 90% mojej pracy to wdrażanie, a nie prezentacje.",
+  "E": "Sklep rozwija się według planu, a nie według pomysłu tygodnia.",
+  "steps": [
+   {
+    "name": "Diagnoza",
+    "time": "pierwsze 2 tygodnie",
+    "desc": "Liczby, zespół, agencje i najważniejsze problemy."
+   },
+   {
+    "name": "Plan na kwartał",
+    "time": "tydzień 3",
+    "desc": "Cele i lista zadań w kolejności."
+   },
+   {
+    "name": "Praca w rytmie",
+    "time": "co 2 tygodnie",
+    "desc": "Zadania, decyzje i nadzór nad agencjami."
+   },
+   {
+    "name": "Przegląd miesięczny",
+    "time": "co miesiąc",
+    "desc": "Wyniki: co działa, co wyłączamy."
+   },
+   {
+    "name": "Ocena",
+    "time": "co kwartał",
+    "desc": "Kontynuacja, zmiana zakresu albo zakończenie."
+   }
+  ],
+  "deliv": [
+   "Plan działań na kwartał",
+   "Miesięczny przegląd w prostych liczbach: sprzedaż, marża, koszt pozyskania klienta",
+   "Rozliczanie agencji i wykonawców",
+   "Dokumentacja i procedury, które zostają po zakończeniu"
+  ],
+  "incl": [
+   "Do 21 godzin pracy w miesiącu",
+   "Spotkanie co 2 tygodnie",
+   "Kontakt w dni robocze"
+  ],
+  "excl": [
+   "Budżetów reklamowych i pracy agencji",
+   "Pracy operacyjnej, na przykład wgrywania produktów"
+  ],
+  "factors": "Cena zależy od liczby kanałów sprzedaży i agencji do nadzoru. Jeśli w firmie nie ma osoby, która wykonuje ustalenia, potrzeba więcej godzin.",
+  "forwho": [
+   "Sklepy, które rosną, a nie mają dyrektora e-commerce",
+   "Właściciele, którzy chcą oddać pilnowanie całości"
+  ],
+  "notfor": [
+   "Potrzebujesz osoby na pełny etat, na miejscu."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Jak długo się wiążemy?",
+    "a": "Minimum 3 miesiące, potem miesiąc wypowiedzenia. Co kwartał oceniamy, czy kontynuować."
+   },
+   {
+    "q": "Czym to się różni od interim managera?",
+    "a": "Tu pracuję razem z Twoim zespołem około 20 godzin w miesiącu. Interim manager przejmuje kierowanie zespołem w ustalonym zakresie, przy większej liczbie godzin."
+   },
+   {
+    "q": "Co zostaje po zakończeniu?",
+    "a": "Dokumentacja, procedury, ustawienia i przeszkolona osoba, jeśli jest komu przekazać tematy."
+   }
+  ],
+  "next": [
+   "interim-manager",
+   "email-marketing-i-marketing-automation"
+  ],
+  "key": "Dzial"
+ },
+ {
+  "slug": "konsultacje",
+  "no": "01",
+  "seg": "both",
+  "name": "Konsultacje godzinowe",
+  "lead": "Jedno pytanie, szybka odpowiedź i decyzja do wdrożenia.",
+  "price": "550 zł",
+  "unit": "netto za godzinę",
+  "time": "1–2 godziny",
+  "fmt": "Online",
+  "hours": "rozmowa i przygotowanie",
+  "quotes": [
+   "„Potrzebuję drugiej opinii przed podpisaniem umowy.”",
+   "„Mam jedną decyzję do podjęcia i chcę ją przegadać.”",
+   "„Agencja proponuje zmiany. Nie wiem, czy mają sens.”"
+  ],
+  "P": "Masz jedno konkretne pytanie i nie potrzebujesz od razu projektu.",
+  "W": "Rozmawiamy online. Przed spotkaniem przesyłasz pytanie i materiały, więc nie tracimy czasu na wstęp.",
+  "E": "Wychodzisz z decyzją i listą kroków, a nie z ogólnikami.",
+  "steps": [
+   {
+    "name": "Pytanie i materiały",
+    "time": "przed spotkaniem",
+    "desc": "Przesyłasz pytanie, liczby, oferty albo linki."
+   },
+   {
+    "name": "Przygotowanie",
+    "time": "do 30 minut",
+    "desc": "Czytam materiały przed rozmową, w cenie."
+   },
+   {
+    "name": "Rozmowa",
+    "time": "1–2 godziny",
+    "desc": "Online, z nagraniem, jeśli chcesz."
+   },
+   {
+    "name": "Notatka",
+    "time": "do 1 dnia roboczego",
+    "desc": "Decyzje i kolejne kroki na piśmie."
+   }
+  ],
+  "deliv": [
+   "Rozmowa z decyzją",
+   "Notatka z ustaleniami i krokami"
+  ],
+  "incl": [
+   "Przygotowanie do 30 minut",
+   "Notatka po rozmowie"
+  ],
+  "excl": [
+   "Analizy dużej ilości danych (to audyt)"
+  ],
+  "factors": "Cena za godzinę jest stała. Przygotowanie do 30 minut i notatka po rozmowie są w cenie.",
+  "forwho": [
+   "Firmy B2B i sklepy z jednym konkretnym pytaniem",
+   "Osoby przed ważną decyzją albo podpisaniem umowy"
+  ],
+  "notfor": [
+   "Potrzebujesz kogoś, kto poprowadzi cały projekt."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Kiedy płacę?",
+    "a": "Przed spotkaniem, przelewem na podstawie faktury."
+   },
+   {
+    "q": "Czy mogę zaprosić swój zespół lub agencję?",
+    "a": "Tak. Cena się nie zmienia."
+   },
+   {
+    "q": "Czy godzina konsultacji liczy się do większego projektu?",
+    "a": "Tak. Jeśli w ciągu 30 dni zamówisz projekt, odejmuję koszt pierwszej konsultacji."
+   }
+  ],
+  "next": [
+   "warsztat-szybkich-wygranych",
+   "diagnoza"
+  ],
+  "key": "Konsultacje"
+ },
+ {
+  "slug": "email-marketing-i-marketing-automation",
+  "no": "02",
+  "seg": "both",
+  "name": "Email marketing i marketing automation",
+  "lead": "Maile, które sprzedają same: powitanie, porzucony koszyk, przypomnienie o kolejnym zamówieniu.",
+  "price": "od 5 500 zł",
+  "unit": "netto miesięcznie",
+  "time": "minimum 3 miesiące",
+  "fmt": "Abonament",
+  "hours": "strategia, wdrożenie, treści i wyniki",
+  "quotes": [
+   "„Mamy bazę klientów, ale nic z nią nie robimy.”",
+   "„Newsletter wychodzi, kiedy ktoś sobie przypomni.”",
+   "„Klient kupił raz i nikt mu nie przypomniał o kolejnym zamówieniu.”"
+  ],
+  "P": "Baza klientów leży i nie sprzedaje. Maile wychodzą od przypadku do przypadku.",
+  "W": "Sprawdzam bazę i narzędzie, układam plan wiadomości, ustawiam automatyczne maile i piszę treści. Co miesiąc sprawdzam wyniki i poprawiam.",
+  "E": "Maile, które pracują codziennie. Pierwszy działający ciąg wiadomości zwykle po 6–8 tygodniach.",
+  "steps": [
+   {
+    "name": "Audyt",
+    "time": "2–3 tygodnie",
+    "desc": "Baza, narzędzie, wysyłki, trafianie do skrzynki, połączenia ze sklepem."
+   },
+   {
+    "name": "Plan wiadomości",
+    "time": "2–3 tygodnie",
+    "desc": "Komunikacja na 6–12 miesięcy: powitanie, porzucony koszyk, kolejne zamówienie, powrót klienta."
+   },
+   {
+    "name": "Wdrożenie",
+    "time": "3–8 tygodni",
+    "desc": "Konfiguracja narzędzia, grupy odbiorców, automatyczne maile, szablony i treści."
+   },
+   {
+    "name": "Start",
+    "time": "pierwsze 90 dni",
+    "desc": "Uruchamiam etapami, mierzę i poprawiam."
+   },
+   {
+    "name": "Rozwój",
+    "time": "od 3. miesiąca",
+    "desc": "Co miesiąc testy, poprawki i raport."
+   }
+  ],
+  "deliv": [
+   "Wyniki audytu z listą priorytetów",
+   "Plan komunikacji na 6–12 miesięcy",
+   "Ustawione grupy odbiorców, automatyczne maile i szablony",
+   "Teksty maili",
+   "Raport co miesiąc",
+   "Szkolenie zespołu i instrukcje"
+  ],
+  "incl": [
+   "Warsztat startowy",
+   "Wybór i konfiguracja narzędzia",
+   "Treści, pomiar i poprawki"
+  ],
+  "excl": [
+   "Abonamentu za narzędzie do wysyłki",
+   "Prac programistycznych na stronie i rozbudowanych połączeń z innymi programami"
+  ],
+  "factors": "Cena zależy od wielkości bazy, liczby grup odbiorców i automatycznych maili. Narzędzie do wysyłki opłacasz bezpośrednio u dostawcy.",
+  "forwho": [
+   "Firmy B2B i sklepy z bazą od około 5 do 50 tysięcy kontaktów",
+   "Firmy, które wysyłają maile bez planu"
+  ],
+  "notfor": [
+   "Firma bez bazy klientów. Najpierw trzeba ją zbudować."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Które narzędzie wybierzesz?",
+    "a": "Dopasowane do bazy i budżetu. Nie biorę prowizji od dostawców."
+   },
+   {
+    "q": "Ile kosztuje samo narzędzie?",
+    "a": "Zależy od wielkości bazy. Na przykład MailerLite ma płatny plan od 55 zł miesięcznie, a GetResponse w wersji dla sklepów 449 zł miesięcznie przy płatności co miesiąc."
+   },
+   {
+    "q": "Kiedy pierwsze efekty?",
+    "a": "Pierwszy działający ciąg wiadomości zwykle po 6–8 tygodniach. Pełny system z kilkunastoma automatycznymi mailami po 4–6 miesiącach."
+   }
+  ],
+  "next": [
+   "zewnetrzny-dzial-e-commerce",
+   "konsultacje"
+  ],
+  "key": "Email"
+ },
+ {
+  "slug": "interim-manager",
+  "no": "03",
+  "seg": "both",
+  "name": "Interim manager",
+  "lead": "Doświadczony dyrektor e-commerce i marketingu w Twojej firmie, bez etatu i bez rekrutacji.",
+  "price": "od 9 900 zł",
+  "unit": "netto miesięcznie",
+  "time": "3–12 miesięcy",
+  "fmt": "Kontrakt miesięczny",
+  "hours": "ok. 32 godziny w miesiącu",
+  "quotes": [
+   "„Dyrektor odszedł, a rekrutacja potrwa pół roku.”",
+   "„Mamy budżet na wdrożenie, ale nikt nie umie go poprowadzić.”",
+   "„Zespół jest, ale nikt nim nie kieruje.”"
+  ],
+  "P": "Potrzebujesz dyrektora e-commerce lub marketingu teraz, a rekrutacja potrwa miesiące.",
+  "W": "Przejmuję kierowanie obszarem w ustalonym zakresie: zespół, agencje, budżet i raporty dla zarządu. Pracuję głównie zdalnie, z wizytami na starcie i przy większych zmianach.",
+  "E": "Obszar działa od pierwszego miesiąca, a po zakończeniu zostają dokumentacja, procedury i przeszkolona osoba.",
+  "steps": [
+   {
+    "name": "Rozmowa",
+    "time": "45–60 minut",
+    "desc": "Bezpłatnie: sytuacja, oczekiwania, zakres."
+   },
+   {
+    "name": "Diagnoza",
+    "time": "1–2 tygodnie",
+    "desc": "Ludzie, procesy, liczby i agencje."
+   },
+   {
+    "name": "Umowa",
+    "time": "po diagnozie",
+    "desc": "Zakres, cele i uprawnienia do decyzji."
+   },
+   {
+    "name": "Pierwsze 30 dni",
+    "time": "miesiąc 1",
+    "desc": "Poznaję organizację i ustalam priorytety."
+   },
+   {
+    "name": "Praca w rytmie",
+    "time": "co 2 tygodnie",
+    "desc": "Podsumowanie dla zarządu i miesięczne spotkanie."
+   },
+   {
+    "name": "Ocena",
+    "time": "co kwartał",
+    "desc": "Kontynuacja, zakończenie albo zmiana modelu."
+   }
+  ],
+  "deliv": [
+   "Plan i cele na kwartał",
+   "Podsumowanie dla zarządu co 2 tygodnie",
+   "Rozliczanie zespołu i agencji",
+   "Dokumentacja i procedury",
+   "Przekazanie obszaru następcy"
+  ],
+  "incl": [
+   "Około 32 godzin pracy w miesiącu",
+   "Spotkania z zespołem i zarządem"
+  ],
+  "excl": [
+   "Rekrutacji następcy (osobna usługa ze stałą ceną)"
+  ],
+  "factors": "Cena zależy od liczby godzin (od 32 do 80 w miesiącu), wielkości zespołu i liczby kanałów sprzedaży.",
+  "forwho": [
+   "Firmy w okresie przejściowym między dyrektorami",
+   "Firmy przed dużym wdrożeniem lub zmianą organizacji"
+  ],
+  "notfor": [
+   "Potrzebujesz kogoś na stałe, na pełny etat, na miejscu."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Interim czy etat?",
+    "a": "Interim, gdy trzeba działać od razu albo rekrutacja potrwa zbyt długo. Etat, gdy obszar jest już poukładany. Często zaczyna się od interim."
+   },
+   {
+    "q": "Komu podlegasz?",
+    "a": "Osobie, która mnie zatrudnia, zwykle właścicielowi albo członkowi zarządu. Budżet i umowy wymagają Twojej zgody."
+   },
+   {
+    "q": "Co zostaje po zakończeniu?",
+    "a": "Dokumentacja, procedury, ustawienia i przeszkolona osoba. Celem jest, żebyś nie potrzebował mnie do utrzymania efektów."
+   }
+  ],
+  "next": [
+   "wsparcie-w-rekrutacji",
+   "zewnetrzny-dzial-e-commerce"
+  ],
+  "key": "Interim"
+ },
+ {
+  "slug": "wsparcie-w-rekrutacji",
+  "no": "04",
+  "seg": "both",
+  "name": "Wsparcie w rekrutacji",
+  "lead": "Pomagam zatrudnić dobrego specjalistę e-commerce lub marketingu, nawet jeśli nie wiesz, jak go ocenić.",
+  "price": "od 7 900 zł",
+  "unit": "netto za stanowisko",
+  "time": "4–6 tygodni",
+  "fmt": "Stała cena, bez procentu od pensji",
+  "hours": "ok. 25 godzin mojej pracy",
+  "quotes": [
+   "„Nie wiem, jak sprawdzić, czy kandydat naprawdę zna się na reklamach.”",
+   "„Zatrudniliśmy już dwie osoby i obie się nie sprawdziły.”",
+   "„Na rozmowie każdy kandydat brzmi świetnie.”"
+  ],
+  "P": "Nie wiesz, jak ocenić specjalistę e-commerce lub marketingu. Na rozmowie każdy brzmi dobrze.",
+  "W": "Opisuję rolę i potrzebne umiejętności, piszę ogłoszenie, oceniam CV, prowadzę rozmowy według stałego scenariusza i sprawdzam zadanie praktyczne.",
+  "E": "Wybierasz na podstawie porównania kandydatów, a nie wrażenia z rozmowy.",
+  "steps": [
+   {
+    "name": "Opis roli",
+    "time": "tydzień 1",
+    "desc": "Czego naprawdę potrzebujesz i za co ta osoba będzie rozliczana."
+   },
+   {
+    "name": "Ogłoszenie",
+    "time": "tydzień 1",
+    "desc": "Treść i kryteria oceny CV."
+   },
+   {
+    "name": "Ocena CV",
+    "time": "tydzień 2–3",
+    "desc": "Krótka lista kandydatów według kryteriów."
+   },
+   {
+    "name": "Rozmowy",
+    "time": "tydzień 3–4",
+    "desc": "Do 6 rozmów według scenariusza z punktacją."
+   },
+   {
+    "name": "Zadanie praktyczne",
+    "time": "tydzień 4–5",
+    "desc": "Drugi etap dla najlepszych kandydatów."
+   },
+   {
+    "name": "Rekomendacja",
+    "time": "tydzień 5–6",
+    "desc": "Raport z porównaniem i rekomendacją."
+   }
+  ],
+  "deliv": [
+   "Opis roli i mapa umiejętności",
+   "Ogłoszenie",
+   "Ocena CV według kryteriów",
+   "Scenariusz rozmowy z punktacją",
+   "Zadanie praktyczne",
+   "Raport z rekomendacją"
+  ],
+  "incl": [
+   "Do 6 rozmów z kandydatami",
+   "Udział w rozmowie finałowej"
+  ],
+  "excl": [
+   "Płatnych ogłoszeń na portalach",
+   "Procentu od pensji"
+  ],
+  "factors": "Cena zależy od poziomu stanowiska i liczby kandydatów do rozmów.",
+  "forwho": [
+   "Firmy, które zatrudniają pierwszą osobę do e-commerce lub marketingu",
+   "Firmy po nieudanej rekrutacji"
+  ],
+  "notfor": [
+   "Rekrutacja wielu osób naraz na proste stanowiska."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czy bierzesz procent od pensji?",
+    "a": "Nie. Cena jest stała za stanowisko."
+   },
+   {
+    "q": "Kto podejmuje decyzję?",
+    "a": "Ty. Ja przygotowuję porównanie kandydatów i rekomendację na piśmie."
+   },
+   {
+    "q": "Czy gwarantujesz, że osoba się sprawdzi?",
+    "a": "Nie. Gwarantuję rzetelną ocenę kandydatów według ustalonych kryteriów."
+   }
+  ],
+  "next": [
+   "interim-manager",
+   "zewnetrzny-dzial-e-commerce"
+  ],
+  "key": "Rekrutacja"
+ }
+]

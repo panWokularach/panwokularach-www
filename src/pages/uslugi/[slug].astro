@@ -1,0 +1,179 @@
+---
+// Podstrona usługi. Treść każdej usługi jest w pliku src/data/uslugi.json.
+import Base from '../../layouts/Base.astro';
+import uslugi from '../../data/uslugi.json';
+
+export function getStaticPaths() {
+  return uslugi.map((u) => ({ params: { slug: u.slug }, props: { u } }));
+}
+
+const { u } = Astro.props;
+const bySlug = Object.fromEntries(uslugi.map((x) => [x.slug, x]));
+
+const SEG = {
+  b2b: { bg: '#1238F0', fg: '#fff', acc: '#1238F0', path: 'Ścieżka 1' },
+  shop: { bg: '#FF3B1F', fg: '#111', acc: '#c42a12', path: 'Ścieżka 2' },
+  both: { bg: '#111', fg: '#F3EFE6', acc: '#111', path: 'Dla obu ścieżek' },
+};
+const g = SEG[u.seg];
+const showB2B = u.seg === 'b2b' || u.seg === 'both';
+const showShop = u.seg === 'shop' || u.seg === 'both';
+const time = u.time.charAt(0).toUpperCase() + u.time.slice(1);
+const pwe = [
+  { n: '01', lab: 'Problem', txt: u.P, c: '#c42a12' },
+  { n: '02', lab: 'Co robię', txt: u.W, c: '#1238F0' },
+  { n: '03', lab: 'Efekt', txt: u.E, c: '#111' },
+];
+const next = u.next.map((s) => bySlug[s]);
+const nextSeg = (x) => SEG[x.seg];
+let n = 7;
+const proofNum = u.proof ? '00' + n++ : null;
+const faqNum = '00' + n++;
+const nextNum = '00' + n;
+const title = `${u.no} ${u.name} | panWokularach`;
+const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
+---
+<Base title={title} description={description}>
+<div class="w">
+<nav class="m" aria-label="Okruszki" style="display:flex;flex-wrap:wrap;gap:8px;padding:14px 0;border-top:1px solid #111;color:#444"><a href="/oferta/">Oferta</a><span>/</span><span>{g.path}</span><span>/</span><span style="color:#111">{u.no} {u.name}</span></nav>
+
+<section class="sec">
+<div class="num">001</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+<div style="flex:1.6 1 560px;display:flex;flex-direction:column;gap:20px;min-width:0">
+<span class="a" style={`font-size:72px;line-height:1;color:${g.acc}`}>{u.no}</span>
+<h1 class="a" style="margin:0;font-size:clamp(48px,5.6vw,84px);line-height:1.08">{u.name}</h1>
+<div style="display:flex;flex-wrap:wrap;gap:6px">
+{showB2B && <span class="m" style="display:inline-block;padding:6px 10px;background:#1238F0;color:#fff">Producenci, dystrybutorzy, firmy B2B</span>}
+{showShop && <span class="m" style="display:inline-block;padding:6px 10px;background:#FF3B1F;color:#111">Sklepy internetowe</span>}
+</div>
+<p style="margin:8px 0 0;font-size:21px;line-height:1.45;max-width:640px">{u.lead}</p>
+</div>
+<aside id="start" style={`flex:1 1 340px;background:${g.bg};color:${g.fg};padding:32px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box`}>
+<span class="m">Cena</span>
+<span class="a" style="font-size:clamp(52px,5vw,72px);line-height:1">{u.price}</span>
+<span class="m">{u.unit}</span>
+<div style="border-top:1px solid currentColor;margin-top:8px;padding-top:16px;display:grid;grid-template-columns:110px 1fr;gap:10px 16px;font-size:16px;line-height:1.4">
+<span class="m">Czas</span><span>{u.time}</span>
+<span class="m">Forma</span><span>{u.fmt}</span>
+<span class="m">Zakres</span><span>{u.hours}</span>
+</div>
+<a href="/#kontakt" style="margin-top:12px;background:#F3EFE6;color:#111;text-decoration:none;padding:16px 22px;font-weight:600;text-align:center;min-height:52px;box-sizing:border-box">Umów 30 minut rozmowy ↗</a>
+<span style="font-size:14px;opacity:.85">Rozmowa jest bezpłatna. Cena netto, do doliczenia VAT.</span>
+</aside>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">002</div>
+<div style="padding:32px 0 40px 32px">
+<p class="m" style="margin:0 0 16px;color:#444">Brzmi znajomo?</p>
+<div style="display:flex;flex-wrap:wrap;column-gap:24px">
+{u.quotes.map((q) => <p style={`margin:0;flex:1 1 280px;font-size:22px;line-height:1.35;font-weight:600;padding:20px 24px 20px 0;border-top:3px solid ${g.acc}`}>{q}</p>)}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">003</div>
+<div style="padding:32px 0 48px 32px">
+<h2 class="a" style="margin:0 0 24px;font-size:clamp(36px,4vw,56px);line-height:1.05">Problem. Co robię. Efekt.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+{pwe.map((p) => (
+<div style="padding:28px;border:1px solid #111;margin:0 -1px -1px 0;display:flex;flex-direction:column;gap:12px"><span class="a" style={`font-size:40px;color:${p.c}`}>{p.n}</span><span class="m">{p.lab}</span><p style="margin:0;font-size:18px;line-height:1.5">{p.txt}</p></div>
+))}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">004</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 280px"><h2 class="a" style="margin:0 0 12px;font-size:clamp(36px,4vw,56px);line-height:1.05">Jak to<br>przebiega</h2><p style="margin:0;font-size:17px;line-height:1.5;max-width:300px;color:#333">{time}. Każdy etap kończy się czymś konkretnym.</p></div>
+<div style="flex:2.2 1 600px;border-top:1px solid #111;min-width:0">
+{u.steps.map((s, i) => (
+<div class="step" style="display:grid;grid-template-columns:56px minmax(0,1fr) 200px;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid #111"><span class="a" style={`font-size:28px;color:${g.acc}`}>{String(i + 1).padStart(2, '0')}</span><div><p style="margin:0 0 4px;font-size:20px;font-weight:700">{s.name}</p><p style="margin:0;line-height:1.5;color:#333">{s.desc}</p></div><span class="m" style="text-align:right">{s.time}</span></div>
+))}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">005</div>
+<div style="padding:32px 0 48px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px">
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">Co dostajesz</h2>
+<ul class="list">{u.deliv.map((x) => <li><span aria-hidden="true">→</span><span>{x}</span></li>)}</ul></div>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">W cenie</h2>
+<ul class="list">{u.incl.map((x) => <li><span aria-hidden="true">+</span><span>{x}</span></li>)}</ul>
+<p class="m" style="margin:24px 0 8px;color:#444">Poza ceną</p>
+<ul class="list" style="color:#444">{u.excl.map((x) => <li><span aria-hidden="true">−</span><span>{x}</span></li>)}</ul></div>
+<div style="background:#E7E2D6;padding:28px;align-self:start"><p class="m" style="margin:0 0 10px">Od czego zależy cena</p><p style="margin:0;font-size:17px;line-height:1.55">{u.factors}</p><p class="a" style="margin:20px 0 0;font-size:40px;line-height:1">{u.price}</p><p class="m" style="margin:6px 0 0">{u.unit}</p></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">006</div>
+<div style="padding:32px 0 48px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px">
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">Dla kogo</h2>
+<ul class="list" style="font-size:18px">{u.forwho.map((x) => <li><span aria-hidden="true">✓</span><span>{x}</span></li>)}</ul></div>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05;color:#555">Kiedy to nie dla Ciebie</h2>
+<ul class="list" style="font-size:18px;color:#333">{u.notfor.map((x) => <li><span aria-hidden="true">×</span><span>{x}</span></li>)}</ul></div>
+</div>
+</section>
+
+{u.proof && (
+<section class="sec">
+<div class="num">{proofNum}</div>
+<div style="padding:32px 0 48px 32px">
+<div style={`background:${g.bg};color:${g.fg};padding:36px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end`}>
+<span class="a" style="font-size:clamp(96px,11vw,160px);line-height:.85">{u.proof.big}</span>
+<div style="flex:1 1 320px"><p style="margin:0 0 12px;font-size:22px;line-height:1.4">{u.proof.text}</p><span class="m">{u.proof.who}</span></div>
+<a href="/realizacje/" style="color:inherit;font-weight:600">Zobacz realizację ↗</a>
+</div>
+</div>
+</section>
+)}
+
+<section class="sec">
+<div class="num">{faqNum}</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px">
+<h2 class="a" style="margin:0;flex:1 1 280px;font-size:clamp(40px,4.6vw,64px);line-height:.95">Pytania</h2>
+<div style="flex:2 1 560px;border-top:1px solid #111">
+{u.faq.map((f, i) => (
+<details style="border-bottom:1px solid #111;padding:20px 0" open={i === 0}><summary style="font-size:20px;font-weight:600;cursor:pointer;line-height:1.35">{f.q}</summary><p style="margin:12px 0 0;line-height:1.6;color:#333;max-width:680px">{f.a}</p></details>
+))}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">{nextNum}</div>
+<div style="padding:32px 0 56px 32px">
+<p class="m" style="margin:0 0 16px">Często łączone z</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+{next.map((o) => (
+<a href={`/uslugi/${o.slug}/`} style="display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid #111;margin:0 -1px -1px 0;text-decoration:none;color:#111;min-height:180px;box-sizing:border-box"><span class="a" style={`font-size:28px;color:${nextSeg(o).acc}`}>{o.no}</span><span style="font-size:20px;font-weight:700;line-height:1.3">{o.name}</span><span class="m" style="margin-top:auto">{o.price} {o.unit}</span></a>
+))}
+<a href="/oferta/" style="display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:24px;background:#111;color:#F3EFE6;text-decoration:none;min-height:180px;box-sizing:border-box"><span class="m">Wszystkie usługi</span><span style="font-size:20px;font-weight:700">Wróć do oferty ↗</span></a>
+</div>
+</div>
+</section>
+</div>
+
+<section style="background:#F2EE3B;border-top:1px solid #111">
+<div class="w" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:40px;padding-bottom:40px">
+<p class="a" style="margin:0;flex:1 1 520px;font-size:clamp(32px,3.6vw,52px);line-height:1.1">Nie wiesz, czy to ta usługa?<br>Pogadajmy 30 minut.</p>
+<a href="/#kontakt" style="background:#111;color:#F2EE3B;text-decoration:none;padding:18px 28px;font-weight:600;font-size:17px">Umów rozmowę ↗</a>
+</div>
+</section>
+</Base>
+
+<style>
+  .list { list-style: none; margin: 0; padding: 0; font-size: 17px; }
+  .list li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #d6d1c4; line-height: 1.45; }
+  .list li span:first-child { flex: 0 0 auto; font-weight: 700; }
+  @media (max-width: 720px) {
+    .step { grid-template-columns: 40px minmax(0, 1fr) !important; }
+    .step > span:last-child { grid-column: 2; text-align: left !important; }
+  }
+</style>

@@ -1,0 +1,31 @@
+# panwokularach-www
+
+Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-commerce). Strona statyczna w Astro, zarządzana przez Claude. Każdy push do `main` buduje stronę i wysyła ją przez FTP na hosting cyber_Folks.
+
+## Zasady pisania (obowiązkowe)
+
+- Tylko po polsku, w pierwszej osobie liczby pojedynczej („pomagam”, nie „pomagamy”).
+- Prosty język dla mniej wprawnego odbiorcy, bez żargonu (zamiast „software house” piszemy „firma programistyczna”, zamiast „integracja z ERP” piszemy o programach, które mają się ze sobą łączyć).
+- Nie używać pauz ani półpauz jako znaków interpunkcyjnych. Zamiast myślnika: przecinek, dwukropek, nawias albo nowe zdanie. Półpauza tylko w zakresach (2–3 tygodnie, 5–50 tys.).
+- Nie wymyślać liczb ani faktów. Każda liczba musi mieć źródło albo pochodzić od Sebastiana.
+- Nazwa klienta: „Lancerto” (nie „Lancero”).
+- Ceny zawsze netto.
+
+## Struktura
+
+- `src/layouts/Base.astro`: szablon strony (fonty, meta, nagłówek, stopka).
+- `src/components/Header.astro`, `Footer.astro`: menu i stopka.
+- `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
+- `src/pages/index.astro`: strona główna.
+- `src/pages/uslugi/[slug].astro` + `src/data/uslugi.json`: podstrony usług. Żeby zmienić cenę albo zakres usługi, edytuj tylko `uslugi.json`.
+- `public/img/`: zdjęcia (WebP).
+
+## Paleta i typografia
+
+Tło #F3EFE6, tekst #111, czerwony #FF3B1F (tekst na jasnym tle #c42a12), niebieski #1238F0, żółty #F2EE3B. Fonty: Anton (nagłówki), Archivo (tekst), IBM Plex Mono (etykiety), Poppins 700 (tylko logo). Fonty są lokalne (@fontsource), bez Google Fonts.
+
+## Praca
+
+- Przed pushem: `npm run build` musi przejść bez błędów.
+- Strona ma `noindex`, dopóki zmienna repozytorium `PUBLIC_NOINDEX` nie jest ustawiona na `false`.
+- Nigdy nie zapisywać haseł ani danych FTP w repozytorium. Dane FTP są w sekretach GitHub.
