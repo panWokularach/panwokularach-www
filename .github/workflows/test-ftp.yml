@@ -1,0 +1,27 @@
+name: Test połączenia FTP
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Adres serwera
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: |
+          echo "Długość adresu: ${#FTP_SERVER}"
+          case "$FTP_SERVER" in *://*) echo "UWAGA: adres zawiera protokół (np. ftp://)";; esac
+          case "$FTP_SERVER" in */*) echo "UWAGA: adres zawiera ukośnik";; esac
+          getent hosts "$FTP_SERVER" >/dev/null && echo "Adres rozpoznany w DNS" || echo "Adres NIE rozpoznany w DNS"
+      - name: Port 21 i powitanie serwera
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+        run: timeout 15 bash -c 'exec 3<>/dev/tcp/$FTP_SERVER/21 && head -c 300 <&3' || echo "Brak połączenia z portem 21"
+      - name: Logowanie z szyfrowaniem (FTPS)
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: curl -sS -v --max-time 30 --ssl-reqd --user "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/" 2>&1 | grep -E '^(<|\* (SSL|TLS|Connected|AUTH|Server certificate|subject|issuer|expire))' | head -40 || true
