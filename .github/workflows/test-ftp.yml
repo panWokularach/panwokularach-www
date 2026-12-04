@@ -7,19 +7,12 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Sprawdzenie adresu podglądu
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      - uses: actions/checkout@v4
+      - name: Czy wszystkie adresy działają na podglądzie
         run: |
-          {
-          for u in $(for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ jaka-platforme-b2b-wybrac/ media/ newsletter/ img/blog/ile.webp; do echo https://nowa.panwokularach.pl/$p; done); do
-            echo "--- $u"
-            curl -sSk -o /tmp/b -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate'
-            grep -oiE '<title>[^<]*|Disallow: /|symbol zast' /tmp/b | head -2
+          ok=0; zle=0
+          for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ media/ newsletter/ polityka-prywatnosci-panwokularach/ robots.txt $(ls src/content/blog | sed 's/\.md$/\//') $(ls src/data/uslugi.json >/dev/null && jq -r '.[].slug' src/data/uslugi.json | sed 's#^#uslugi/#;s#$#/#'); do
+            c=$(curl -sk -o /dev/null -w '%{http_code}' --max-time 20 "https://nowa.panwokularach.pl/$p")
+            if [ "$c" = 200 ]; then ok=$((ok+1)); else zle=$((zle+1)); echo "| BŁĄD $c /$p"; fi
           done
-          echo "--- certyfikat"
-          echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -ext subjectAltName 2>&1 | tail -1
-          echo "--- lista FTP"; sudo apt-get install -y -qq lftp >/dev/null; timeout 60 lftp -c "set net:max-retries 1; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \\"$FTP_USERNAME\\" ftp://$FTP_SERVER; cls -1a"
-          } 2>&1 | sed 's/^/| /'
+          echo "| działa: $ok, błędy: $zle"
