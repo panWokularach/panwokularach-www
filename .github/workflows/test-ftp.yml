@@ -7,12 +7,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: Czy wszystkie adresy działają na podglądzie
+      - name: Diagnoza jednego adresu
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          ok=0; zle=0
-          for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ media/ newsletter/ polityka-prywatnosci-panwokularach/ robots.txt $(ls src/content/blog | sed 's/\.md$/\//') $(ls src/data/uslugi.json >/dev/null && jq -r '.[].slug' src/data/uslugi.json | sed 's#^#uslugi/#;s#$#/#'); do
-            c=$(curl -sk -o /dev/null -w '%{http_code}' --max-time 20 "https://nowa.panwokularach.pl/$p")
-            if [ "$c" = 200 ]; then ok=$((ok+1)); else zle=$((zle+1)); echo "| BŁĄD $c /$p"; fi
+          {
+          for u in https://nowa.panwokularach.pl/nie-czekaj-na-idealne-warunki/ https://nowa.panwokularach.pl/nie-czekaj-na-idealne-warunki/index.html https://panwokularach.pl/nie-czekaj-na-idealne-warunki/; do
+            echo "--- $u"; curl -sk -D - -o /tmp/b --max-time 20 "$u" | grep -iE '^HTTP|^server|^x-|^content-length'; head -c 300 /tmp/b; echo
           done
-          echo "| działa: $ok, błędy: $zle"
+          sudo apt-get install -y -qq lftp >/dev/null
+          timeout 60 lftp -c "set net:max-retries 1; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; ls -la nie-czekaj-na-idealne-warunki/; ls -la | head -8"
+          } 2>&1 | sed 's/^/| /'
