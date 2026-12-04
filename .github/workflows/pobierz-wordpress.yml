@@ -4,6 +4,9 @@ name: Pobranie wpisów z WordPressa
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   pobierz:
     runs-on: ubuntu-latest
@@ -39,8 +42,18 @@ jobs:
             curl -sS -f -A 'Mozilla/5.0 panwokularach-migracja' -o "wp/media/$rel" "$u" || echo "BŁĄD $u" >> wp/bledy.txt
           done < wp/do-pobrania.txt
           du -sh wp; ls wp/json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: wordpress
-          path: wp
-          retention-days: 7
+      - name: Obrazki do WebP (maks. 1400 px szerokości)
+        run: |
+          sudo apt-get install -y -qq webp imagemagick >/dev/null
+          cd wp/media
+          find . -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) | while read f; do
+            convert "$f[0]" -resize '1400x>' -strip -quality 92 /tmp/x.png && cwebp -quiet -q 80 -m 6 /tmp/x.png -o "${f%.*}.webp" && rm "$f"
+          done
+          du -sh .
+      - name: Zapis na osobnej gałęzi wp-import
+        run: |
+          cd wp
+          git init -q -b wp-import
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A && git commit -q -m "Dane ze starego WordPressa"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" wp-import
