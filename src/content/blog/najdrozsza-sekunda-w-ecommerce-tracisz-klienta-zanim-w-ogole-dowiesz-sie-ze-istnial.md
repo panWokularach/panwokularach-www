@@ -1,6 +1,6 @@
 ---
 title: "Najdroższa sekunda w eCommerce. Tracisz klienta, zanim w ogóle dowiesz się, że istniał."
-description: "Najdroższa sekunda w eCommerce. Tracisz klienta, zanim w ogóle dowiesz się, że istniał. Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok. 12…"
+description: "To co najwazniejsze Najdroższa sekunda w eCommerce to ta, w której klient wchodzi do Twojego sklepu i nie znajduje ani jednego powodu, żeby zostać. Ale…"
 date: 2026-07-09
 updated: 2026-07-24
 categories: ["Marketing i sprzedaż online"]
@@ -15,11 +15,6 @@ wpId: 15757
 ## Najdroższa sekunda w eCommerce.
 
 Tracisz klienta, zanim w ogóle dowiesz się, że istniał.
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#sciezkazakupu #dowiadczeniaklienta
 
 > **To co najwazniejsze** Najdroższa sekunda w eCommerce to ta, w której klient wchodzi do Twojego sklepu i nie znajduje ani jednego powodu, żeby zostać. Ale decyzja o tym, czy zostanie, zapada dużo wcześniej: przy pierwszym kontakcie z marką, reklamą, zdjęciem, nazwą czy opinią.
 > Klient przechodzi około 70% swojej drogi zakupowej, zanim w ogóle się do Ciebie odezwie. A w momencie pierwszego kontaktu 81% kupujących B2B ma już wybranego faworyta (6sense, 2024).

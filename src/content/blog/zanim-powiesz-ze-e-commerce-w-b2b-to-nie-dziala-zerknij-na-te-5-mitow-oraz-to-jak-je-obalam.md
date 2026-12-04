@@ -1,6 +1,6 @@
 ---
 title: "Zanim powiesz, że „e-commerce w B2B to nie działa” zerknij na te 5 mitów oraz to jak je obalam!"
-description: "Zanim powiesz, że „e-commerce w B2B to nie działa” zerknij na te 5 mitów oraz to jak je obalam! Autor: Sebastian Śnieciński | panwokularach.plCzas czytania…"
+description: "Zanim powiesz, że „e-commerce w B2B to nie działa\" zerknij na te 5 mitów oraz to jak je obalam!"
 date: 2026-04-02
 updated: 2026-07-24
 categories: ["Inspiracje"]
@@ -13,9 +13,6 @@ wpId: 15557
 ---
 
 ## Zanim powiesz, że „e-commerce w B2B to nie działa" zerknij na te 5 mitów oraz to jak je obalam!
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 10 minut
 
 > **To co najwazniejsze** Jeśli kiedykolwiek słyszałeś w swojej firmie „e-commerce w B2B u nas nie zadziała” ten artykuł jest właśnie dla Ciebie. Na podstawie danych McKinsey, Gartner i Forrester rozkładam na czynniki pierwsze 5 najpopularniejszych mitów, które blokują polskie firmy produkcyjne i dystrybucyjne przed wejściem w sprzedaż online. Dowiesz się, dlaczego Twoi klienci już teraz wolą zamawiać bez handlowca, jak wysokie kwoty przepływają przez kanały cyfrowe i co realnie zrobić, żeby nie zostać w tyle.
 

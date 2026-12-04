@@ -1,6 +1,6 @@
 ---
 title: "Allegro czy własny sklep internetowy, jak zacząć sprzedawać swoje produkty przez internet?"
-description: "Allegro czy własny sklep internetowy? Jak zacząć sprzedawać swoje produkty przez internet? Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok…"
+description: "Kiedy właściciel firmy pyta mnie „Allegro czy własny sklep”, prawie zawsze pod spodem siedzi zupełnie inne pytanie: „od czego mam zacząć, żeby nie stracić…"
 date: 2026-08-28
 updated: 2026-09-03
 categories: ["Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]
@@ -15,11 +15,6 @@ wpId: 16091
 ## Allegro czy własny sklep internetowy?
 
 Jak zacząć sprzedawać swoje produkty przez internet?
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#ecommerceB2B #Allegro #sklepinternetowy #sprzedażonline #cyfryzacjafirm
 
 ## Z tego artykułu dowiesz się:
 

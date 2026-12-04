@@ -1,6 +1,6 @@
 ---
 title: "Dziś w B2B już prawie nikt nie kupuje od nieznanych firm!"
-description: "Rozpoznawalność marki w B2B przestała być miłym dodatkiem. Stała się warunkiem, żeby w ogóle znaleźć się w grze. Autor: Sebastian Śnieciński |…"
+description: "Rozpoznawalność marki w B2B przestała być miłym dodatkiem. Stała się warunkiem, żeby w ogóle znaleźć się w grze."
 date: 2025-05-27
 updated: 2026-07-22
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -15,8 +15,6 @@ wpId: 15018
 ## Rozpoznawalność marki w B2B przestała być miłym dodatkiem. Stała się warunkiem, żeby w ogóle znaleźć się w grze.
 
 **Autor:** Sebastian Śnieciński | panwokularach.pl **Czas czytania:** ok. 12 minut
-
-#B2B #MarkaB2B #SprzedażB2B #EcommerceB2B #RozpoznawalnośćMarki
 
 ---
 

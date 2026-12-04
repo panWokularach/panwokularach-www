@@ -1,6 +1,6 @@
 ---
 title: "Sklep internetowy producenta dla klienta końcowego: kiedy to świetny pomysł, a kiedy strzał w kolano?"
-description: "Jak sprzedawać przez swój sklep internetowy i nie stracić lojalnych klientów w B2B? Kiedy to świetny pomysł, a kiedy strzał w kolano. Autor: Sebastian…"
+description: "Jak sprzedawać przez swój sklep internetowy i nie stracić lojalnych klientów w B2B?"
 date: 2026-07-10
 updated: 2026-07-23
 categories: ["E-commerce B2B", "Sklepy internetowe (B2C i D2C)"]
@@ -15,11 +15,6 @@ wpId: 15766
 ## Jak sprzedawać przez swój sklep internetowy i nie stracić lojalnych klientów w B2B?
 
 Kiedy to świetny pomysł, a kiedy strzał w kolano.
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#sklepinternetowy #B2BtoB2C
 
 > **To co najwazniejsze** To artykuł o tym, co potrafi zniszczyć latami budowane relacje z hurtownikami i dystrybutorami, gdy w Twojej w głowie rodzi się pomysł: "zróbmy sobie sklep dla klienta końcowego".
 

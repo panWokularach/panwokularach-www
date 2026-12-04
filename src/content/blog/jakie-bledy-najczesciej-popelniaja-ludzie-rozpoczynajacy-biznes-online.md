@@ -1,6 +1,6 @@
 ---
 title: "Najczęstsze błędy przy starcie sprzedaży online – co psuje projekt, zanim pojawi się pierwsze zamówienie?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Najczęstsze błędy w e-commerce nie mają nic wspólnego z technologią. Firma, która…"
+description: "Najczęstsze błędy w e-commerce nie mają nic wspólnego z technologią. Firma, która po raz pierwszy przenosi sprzedaż do internetu, najczęściej potyka się na…"
 date: 2026-09-09
 updated: 2026-10-27
 categories: ["Marketing i sprzedaż online", "E-commerce B2B", "Strategia i rozwój biznesu"]

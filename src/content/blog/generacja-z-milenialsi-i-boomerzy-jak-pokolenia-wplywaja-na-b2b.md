@@ -1,6 +1,6 @@
 ---
 title: "Generacja Z, Milenialsi i Boomerzy – jak pokolenia wpływają na B2B?"
-description: "Jak pokoleniowe różnice wpływają na B2B i wymuszają zmiany! Autor: Sebastian Śnieciński | panwokularach.pl Czas czytania: ok. 12 minut #B2B #EcommerceB2B…"
+description: "W świecie B2B zachodzą fundamentalne zmiany pokoleniowe i szczerze mówiąc, obserwuję je z ogromną ciekawością oraz swego rodzaju zachwytem. To nie jest…"
 date: 2025-05-08
 updated: 2026-07-23
 categories: ["Strategia i rozwój biznesu"]
@@ -13,10 +13,6 @@ wpId: 14998
 ---
 
 ## Jak  pokoleniowe różnice wpływają na B2B i wymuszają zmiany!
-
-**Autor: Sebastian Śnieciński | panwokularach.pl** **Czas czytania: ok. 12 minut**
-
-#B2B #EcommerceB2B #TransformacjaCyfrowa #SprzedażOnline #PokoleniaWBiznesie
 
 ---
 

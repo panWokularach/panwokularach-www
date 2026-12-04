@@ -1,6 +1,6 @@
 ---
 title: "Nie zwiększaj budżetu na leady. Najpierw zmierz, ile czekają na odpowiedź!"
-description: "Nie zwiększaj budżetu na leady. Najpierw zmierz, ile czekają na odpowiedź! Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok. 12 minut…"
+description: "To co najwazniejsze Zanim zwiększysz budżet na pozyskiwanie leadów, sprawdź, jak szybko obsługujesz te, które już masz. Średni czas odpowiedzi na zapytanie w…"
 date: 2026-07-27
 updated: 2026-07-27
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -15,11 +15,6 @@ wpId: 16027
 ## Nie zwiększaj budżetu na leady.
 
 Najpierw zmierz, ile czekają na odpowiedź!
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#leadyB2B #czasodpowiedzi #sprzedażB2B #automatyzacjasprzedaży #generowanieleadów
 
 > **To co najwazniejsze** Zanim zwiększysz budżet na pozyskiwanie leadów, sprawdź, jak szybko obsługujesz te, które już masz. Średni czas odpowiedzi na zapytanie w B2B to około 47 godzin, a ponad połowa firm nie odpowiada wcale. Tymczasem szansa na kontakt z leadem spada dramatycznie z każdą minutą, a większość sprzedaży wymaga wielu prób kontaktu, nie jednej. Jeśli Twoja firma odpowiada na leady po dwóch dniach i odpuszcza po pierwszym telefonie, problemem nie jest zbyt mało leadów. Problemem jest to, co dzieje się z nimi po kliknięciu. Dosypywanie leadów do takiego systemu to zwiększanie ciśnienia w pękniętej rurze.
 

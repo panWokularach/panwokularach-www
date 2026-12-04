@@ -1,6 +1,6 @@
 ---
 title: "E-commerce – jak zacząć i jak przygotować firmę do sprzedaży przez internet?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 16 min Jak zacząć budować e-commerce, kiedy firma już sprzedaje przez telefon, mail i…"
+description: "Jak zacząć budować e-commerce, kiedy firma już sprzedaje przez telefon, mail i handlowców? Zacznij od danych produktowych, cen i procesów, nie od wyboru…"
 date: 2026-07-31
 updated: 2026-09-11
 categories: ["E-commerce B2B", "Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]

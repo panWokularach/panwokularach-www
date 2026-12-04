@@ -1,6 +1,6 @@
 ---
 title: "Marketing manager czy interim marketing manager? Czym się różnią i kogo naprawdę potrzebuje Twoja firma?"
-description: "Marketing manager czy interim marketing manager? Czym się różnią i kogo naprawdę potrzebuje Twoja firma? Autor: Sebastian Śnieciński | panwokularach.plCzas…"
+description: "To co najwazniejsze Marketing manager i interim marketing manager robią z pozoru to samo: zarządzają marketingiem firmy. Różni ich jednak niemal wszystko…"
 date: 2026-07-28
 updated: 2026-07-29
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -15,11 +15,6 @@ wpId: 16042
 ## Marketing manager czy interim marketing manager?
 
 Czym się różnią i kogo naprawdę potrzebuje Twoja firma?
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#interimmanager #marketingB2B #zarzadzaniemarketingiem #ecommerceB2B #panwokularach
 
 > **To co najwazniejsze** Marketing manager i interim marketing manager robią z pozoru to samo: zarządzają marketingiem firmy. Różni ich jednak niemal wszystko inne. Etatowy manager jest częścią organizacji, zna ją od podszewki i buduje marketing latami. Interim wchodzi do firmy na określony czas, z konkretnym zadaniem, i przynosi ze sobą doświadczenie z wielu branż i wielu organizacji. Pierwszy daje stabilność i ciągłość, drugi świeże spojrzenie, dystans i tempo. To nie jest wybór między lepszym a gorszym. To wybór między dwoma różnymi narzędziami, które służą do różnych celów. W tym artykule pokazuję, kiedy które z nich ma sens, szczególnie w firmach B2B, które zaczynają sprzedawać online lub porządkują swój marketing.
 

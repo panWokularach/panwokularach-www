@@ -1,6 +1,6 @@
 ---
 title: "Jaką platformę B2B wybrać dla hurtowni i producenta? Kryteria wyboru i trzy typy rozwiązań"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 22 min Jaką platformę B2B wybrać? Hurtownia i producent wybierają spośród trzech typów…"
+description: "Jaką platformę B2B wybrać? Hurtownia i producent wybierają spośród trzech typów rozwiązań: gotowej platformy w abonamencie, modułu B2B od dostawcy systemu…"
 date: 2026-11-29
 updated: 2026-11-29
 categories: ["E-commerce B2B"]

@@ -1,6 +1,6 @@
 ---
 title: "Jak uruchomić sklep B2B, żeby klienci naprawdę w nim zamawiali? Plan w dziewięciu krokach"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 17 min Sklep B2B uruchamiasz w dziewięciu krokach, a wybór platformy jest w tej…"
+description: "Sklep B2B uruchamiasz w dziewięciu krokach, a wybór platformy jest w tej kolejności dopiero trzeci albo czwarty. Najpierw opisujesz, jak dziś przyjmujesz…"
 date: 2026-09-24
 updated: 2026-10-04
 categories: ["E-commerce B2B", "Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]

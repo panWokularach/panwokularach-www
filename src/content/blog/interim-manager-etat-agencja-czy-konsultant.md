@@ -1,6 +1,6 @@
 ---
 title: "Interim manager, etat, agencja czy konsultant – kto ma poprowadzić e-commerce w Twojej firmie?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 20 min Zależy to od trzech rzeczy: czy wiesz, co ma być zrobione, czy masz ludzi, którzy…"
+description: "Zależy to od trzech rzeczy: czy wiesz, co ma być zrobione, czy masz ludzi, którzy to wykonają, i czy ta praca będzie potrzebna na stałe. Etat sprawdza się…"
 date: 2026-10-04
 updated: 2026-11-29
 categories: ["Marketing i sprzedaż online"]

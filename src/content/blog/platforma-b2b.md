@@ -1,6 +1,6 @@
 ---
 title: "Platforma B2B – co to jest i dlaczego dziś decyduje o tym, kto rośnie?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 18 min Platforma B2B to własny kanał sprzedaży firmy, w którym stały odbiorca loguje się…"
+description: "Platforma B2B to własny kanał sprzedaży firmy, w którym stały odbiorca loguje się, widzi swoje warunki handlowe i składa zamówienie samodzielnie, o dowolnej…"
 date: 2026-10-04
 updated: 2026-11-29
 categories: ["E-commerce B2B"]

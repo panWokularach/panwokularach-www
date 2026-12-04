@@ -1,6 +1,6 @@
 ---
 title: "Drzewo kategorii w sklepie internetowym – jak zbudować kategorie produktów?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 14 min Drzewo kategorii w sklepie internetowym to hierarchiczna struktura, która dzieli…"
+description: "Drzewo kategorii w sklepie internetowym to hierarchiczna struktura, która dzieli asortyment na kategorie, podkategorie i produkty. Decyduje o tym, jak klient…"
 date: 2026-08-12
 updated: 2026-09-10
 categories: ["Sklepy internetowe (B2C i D2C)"]

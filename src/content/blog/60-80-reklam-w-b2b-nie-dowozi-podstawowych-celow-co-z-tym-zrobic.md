@@ -1,6 +1,6 @@
 ---
 title: "Reklama B2B – dlaczego większość kampanii nie dowozi celów i jak to zmienić?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 12 min Reklama B2B najczęściej nie dowozi celów, bo często kampanie reklamowe ocenia się…"
+description: "Reklama B2B najczęściej nie dowozi celów, bo często kampanie reklamowe ocenia się po zaledwie jednym miesiącu, choć decyzja zakupowa w B2B trwa tygodnie i…"
 date: 2026-09-08
 updated: 2026-09-11
 categories: ["Marketing i sprzedaż online"]

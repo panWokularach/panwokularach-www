@@ -1,6 +1,6 @@
 ---
 title: "Comarch B2B, Sellingo, Shoper, IdoSell, WooCommerce i PrestaShop – porównanie platform B2B dla firmy, która sprzedaje firmom (2027)"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 23 min To porównanie platform B2B prowadzi do trzech odpowiedzi, zależnie od tego, z…"
+description: "To porównanie platform B2B prowadzi do trzech odpowiedzi, zależnie od tego, z jakim systemem ERP (programem, w którym prowadzisz magazyn, ceny, kontrahentów…"
 date: 2026-11-29
 updated: 2026-11-29
 categories: ["E-commerce B2B", "Sklepy internetowe (B2C i D2C)"]

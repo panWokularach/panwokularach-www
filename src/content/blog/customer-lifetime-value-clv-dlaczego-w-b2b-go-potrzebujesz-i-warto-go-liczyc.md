@@ -1,6 +1,6 @@
 ---
 title: "Customer Lifetime Value (CLV) dlaczego w B2B go potrzebujesz i warto go liczyć?"
-description: "Customer Lifetime Value (CLV) to król pośród królów wskaźników Autor: Sebastian Śnieciński | panwokularach.pl Czas czytania: ok. 11 minut #CLV #B2B…"
+description: "Marketing jest drogi. Słyszę to niemal na każdym pierwszym spotkaniu z klientem. Koszty nie chcą się spinać z zyskami, więc szybko pada wniosek, że reklama…"
 date: 2025-01-15
 updated: 2026-07-24
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -15,8 +15,6 @@ wpId: 14920
 ## Customer Lifetime Value (CLV) to król pośród królów wskaźników
 
 **Autor:** Sebastian Śnieciński | panwokularach.pl **Czas czytania:** ok. 11 minut
-
-#CLV #B2B #EcommerceB2B #MarketingB2B #SprzedażOnline
 
 ---
 

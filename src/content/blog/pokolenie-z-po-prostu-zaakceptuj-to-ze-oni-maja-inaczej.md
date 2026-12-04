@@ -1,6 +1,6 @@
 ---
 title: "Pokolenie Z w zakupach B2B – jak kupują Zetki i co to zmienia w Twojej firmie?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Pokolenie Z w B2B wciąż jeszcze dosyć rzadko jest stroną, która podpisuje umowę…"
+description: "Pokolenie Z w B2B wciąż jeszcze dosyć rzadko jest stroną, która podpisuje umowę, ale coraz częściej decyduje o tym, kto w ogóle trafi na krótką listę…"
 date: 2026-08-23
 updated: 2026-09-11
 categories: ["Strategia i rozwój biznesu"]

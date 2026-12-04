@@ -1,6 +1,6 @@
 ---
 title: "Jak wdrożyć platformę B2B tak, żeby klienci i handlowcy naprawdę z niej korzystali?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 15 min Adopcja platformy B2B, czyli moment, w którym ludzie zaczynają składać w niej…"
+description: "Adopcja platformy B2B, czyli moment, w którym ludzie zaczynają składać w niej zamówienia zamiast dzwonić, bierze się z trzech decyzji. Zespół uczy się…"
 date: 2026-10-04
 updated: 2026-11-29
 categories: ["E-commerce B2B"]

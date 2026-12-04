@@ -1,6 +1,6 @@
 ---
 title: "Sprzedaż online B2B – kiedy zacząć i po czym poznać, że firma jest gotowa?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Sprzedaż online B2B zaczyna się wtedy, gdy powtarzalne zamówienia zajmują…"
+description: "Sprzedaż online B2B zaczyna się wtedy, gdy powtarzalne zamówienia zajmują handlowcom więcej czasu niż rozmowy o nowych kontraktach, dane produktowe i cenniki…"
 date: 2026-09-09
 updated: 2026-09-11
 categories: ["E-commerce B2B", "Marketing i sprzedaż online"]

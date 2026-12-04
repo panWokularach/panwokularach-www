@@ -1,6 +1,6 @@
 ---
 title: "Obawy przed sprzedażą online w B2B – czego naprawdę boi się osoba, która ma podjąć decyzję?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 15 min Obawy przed sprzedażą online w firmach B2B rzadko dotyczą samego internetu…"
+description: "Obawy przed sprzedażą online w firmach B2B rzadko dotyczą samego internetu. Dotyczą tego, co się stanie, kiedy projekt się nie uda – i kto za to odpowie…"
 date: 2026-08-24
 updated: 2026-09-15
 categories: ["E-commerce B2B", "Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]

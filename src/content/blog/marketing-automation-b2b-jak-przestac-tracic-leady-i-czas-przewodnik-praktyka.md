@@ -1,6 +1,6 @@
 ---
 title: "Marketing Automation B2B: jak przestać tracić leady i czas – przewodnik praktyka"
-description: "Marketing automation w B2B. Jak przestać tracić leady, czas i pieniądze? przewodnik praktyka Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok…"
+description: "To co najwazniejsze Tylko 36% polskich firm B2B korzysta z marketing automation (raport \"E-commerce B2B. Apetyt na więcej\", Mobile Institute i Tpay)…"
 date: 2026-08-11
 updated: 2026-08-11
 categories: ["Email marketing w praktyce", "Marketing i sprzedaż online"]
@@ -15,11 +15,6 @@ wpId: 16083
 ## Marketing automation w B2B. Jak przestać tracić leady, czas i pieniądze?
 
 przewodnik praktyka
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#MarketingAutomation #B2B #EcommerceB2B #LeadGeneration #NieKombinujTylkoWiosłuj #konsulting
 
 > **To co najwazniejsze** Tylko 36% polskich firm B2B korzysta z marketing automation (raport "E-commerce B2B. Apetyt na więcej", Mobile Institute i Tpay). Pozostałe wciąż obsługują leady ręcznie i właśnie tam wyciekają pieniądze. Firmy, które automatyzują, wskazują konkretne korzyści: 51% oszczędność czasu, 39% niższe koszty operacyjne, 31% wyższą efektywność sprzedaży. Automatyzacja nie zastępuje handlowców ani strategii. Ona zdejmuje z ludzi powtarzalną robotę, żeby mieli czas na to, co wymaga człowieka: relacje i decyzje.
 

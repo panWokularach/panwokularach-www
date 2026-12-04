@@ -1,6 +1,6 @@
 ---
 title: "Co zrobić, żeby zminimalizować “efekt opóźnienia” w marketingu B2B?"
-description: "„efekt opóźnienia” jest naturalnym elementem marketingu B2B, który wynika z długiego cyklu sprzedaży, czyli tego jak naprawdę kupuje B2B. Autor: Sebastian…"
+description: "„efekt opóźnienia” jest naturalnym elementem marketingu B2B, który wynika z długiego cyklu sprzedaży, czyli tego jak naprawdę kupuje B2B."
 date: 2025-04-01
 updated: 2026-07-23
 categories: ["E-commerce B2B", "Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -13,10 +13,6 @@ wpId: 14961
 ---
 
 „efekt opóźnienia” jest naturalnym elementem marketingu B2B, który wynika z długiego cyklu sprzedaży, czyli tego jak naprawdę kupuje B2B.
-
-**Autor: Sebastian Śnieciński | panwokularach.pl** **Czas czytania: ok. 11 minut**
-
-#MarketingB2B #EfektOpóźnienia #SprzedażB2B #StrategiaMarketingowa #NieKombinujTylkoWiosłuj
 
 ## Z tego artykułu dowiesz się
 

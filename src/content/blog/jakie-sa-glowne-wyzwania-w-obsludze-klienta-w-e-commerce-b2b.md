@@ -1,6 +1,6 @@
 ---
 title: "Jakie są główne wyzwania w obsłudze klienta w e-commerce B2B?"
-description: "Z tego artykułu dowiesz się: Najważniejsze informacje: Obsługa klienta w e-commerce B2B to znacznie więcej niż odpisywanie na maile. To relacje budowane…"
+description: "Najważniejsze informacje: Obsługa klienta w e-commerce B2B to znacznie więcej niż odpisywanie na maile. To relacje budowane latami, procesy zakupowe…"
 date: 2025-01-02
 updated: 2026-07-24
 categories: ["Komunikacja i marka", "Marketing i sprzedaż online"]

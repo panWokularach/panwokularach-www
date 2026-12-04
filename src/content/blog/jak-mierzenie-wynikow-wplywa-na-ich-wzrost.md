@@ -24,8 +24,6 @@ Krótko: to, co mierzysz, zwykle rośnie. Nie dlatego, że pomiar jest magiczny,
 
 **Autor:** Sebastian Śnieciński | panwokularach.pl **Czas czytania:** ok. 12 minut
 
-#KPI #ecommerceB2B #zarządzanieSprzedażą #motywacja #wzrostSprzedaży
-
 ---
 
 ## „Czego nie mierzysz, tym nie zarządzasz”

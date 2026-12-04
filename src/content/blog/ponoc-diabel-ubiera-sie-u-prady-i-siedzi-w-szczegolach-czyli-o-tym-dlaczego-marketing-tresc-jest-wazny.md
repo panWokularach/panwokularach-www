@@ -1,6 +1,6 @@
 ---
 title: "Content marketing B2B – dlaczego diabeł tkwi w szczegółach i jak jedno zdanie zmienia sprzedaż?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 14 min W content marketingu B2B o zapytaniu decyduje zwykle jeden szczegół, którego w…"
+description: "W content marketingu B2B o zapytaniu decyduje zwykle jeden szczegół, którego w tekście brakuje – minimalna ilość zamówienia, widełki cenowe, termin…"
 date: 2026-08-02
 updated: 2026-10-27
 categories: ["Strategia i rozwój biznesu"]
@@ -11,8 +11,6 @@ cover: "/img/blog/wp/2022/10/diabel-ubiera-sie-u-Prady-panWokularach-v2.webp"
 coverAlt: ""
 wpId: 13909
 ---
-
-Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 14 min
 
 W content marketingu B2B o zapytaniu decyduje zwykle jeden szczegół, którego w tekście brakuje – minimalna ilość zamówienia, widełki cenowe, termin realizacji albo warunki płatności. Klient, który tego nie znajdzie, nie dzwoni z pytaniem, tylko otwiera stronę konkurencji. Dopisanie brakującego zdania w karcie produktu, w ofercie i przy formularzu daje zwykle więcej zapytań niż kolejny artykuł na blogu.
 

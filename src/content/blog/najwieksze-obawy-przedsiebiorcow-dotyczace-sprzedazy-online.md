@@ -1,6 +1,6 @@
 ---
 title: "Największe obawy przedsiębiorców dotyczące sprzedaży online"
-description: "Największe obawy przedsiębiorców dotyczące sprzedaży online i jak sobie z nimi realnie poradzić Autor: Sebastian Śnieciński | panwokularach.plCzas czytania…"
+description: "Sprzedażą online zainteresowanych jest coraz więcej firm. Widzę to bardzo mocno, szczególnie wśród producentów i dystrybutorów z którymi pracuję na co dzień…"
 date: 2026-08-30
 updated: 2026-09-03
 categories: ["Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]
@@ -15,9 +15,6 @@ wpId: 16112
 ## Największe obawy przedsiębiorców dotyczące sprzedaży online
 
 i jak sobie z nimi realnie poradzić
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
 
 ## Z tego artykułu dowiesz się:
 

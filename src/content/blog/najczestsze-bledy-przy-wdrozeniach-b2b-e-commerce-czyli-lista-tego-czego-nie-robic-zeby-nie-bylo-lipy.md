@@ -1,6 +1,6 @@
 ---
 title: "Najczęstsze błędy przy wdrożeniu platformy B2B – czego nie robić, żeby nie było lipy?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Najczęstsze błędy przy wdrożeniu platformy B2B to nieuporządkowane dane produktowe…"
+description: "Najczęstsze błędy przy wdrożeniu platformy B2B to nieuporządkowane dane produktowe i cenniki, wybór wykonawcy po cenie zamiast po zakresie, rosnące wymagania…"
 date: 2026-09-10
 updated: 2026-10-27
 categories: ["Marketing i sprzedaż online", "E-commerce B2B"]

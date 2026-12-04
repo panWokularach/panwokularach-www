@@ -1,6 +1,6 @@
 ---
 title: "Dlaczego marketing B2B nie dowozi wyników? Sześć powodów, z których pięć leży poza marketingiem"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 16 min Marketing B2B najczęściej nie dowozi wyników dlatego, że nikt w firmie nie…"
+description: "Marketing B2B najczęściej nie dowozi wyników dlatego, że nikt w firmie nie ustalił, co konkretnie ma dowieźć, do kiedy i po czym to poznacie. Opowiem o…"
 date: 2026-10-04
 updated: 2026-11-29
 categories: ["Marketing i sprzedaż online"]

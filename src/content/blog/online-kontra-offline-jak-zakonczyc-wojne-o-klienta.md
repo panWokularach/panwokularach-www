@@ -1,6 +1,6 @@
 ---
 title: "Online kontra offline: jak zakończyć wojnę o klienta”"
-description: "Online kontra offline: jak zakończyć wojnę o klienta Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok. 12 minut #SprzedażB2B #EcommerceB2B…"
+description: "To co najwazniejsze Klient nie widzi Twoich kanałów, widzi jedną markę. Podział na online i offline istnieje w Twojej strukturze organizacyjnej, a nie w…"
 date: 2026-07-27
 updated: 2026-07-27
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -13,11 +13,6 @@ wpId: 16018
 ---
 
 ## Online kontra offline: jak zakończyć wojnę o klienta
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
-
-#SprzedażB2B #EcommerceB2B #Omnichannel #TransformacjaCyfrowa #ZarządzanieSprzedażą
 
 > **To co najwazniejsze** Klient nie widzi Twoich kanałów, widzi jedną markę. Podział na online i offline istnieje w Twojej strukturze organizacyjnej, a nie w głowie kupującego. On szuka informacji tam, gdzie mu wygodnie, i kupuje tam, gdzie czuje się bezpiecznie.
 > Rywalizacja rzadko wynika ze złej woli. Napędza ją zwykle system: oddzielne budżety, oddzielne cele i prowizje, które karzą handlowca, gdy jego klient kupi online.

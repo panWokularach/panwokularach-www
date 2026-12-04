@@ -1,6 +1,6 @@
 ---
 title: "Platforma B2B w abonamencie czy dedykowana? Koszt trzech lat zamiast kosztu startu"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 18 min Platforma B2B w abonamencie czy dedykowana – abonament wygrywa kosztem startu…"
+description: "Platforma B2B w abonamencie czy dedykowana – abonament wygrywa kosztem startu, rozwiązanie dedykowane wygrywa swobodą zmian. O wyniku po trzech latach…"
 date: 2026-11-29
 updated: 2026-11-29
 categories: ["E-commerce B2B"]

@@ -1,6 +1,6 @@
 ---
 title: "Ile kosztuje platforma B2B – z czego naprawdę składa się budżet i co go najbardziej podnosi?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 15 min Ile kosztuje platforma B2B, zależy przede wszystkim od integracji z ERP, stanu…"
+description: "Ile kosztuje platforma B2B, zależy przede wszystkim od integracji z ERP, stanu danych produktowych i liczby wyjątków cenowych, a dopiero potem od licencji…"
 date: 2026-08-25
 updated: 2026-09-15
 categories: ["Ceny i koszty", "E-commerce B2B", "Marketing i sprzedaż online"]

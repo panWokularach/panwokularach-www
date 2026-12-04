@@ -1,6 +1,6 @@
 ---
 title: "Cross-border e-commerce – czy warto sprzedawać za granicą i jak zacząć?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Cross-border e-commerce, czyli sprzedaż przez internet do klientów w innych…"
+description: "Cross-border e-commerce, czyli sprzedaż przez internet do klientów w innych krajach, opłaca się wtedy, gdy marża na produkcie pokrywa koszt dostawy i zwrotu…"
 date: 2026-08-28
 updated: 2026-09-11
 categories: ["Marketing i sprzedaż online", "Strategia i rozwój biznesu"]
@@ -11,8 +11,6 @@ cover: "/img/blog/wp/2023/09/cross_border_panWokularach.webp"
 coverAlt: ""
 wpId: 14038
 ---
-
-Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min
 
 Cross-border e-commerce, czyli sprzedaż przez internet do klientów w innych krajach, opłaca się wtedy, gdy marża na produkcie pokrywa koszt dostawy i zwrotu na wybranym rynku zagranicznym, a Ty masz kogo posadzić do obsługi klienta w jego ojczystym języku. Reszta to kwestia kolejności – jeden rynek, jeden kanał sprzedaży i oczywiście prawidłowo policzone podatki.
 

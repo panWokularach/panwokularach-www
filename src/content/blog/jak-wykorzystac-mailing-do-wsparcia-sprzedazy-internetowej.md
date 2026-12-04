@@ -1,6 +1,6 @@
 ---
 title: "Kampania mailingowa – jak wykorzystać mailing do wsparcia sprzedaży internetowej?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 11 min Kampania mailingowa to jeden z najtańszych sposobów na zwiększenie sprzedaży w…"
+description: "Kampania mailingowa to jeden z najtańszych sposobów na zwiększenie sprzedaży w sklepie internetowym i w serwisie B2B – pod warunkiem, że wiadomości docierają…"
 date: 2026-08-14
 updated: 2026-09-11
 categories: ["Email marketing w praktyce"]

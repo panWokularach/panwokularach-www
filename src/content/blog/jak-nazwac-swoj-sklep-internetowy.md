@@ -1,6 +1,6 @@
 ---
 title: "Nazwa sklepu internetowego – jak nazwać sklep, żeby klienci go zapamiętali?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Dobra nazwa sklepu internetowego spełnia trzy warunki naraz: klient potrafi ją…"
+description: "Dobra nazwa sklepu internetowego spełnia trzy warunki naraz: klient potrafi ją powtórzyć ze słuchu, Ty możesz kupić pod nią domenę, a urząd patentowy może…"
 date: 2026-08-17
 updated: 2026-09-11
 categories: ["Sklepy internetowe (B2C i D2C)", "Strategia i rozwój biznesu"]

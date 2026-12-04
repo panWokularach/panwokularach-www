@@ -1,6 +1,6 @@
 ---
 title: "Jak odpowiadać na negatywne opinie w sklepie internetowym, żeby nie pogorszyć sprawy?"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 13 min Jak odpowiadać na negatywne opinie? Publicznie, w ciągu jednego dnia roboczego i…"
+description: "Jak odpowiadać na negatywne opinie? Publicznie, w ciągu jednego dnia roboczego i konkretnie. Uznaj problem, wyjaśnij, co się stało, napisz, co zmieniłeś, i…"
 date: 2026-09-07
 updated: 2026-09-15
 categories: ["E-commerce B2B", "Marketing i sprzedaż online", "Sklepy internetowe (B2C i D2C)"]

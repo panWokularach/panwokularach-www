@@ -1,6 +1,6 @@
 ---
 title: "Email marketing w B2B nie działa? Pewnie robisz te błędy. Zobacz jak je naprawić."
-description: "Email marketing w B2B nie działa? Pewnie robisz te błędy. Zobacz jak je naprawić. Autor: Sebastian Śnieciński | panwokularach.plCzas czytania: ok. 12 minut…"
+description: "To co najwazniejsze • Email marketing w B2B daje średnio 36 dolarów zwrotu z każdego wydanego dolara, ale tylko jeśli robisz to dobrze. • Tylko 8% marketerów…"
 date: 2026-04-08
 updated: 2026-07-24
 categories: ["Email marketing w praktyce"]
@@ -15,9 +15,6 @@ wpId: 15596
 ## Email marketing w B2B nie działa?
 
 Pewnie robisz te błędy. Zobacz jak je naprawić.
-
-Autor: Sebastian Śnieciński | panwokularach.pl
-Czas czytania: ok. 12 minut
 
 marketingautomation | emailmarketing
 

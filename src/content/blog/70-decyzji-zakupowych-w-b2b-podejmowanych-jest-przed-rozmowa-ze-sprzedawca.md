@@ -1,6 +1,6 @@
 ---
 title: "Proces zakupowy B2B – większość decyzji zapada, zanim klient do Ciebie zadzwoni"
-description: "Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 14 min Proces zakupowy B2B toczy się w dużej części bez udziału Twojej firmy. Kupujący…"
+description: "Proces zakupowy B2B toczy się w dużej części bez udziału Twojej firmy. Kupujący sam zbiera informacje, układa krótką listę dostawców i wskazuje faworyta…"
 date: 2026-09-03
 updated: 2026-09-11
 categories: ["Strategia i rozwój biznesu"]
@@ -11,8 +11,6 @@ cover: "/img/blog/wp/2024/10/szulaja_panWokularach.webp"
 coverAlt: ""
 wpId: 14155
 ---
-
-Autor: Sebastian Śnieciński | panwokularach.pl | Czas czytania: ok. 14 min
 
 Proces zakupowy B2B toczy się w dużej części bez udziału Twojej firmy. Kupujący sam zbiera informacje, układa krótką listę dostawców i wskazuje faworyta, zanim wyśle pierwsze zapytanie. Według badania 6sense z 2025 roku dostawca preferowany przed pierwszym kontaktem wygrywa 80% transakcji.
 
