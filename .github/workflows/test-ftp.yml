@@ -1,4 +1,4 @@
-name: Test połączenia FTP
+name: Test strony
 
 on:
   workflow_dispatch:
@@ -7,16 +7,15 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Diagnostyka
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+      - name: Sprawdzenie adresu
         run: |
-          sudo apt-get install -y -qq lftp dnsutils >/dev/null
           {
-          echo "=== DNS"
-          for d in panwokularach.pl www.panwokularach.pl panwokularach.com; do echo "$d -> $(dig +short A $d | tr '\n' ' ')"; done
-          echo "serwer FTP -> $(dig +short A $FTP_SERVER | tr '\n' ' ')"
-          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== ls -la domains/'; ls -la domains/; echo '=== ls -la domains/panwokularach.com/'; ls -la domains/panwokularach.com/; echo '=== ls -la public_html/'; ls -la public_html/; echo '=== index.html'; cat public_html/index.html; echo '=== .htaccess'; cat public_html/.htaccess"
+          echo "DNS nowa.panwokularach.pl -> $(dig +short A nowa.panwokularach.pl | tr '\n' ' ')"
+          echo "DNS panwokularach.pl -> $(dig +short A panwokularach.pl | tr '\n' ' ')"
+          for u in https://nowa.panwokularach.pl/ http://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
+            echo "--- $u"
+            curl -sS -o /dev/null -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate|^location|^server' || echo "błąd połączenia"
+          done
+          echo "--- certyfikat"
+          echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName -enddate 2>&1 | head -5
           } 2>&1 | sed 's/^/| /'
