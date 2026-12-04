@@ -1,0 +1,46 @@
+name: Pobranie wpisów z WordPressa
+
+# Jednorazowe pobranie wpisów, kategorii i obrazków ze starego bloga (tylko odczyt).
+on:
+  workflow_dispatch:
+
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wpisy, kategorie, tagi i media
+        run: |
+          set -e
+          mkdir -p wp/json wp/media
+          B=https://panwokularach.pl/wp-json/wp/v2
+          for t in posts categories tags media; do
+            p=1
+            while :; do
+              code=$(curl -sS -o wp/json/$t-$p.json -w '%{http_code}' -A 'Mozilla/5.0 panwokularach-migracja' "$B/$t?per_page=100&page=$p&context=view")
+              [ "$code" = 200 ] || { rm -f wp/json/$t-$p.json; break; }
+              n=$(jq length wp/json/$t-$p.json); echo "$t strona $p: $n"
+              [ "$n" -lt 100 ] && break
+              p=$((p+1))
+            done
+          done
+      - name: Obrazki użyte we wpisach
+        run: |
+          set -e
+          cat wp/json/posts-*.json | grep -oE 'https?:\\?/\\?/panwokularach\.pl\\?/wp-content\\?/uploads\\?/[^"'"'"' )<>]+\.(jpe?g|png|webp|gif|svg)' | sed 's#\\/#/#g' | sort -u > wp/obrazki-z-tresci.txt
+          jq -r '.[] | .source_url' wp/json/media-*.json 2>/dev/null | sort -u > wp/obrazki-media.txt || true
+          echo "z treści: $(wc -l < wp/obrazki-z-tresci.txt), w bibliotece: $(wc -l < wp/obrazki-media.txt)"
+          # pobieramy obrazki z treści oraz okładki wpisów (featured_media)
+          ids=$(jq -r '.[] | .featured_media' wp/json/posts-*.json | sort -u | tr '\n' ' ')
+          for id in $ids; do jq -r --argjson i "$id" '.[] | select(.id==$i) | .source_url' wp/json/media-*.json; done | sort -u > wp/okladki.txt
+          cat wp/obrazki-z-tresci.txt wp/okladki.txt | sort -u > wp/do-pobrania.txt
+          echo "do pobrania: $(wc -l < wp/do-pobrania.txt)"
+          while read u; do
+            rel=${u#*/wp-content/uploads/}; mkdir -p "wp/media/$(dirname "$rel")"
+            curl -sS -f -A 'Mozilla/5.0 panwokularach-migracja' -o "wp/media/$rel" "$u" || echo "BŁĄD $u" >> wp/bledy.txt
+          done < wp/do-pobrania.txt
+          du -sh wp; ls wp/json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wordpress
+          path: wp
+          retention-days: 7
