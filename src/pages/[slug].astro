@@ -68,7 +68,7 @@ const schemas = [article, ...(d.schema ?? [])];
 </div>
 </aside>
 <main style="flex:999 1 640px;min-width:0">
-<h1 class="a" style="margin:0 0 32px;font-size:clamp(36px,4.2vw,60px);line-height:1.15">{d.title}</h1>
+<h1 class="a" style="margin:0 0 32px;font-size:clamp(36px,4.2vw,60px);line-height:1.2">{d.title}</h1>
 {d.cover && <figure style={`margin:0 0 40px;border-bottom:8px solid ${seg.color}`}><img src={d.cover} alt={d.coverAlt || d.title} style="display:block;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center"></figure>}
 <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
 <article class="txt" style="flex:2 1 520px;min-width:0;max-width:720px">
@@ -100,7 +100,7 @@ const schemas = [article, ...(d.schema ?? [])];
 
 <section class="w" style="padding-top:80px;padding-bottom:72px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;border-bottom:1px solid #111;padding-bottom:16px;margin-bottom:28px">
-<h2 class="a" style="margin:0;font-size:clamp(56px,10vw,150px);line-height:1">Czytaj dalej</h2>
+<h2 class="a" style="margin:0;font-size:clamp(56px,10vw,150px);line-height:1.2">Czytaj dalej</h2>
 <a href="/blog/" class="m">Wszystkie artykuły →</a>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px">
@@ -116,7 +116,7 @@ const schemas = [article, ...(d.schema ?? [])];
 
 <section id="newsletter" style="background:#F2EE3B">
 <div class="w" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;padding-top:48px;padding-bottom:48px">
-<h2 class="a" style="margin:0;flex:1 1 420px;font-size:clamp(36px,4vw,56px);line-height:1.15">Raz na dwa tygodnie<br>konkretna wiedza.</h2>
+<h2 class="a" style="margin:0;flex:1 1 420px;font-size:clamp(36px,4vw,56px);line-height:1.2">Raz na dwa tygodnie<br>konkretna wiedza.</h2>
 <div style="flex:1 1 420px">
 <div data-nl-form style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end">
 <label class="m" style="flex:1 1 240px;display:flex;flex-direction:column;gap:8px">Twój e-mail<input type="email" required autocomplete="email" style="padding:14px;border:1px solid #111;background:#fff;font:inherit;font-size:16px;text-transform:none;letter-spacing:0"></label>

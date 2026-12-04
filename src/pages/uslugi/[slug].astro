@@ -42,7 +42,7 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
 <div style="flex:1.6 1 560px;display:flex;flex-direction:column;gap:20px;min-width:0">
 <span class="a" style={`font-size:72px;line-height:1;color:${g.acc}`}>{u.no}</span>
-<h1 class="a" style="margin:0;font-size:clamp(48px,5.6vw,84px);line-height:1.08">{u.name}</h1>
+<h1 class="a" style="margin:0;font-size:clamp(48px,5.6vw,84px);line-height:1.2">{u.name}</h1>
 <div style="display:flex;flex-wrap:wrap;gap:6px">
 {showB2B && <span class="m" style="display:inline-block;padding:6px 10px;background:#1238F0;color:#fff">Producenci, dystrybutorzy, firmy B2B</span>}
 {showShop && <span class="m" style="display:inline-block;padding:6px 10px;background:#FF3B1F;color:#111">Sklepy internetowe</span>}
@@ -77,7 +77,7 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <section class="sec">
 <div class="num">003</div>
 <div style="padding:32px 0 48px 32px">
-<h2 class="a" style="margin:0 0 24px;font-size:clamp(36px,4vw,56px);line-height:1.05">Problem. Co robię. Efekt.</h2>
+<h2 class="a" style="margin:0 0 24px;font-size:clamp(36px,4vw,56px);line-height:1.2">Problem. Co robię. Efekt.</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
 {pwe.map((p) => (
 <div style="padding:28px;border:1px solid #111;margin:0 -1px -1px 0;display:flex;flex-direction:column;gap:12px"><span class="a" style={`font-size:40px;color:${p.c}`}>{p.n}</span><span class="m">{p.lab}</span><p style="margin:0;font-size:18px;line-height:1.5">{p.txt}</p></div>
@@ -89,7 +89,7 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <section class="sec">
 <div class="num">004</div>
 <div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px">
-<div style="flex:1 1 280px"><h2 class="a" style="margin:0 0 12px;font-size:clamp(36px,4vw,56px);line-height:1.05">Jak to<br>przebiega</h2><p style="margin:0;font-size:17px;line-height:1.5;max-width:300px;color:#333">{time}. Każdy etap kończy się czymś konkretnym.</p></div>
+<div style="flex:1 1 280px"><h2 class="a" style="margin:0 0 12px;font-size:clamp(36px,4vw,56px);line-height:1.2">Jak to<br>przebiega</h2><p style="margin:0;font-size:17px;line-height:1.5;max-width:300px;color:#333">{time}. Każdy etap kończy się czymś konkretnym.</p></div>
 <div style="flex:2.2 1 600px;border-top:1px solid #111;min-width:0">
 {u.steps.map((s, i) => (
 <div class="step" style="display:grid;grid-template-columns:56px minmax(0,1fr) 200px;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid #111"><span class="a" style={`font-size:28px;color:${g.acc}`}>{String(i + 1).padStart(2, '0')}</span><div><p style="margin:0 0 4px;font-size:20px;font-weight:700">{s.name}</p><p style="margin:0;line-height:1.5;color:#333">{s.desc}</p></div><span class="m" style="text-align:right">{s.time}</span></div>
@@ -101,9 +101,9 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <section class="sec">
 <div class="num">005</div>
 <div style="padding:32px 0 48px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px">
-<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">Co dostajesz</h2>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.2">Co dostajesz</h2>
 <ul class="list">{u.deliv.map((x) => <li><span aria-hidden="true">→</span><span>{x}</span></li>)}</ul></div>
-<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">W cenie</h2>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.2">W cenie</h2>
 <ul class="list">{u.incl.map((x) => <li><span aria-hidden="true">+</span><span>{x}</span></li>)}</ul>
 <p class="m" style="margin:24px 0 8px;color:#444">Poza ceną</p>
 <ul class="list" style="color:#444">{u.excl.map((x) => <li><span aria-hidden="true">−</span><span>{x}</span></li>)}</ul></div>
@@ -114,9 +114,9 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <section class="sec">
 <div class="num">006</div>
 <div style="padding:32px 0 48px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px">
-<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05">Dla kogo</h2>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.2">Dla kogo</h2>
 <ul class="list" style="font-size:18px">{u.forwho.map((x) => <li><span aria-hidden="true">✓</span><span>{x}</span></li>)}</ul></div>
-<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.05;color:#555">Kiedy to nie dla Ciebie</h2>
+<div><h2 class="a" style="margin:0 0 16px;font-size:clamp(32px,3.4vw,48px);line-height:1.2;color:#555">Kiedy to nie dla Ciebie</h2>
 <ul class="list" style="font-size:18px;color:#333">{u.notfor.map((x) => <li><span aria-hidden="true">×</span><span>{x}</span></li>)}</ul></div>
 </div>
 </section>

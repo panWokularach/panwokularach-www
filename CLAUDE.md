@@ -35,6 +35,8 @@ Tło #F3EFE6, tekst #111, czerwony #FF3B1F (tekst na jasnym tle #c42a12), niebie
 
 ## Praca
 
+- Duże nagłówki (h1, h2, Anton): interlinia co najmniej 1.2, żeby polskie znaki (Ą, Ę, Ł, Ż, Ś, Ó) nie nachodziły na siebie.
+
 - Przed pushem: `npm run build` musi przejść bez błędów.
 - Wersja robocza: każda strona ma meta `noindex, nofollow`, `robots.txt` blokuje wszystkie roboty, a mapa strony nie powstaje. Tak zostaje, dopóki zmienna repozytorium `PUBLIC_NOINDEX` nie jest ustawiona na `false` (dopiero przy starcie na panwokularach.pl).
 - Wysyłka nigdy nie nadpisuje `.htaccess` ani `.htpasswd` na serwerze (tam jest ochrona hasłem podglądu).
