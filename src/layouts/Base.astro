@@ -28,7 +28,7 @@ const noindex = import.meta.env.PUBLIC_NOINDEX !== 'false';
 <title>{title}</title>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
-{noindex && <meta name="robots" content="noindex, nofollow">}
+{noindex && <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">}
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content={title}>
