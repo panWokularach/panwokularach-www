@@ -253,7 +253,7 @@ Przy porównywaniu ofert wdrożeniowych pomoże Ci lista z wpisu o tym, **[czego
 
 Pytania o licencje i zapisy umów w tym tekście mają charakter informacyjny, opisują stan na dzień publikacji i nie zastępują analizy konkretnego przypadku. Przy wątpliwościach skonsultuj się z osobą odpowiedzialną za zgodność w Twojej firmie albo z prawnikiem specjalizującym się w umowach IT.
 
-Jeżeli platforma jest już wybrana, zobacz, jak wygląda moja współpraca przy wdrożeniu na stronie **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**. Jeżeli masz zespół i potrzebujesz kogoś, kto ustawi kolejność prac, zobacz **[doradztwo e-commerce](/oferta/)**. Od czego zacząć w Twojej sytuacji, ustalimy podczas **[bezpłatnej konsultacji](/#kontakt)**.
+Jeżeli platforma jest już wybrana, zobacz, jak wygląda moja współpraca przy wdrożeniu na stronie **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**. Jeżeli masz zespół i potrzebujesz kogoś, kto ustawi kolejność prac, zobacz **[doradztwo e-commerce](/oferta/)**. Od czego zacząć w Twojej sytuacji, ustalimy podczas **[bezpłatnej konsultacji](/kontakt/)**.
 
 ## FAQ – najczęstsze pytania o platformy B2B w Polsce
 

@@ -200,7 +200,7 @@ Od kartki z pięcioma odpowiedziami z początku tego tekstu, bo one rozstrzygaj�
 
 Każda z czterech form odpowiada na inne pytanie, a najdroższy błąd to kupienie odpowiedzi na pytanie, którego firma sobie nie zadała.
 
-Jeżeli chcesz przegadać swoją sytuację, umów **[bezpłatną konsultację](/#kontakt)**. To 30 minut rozmowy o tym, gdzie jesteś, kto dziś odpowiada za sprzedaż online i która z czterech form ma u Ciebie sens.
+Jeżeli chcesz przegadać swoją sytuację, umów **[bezpłatną konsultację](/kontakt/)**. To 30 minut rozmowy o tym, gdzie jesteś, kto dziś odpowiada za sprzedaż online i która z czterech form ma u Ciebie sens.
 
 ## FAQ – najczęstsze pytania o interim managera
 

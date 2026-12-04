@@ -128,7 +128,7 @@ Weź pięć stron, które przyciągają najwięcej wejść z wyszukiwarki, i spr
 
 Cała reszta – kalendarz publikacji, formaty, dystrybucja – zaczyna pracować na cele biznesowe dopiero wtedy, gdy strona odpowiada na pytania zadawane tuż przed kliknięciem „wyślij zapytanie”. Marketing treści w firmie B2B ma bowiem jedno zadanie – doprowadzić kupującego do momentu, w którym nie ma już powodu, żeby nie napisać. Diabeł faktycznie siedzi w szczegółach i to dobra wiadomość, bo szczegóły są tą częścią biznesu, na którą masz wpływ od dziś, bez budżetu i bez wdrożenia.
 
-Jeżeli chcesz przejść tę listę razem, **[umów bezpłatną konsultację](/#kontakt)** – jedna rozmowa wystarczy, żeby wskazać dwa albo trzy miejsca do poprawy. A jeżeli wolisz mieć całość opisaną i uszeregowaną według wpływu na biznes, tym zajmuje się **[audyt sklepu internetowego B2C i B2B](/uslugi/audyt-sklepu-internetowego/)**.
+Jeżeli chcesz przejść tę listę razem, **[umów bezpłatną konsultację](/kontakt/)** – jedna rozmowa wystarczy, żeby wskazać dwa albo trzy miejsca do poprawy. A jeżeli wolisz mieć całość opisaną i uszeregowaną według wpływu na biznes, tym zajmuje się **[audyt sklepu internetowego B2C i B2B](/uslugi/audyt-sklepu-internetowego/)**.
 
 ## FAQ – najczęstsze pytania o content marketing B2B
 

@@ -181,7 +181,7 @@ Zacznij od rachunku, nie od tłumaczenia strony. Marża minus dostawa, zwrot, pr
 
 Potem wybierz jeden rynek i jeden z kanałów sprzedaży. Strategia cross-border rozpisana na trzy kraje naraz kończy się zwykle tak, że żaden nie dostaje dość uwagi, a koszty mnożą się przez liczbę rynków. Na koniec policz obsługę i zwroty na dwanaście miesięcy do przodu, zanim uruchomisz kampanie – to pozycja, którą najtrudniej wyciąć w trakcie.
 
-Jeśli chcesz przejść to na swoich liczbach, umów się na **[bezpłatną konsultację](/#kontakt)**. Trzydzieści minut zwykle wystarczy, żeby ustalić, czy pierwszy rynek zagraniczny ma dla Ciebie sens i który to powinien być kraj. Jeżeli po tej rozmowie zechcesz rozpisać całość, prowadzę **[doradztwo e-commerce](/oferta/)** w krótkich sprintach, na konkretach z Twojej firmy.
+Jeśli chcesz przejść to na swoich liczbach, umów się na **[bezpłatną konsultację](/kontakt/)**. Trzydzieści minut zwykle wystarczy, żeby ustalić, czy pierwszy rynek zagraniczny ma dla Ciebie sens i który to powinien być kraj. Jeżeli po tej rozmowie zechcesz rozpisać całość, prowadzę **[doradztwo e-commerce](/oferta/)** w krótkich sprintach, na konkretach z Twojej firmy.
 
 ## FAQ – najczęstsze pytania o cross-border e-commerce
 

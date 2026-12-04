@@ -229,7 +229,7 @@ Rozpisz obie oferty w tabeli z pięcioma pozycjami na trzy lata i porównaj sumy
 
 Jeżeli chcesz zrobić to na danych swojej firmy, w usłudze **[strategia i wybór technologii dla e-commerce](/uslugi/projekt-funkcjonalny-i-wybor-wykonawcy/)** liczę całkowity koszt posiadania w horyzoncie trzech i pięciu lat i rozmawiam z wykonawcami o ich ofertach. Nie pracuję na prowizji od dostawców platform ani wykonawców i nie sprzedaję wdrożeń.
 
-Zacznij od **[bezpłatnej konsultacji](/#kontakt)** – przynieś dwie oferty, które masz na stole, a sprawdzimy, których pozycji w nich brakuje.
+Zacznij od **[bezpłatnej konsultacji](/kontakt/)** – przynieś dwie oferty, które masz na stole, a sprawdzimy, których pozycji w nich brakuje.
 
 ## FAQ – najczęstsze pytania o platformę B2B w abonamencie i dedykowaną
 

@@ -176,7 +176,7 @@ Czterdzieści pięć minut, bez prezentacji i bez zobowiązania. Policzymy razem
 
 Jeśli po tej rozmowie uznam, że nie mogę pomóc, powiem to od razu.rzy
 
-[Umów bezpłatną rozmowę](/#kontakt)
+[Umów bezpłatną rozmowę](/kontakt/)
 
 ## FAQ
 

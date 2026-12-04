@@ -145,7 +145,7 @@ W porównaniu z kosztem dotarcia do nowego klienta przez reklamy (na przykład G
 
 Jeżeli dzisiaj wysyłasz mailingi „do wszystkich” raz na kwartał i nie wiesz, czy generują zamówienia – zacznij od trzech rzeczy. Sprawdź, czy Twoja domena wysyłkowa ma poprawne rekordy SPF, DKIM i DMARC. Sprawdź, czy formularz zapisu na newsletter zbiera zgody zgodnie z PKE i RODO. I uruchom jedną automatyzację – wiadomość powitalną albo przypomnienie o porzuconym koszyku – zamiast planować od razu dziesięć kampanii.
 
-Jeżeli nie wiesz, od czego zacząć, albo potrzebujesz kogoś, kto popatrzy na Twój mailing z zewnątrz – zapraszam na **[bezpłatną konsultację](/#kontakt)**. Porozmawiamy o tym, co w Twoim przypadku ma sens, co wymaga **[doradztwa e-commerce](/oferta/)**, a co jest gotowe do wdrożenia.
+Jeżeli nie wiesz, od czego zacząć, albo potrzebujesz kogoś, kto popatrzy na Twój mailing z zewnątrz – zapraszam na **[bezpłatną konsultację](/kontakt/)**. Porozmawiamy o tym, co w Twoim przypadku ma sens, co wymaga **[doradztwa e-commerce](/oferta/)**, a co jest gotowe do wdrożenia.
 
 Jeżeli potrzebujesz wsparcia w zaprojektowaniu i uruchomieniu automatyzacji, sekwencji powitalnych i kampanii win-back – sprawdź ofertę **[email marketingu i marketing automation](/uslugi/email-marketing-i-marketing-automation/)**.
 

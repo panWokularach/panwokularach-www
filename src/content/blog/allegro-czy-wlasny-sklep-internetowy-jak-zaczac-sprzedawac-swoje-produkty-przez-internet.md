@@ -297,7 +297,7 @@ Jeśli stoisz przed decyzją o pierwszym kanale sprzedaży online i chcesz ją o
 Pogadajmy, o sprzedaży i marketingu w internetach!
 Opowiedz mi o swoich celach, czy problemach z którymi się zmagasz.
 
-[Kliknij tutaj](/#kontakt)
+[Kliknij tutaj](/kontakt/)
 [![Konsultant eCommerce w firmie B2B. 9 powodów współpracy](/img/blog/wp/2026/07/blog-konsultant_panWokularach-1200x729.webp)](/nie-czekaj-na-idealne-warunki/)
 
 ### Doradztwo e-commerce to jak nawigacja dla Twojego biznesu online

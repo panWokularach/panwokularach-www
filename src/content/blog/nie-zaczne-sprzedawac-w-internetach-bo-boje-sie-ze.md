@@ -142,7 +142,7 @@ Natomiast dane mówią też coś innego: zwlekanie z decyzją nie zmniejsza żad
 
 Sposób na przejście od strachu do działania nie polega na tym, żeby przestać się bać. Polega na tym, żeby ograniczyć zakres pierwszej decyzji do takiego, przy którym ryzyko jest policzalne, odpowiedzialność podzielona, a kryteria sukcesu zapisane – zanim wydasz pierwszą złotówkę.
 
-Jeśli rozpoznajesz swoją firmę w którejś z opisanych obaw i chcesz uporządkować temat, zanim trafisz do wykonawcy z briefem – chętnie porozmawiam o tym, jak mógłby wyglądać pierwszy konkretny krok. Umów **[bezpłatną konsultację](/#kontakt)** albo sprawdź, jak działa model **[interim managera i stałej współpracy](/uslugi/interim-manager/)**, w którym odpowiedzialność za wynik leży po obu stronach.
+Jeśli rozpoznajesz swoją firmę w którejś z opisanych obaw i chcesz uporządkować temat, zanim trafisz do wykonawcy z briefem – chętnie porozmawiam o tym, jak mógłby wyglądać pierwszy konkretny krok. Umów **[bezpłatną konsultację](/kontakt/)** albo sprawdź, jak działa model **[interim managera i stałej współpracy](/uslugi/interim-manager/)**, w którym odpowiedzialność za wynik leży po obu stronach.
 
 ## FAQ – najczęstsze pytania o obawy przed sprzedażą online w B2B
 

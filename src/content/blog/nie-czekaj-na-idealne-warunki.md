@@ -155,7 +155,7 @@ Idealne warunki do startu nie istnieją, bo w firmie zawsze trwa sezon, zawsze b
 
 Konkurencja nie musi być szybsza o rok. Wystarczy, że będzie szybsza o jeden sezon zakupowy Twojego największego klienta – pisałem o tym w felietonie **[Albo Ty, albo zrobi to konkurencja!](/jakie-bledy-najczesciej-popelniaja-ludzie-rozpoczynajacy-biznes-online/)**.
 
-Chcesz sprawdzić te sygnały na swoich danych? Umów się na **[bezpłatną konsultację](/#kontakt)** – w trzydzieści minut przejdziemy przez rachunek kosztu czekania i przez to, gdzie w Twojej firmie jest wąskie gardło. Jeżeli okaże się, że potrzebny jest plan, a nie pojedyncza rozmowa, pracujemy dalej w ramach **[doradztwa e-commerce](/oferta/)**, w sprintach, których efektem jest decyzja, a nie kolejny dokument.
+Chcesz sprawdzić te sygnały na swoich danych? Umów się na **[bezpłatną konsultację](/kontakt/)** – w trzydzieści minut przejdziemy przez rachunek kosztu czekania i przez to, gdzie w Twojej firmie jest wąskie gardło. Jeżeli okaże się, że potrzebny jest plan, a nie pojedyncza rozmowa, pracujemy dalej w ramach **[doradztwa e-commerce](/oferta/)**, w sprintach, których efektem jest decyzja, a nie kolejny dokument.
 
 ## FAQ – najczęstsze pytania o sprzedaż online B2B
 

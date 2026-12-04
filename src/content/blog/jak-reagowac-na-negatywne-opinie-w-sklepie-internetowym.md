@@ -234,7 +234,7 @@ Efekty mierz medianą czasu pierwszej odpowiedzi, odsetkiem opinii z odpowiedzi�
 
 Nie kasuj jej i nie odpisuj w nerwach. Sprawdź zamówienie, napisz odpowiedź według pięciu kroków i podpisz się imieniem. Potem zajrzyj do modułu opinii i sprawdź, czy mówi klientom prawdę o weryfikacji i o tym, jak liczy średnią.
 
-Jeśli skargi się powtarzają, przyczyny szukaj w ścieżce zakupowej i obsłudze. **Możemy przejść ją razem w ramach [audytu sklepu internetowego](/uslugi/audyt-sklepu-internetowego/) albo zacząć od rozmowy** – **[bezpłatna konsultacja](/#kontakt)** to 30 minut, po których dostajesz maila z podsumowaniem i propozycją kolejnych kroków.
+Jeśli skargi się powtarzają, przyczyny szukaj w ścieżce zakupowej i obsłudze. **Możemy przejść ją razem w ramach [audytu sklepu internetowego](/uslugi/audyt-sklepu-internetowego/) albo zacząć od rozmowy** – **[bezpłatna konsultacja](/kontakt/)** to 30 minut, po których dostajesz maila z podsumowaniem i propozycją kolejnych kroków.
 
 ## FAQ – najczęstsze pytania o odpowiadanie na negatywne opinie
 

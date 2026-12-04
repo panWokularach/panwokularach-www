@@ -1,6 +1,5 @@
 {
-  "/bezplatna-konsultacja/": "/#kontakt",
-  "/kontakt/": "/#kontakt",
+  "/bezplatna-konsultacja/": "/kontakt/",
   "/wdrozenie-serwisu-b2b-i-sklepu-internetowego/": "/uslugi/prowadzenie-wdrozenia/",
   "/doradztwo-ecommerce/": "/oferta/",
   "/audyt-sklepu-internetowego-b2c-i-b2b/": "/uslugi/audyt-sklepu-internetowego/",

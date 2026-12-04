@@ -151,7 +151,7 @@ Bo, przypomnę raz jeszcze, jego to naprawdę nie obchodzi. On chce tylko rozwi�
 Pogadajmy, o sprzedaży i marketingu w internetach!
 Opowiedz mi o swoich celach, czy problemach z którymi się zmagasz.
 
-[Kliknij tutaj](/#kontakt)
+[Kliknij tutaj](/kontakt/)
 [![](/img/blog/wp/2024/12/sprzeaz_panWokularach-1200x719.webp)](/nie-czekaj-na-idealne-warunki/)
 
 ### Wsparcie w marketingu i sprzedaży online

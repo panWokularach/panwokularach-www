@@ -141,7 +141,7 @@ Dobrze ustawione kampanie reklamowe B2B zaczynają się od trzech ruchów, któr
 
 Częsty pierwotny problem jest głębszy – w firmie nikt nie odpowiada za wynik marketingu, a kampanie prowadzi ktoś przy okazji. Wtedy warto na parę miesięcy wprowadzić kogoś, kto ten wynik bierze na siebie. Na to odpowiada **[interim marketing manager](/uslugi/interim-manager/)** – osoba, która na czas od kilku do kilkunastu miesięcy prowadzi marketing z odpowiedzialnością za wynik wyrażony liczbami.
 
-Jeśli chcesz to poukładać na konkretnym przykładzie swojej firmy, umów się na **[bezpłatną konsultację](/#kontakt)**. Krótka rozmowa zwykle wystarcza, żeby zobaczyć, gdzie w Twoim przypadku wycieka budżet i od czego zacząć.
+Jeśli chcesz to poukładać na konkretnym przykładzie swojej firmy, umów się na **[bezpłatną konsultację](/kontakt/)**. Krótka rozmowa zwykle wystarcza, żeby zobaczyć, gdzie w Twoim przypadku wycieka budżet i od czego zacząć.
 
 ## FAQ – najczęstsze pytania o reklamę B2B
 

@@ -224,7 +224,7 @@ Nie blokuje, ale wymaga porządku: zgody marketingowe, jasna polityka prywatnoś
 Pogadajmy, o sprzedaży i marketingu w internetach!
 Opowiedz mi o swoich celach, czy problemach z którymi się zmagasz.
 
-[Kliknij tutaj](/#kontakt)
+[Kliknij tutaj](/kontakt/)
 [![Email marketing w B2B nie działa?](/img/blog/wp/2026/04/email_marketing_panWokularach-1200x719.webp)](/nie-czekaj-na-idealne-warunki/)
 
 ### Email marketing i marketing automation

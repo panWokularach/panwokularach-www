@@ -186,7 +186,7 @@ Kolejność, którą stosuję u klientów, jest zawsze ta sama. Najpierw rozpozn
 
 Jeśli po tej diagnozie okaże się, że w firmie nie ma osoby, która podejmuje decyzje marketingowe i bierze na siebie wynik, zwykle najszybciej działa wprowadzenie kogoś z zewnątrz na czas określony. Na to odpowiada **[interim marketing manager](/uslugi/interim-manager/)**.
 
-A jeśli chcesz przejść przez te sześć powodów na przykładzie swojej firmy, umów się na **[bezpłatną konsultację](/#kontakt)**. Krótka rozmowa zwykle wystarcza, żeby zobaczyć, który z nich jest u Ciebie prawdziwą przyczyną.
+A jeśli chcesz przejść przez te sześć powodów na przykładzie swojej firmy, umów się na **[bezpłatną konsultację](/kontakt/)**. Krótka rozmowa zwykle wystarcza, żeby zobaczyć, który z nich jest u Ciebie prawdziwą przyczyną.
 
 ## FAQ – najczęstsze pytania o skuteczność marketingu B2B
 

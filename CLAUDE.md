@@ -5,6 +5,9 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 ## Zasady pisania (obowiązkowe)
 
 - Tylko po polsku, w pierwszej osobie liczby pojedynczej („pomagam”, nie „pomagamy”).
+- Zwracamy się do jednej osoby („masz”, „Twoja firma”), nigdy do wielu („macie”, „Wasza”). Forma neutralna płciowo: bez form typu „zrobiłeś”, „gotowy”, „sam”; zamiast tego „samodzielnie”, „czym się zajmujesz?”, „masz pewność”.
+- Newsletter wychodzi raz na dwa tygodnie.
+- Logo: tylko wariant z nagłówka (komponent `src/components/Logo.astro`). Na ciemnym tle ten sam wariant na jasnej plakietce (`<Logo onDark />`).
 - Prosty język dla mniej wprawnego odbiorcy, bez żargonu (zamiast „software house” piszemy „firma programistyczna”, zamiast „integracja z ERP” piszemy o programach, które mają się ze sobą łączyć).
 - Nie używać pauz ani półpauz jako znaków interpunkcyjnych. Zamiast myślnika: przecinek, dwukropek, nawias albo nowe zdanie. Półpauza tylko w zakresach (2–3 tygodnie, 5–50 tys.).
 - Nie wymyślać liczb ani faktów. Każda liczba musi mieć źródło albo pochodzić od Sebastiana.
@@ -17,7 +20,7 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 - `src/components/Header.astro`, `Footer.astro`: menu i stopka.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
-- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, polityka-prywatnosci-panwokularach.
+- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, kontakt, polityka-prywatnosci-panwokularach. Wszystkie przyciski „Umów rozmowę” prowadzą do /kontakt/.
 - Blog: wpisy w `src/content/blog/<adres>.md` (Markdown z nagłówkiem: tytuł, opis, data, kategorie, segment, okładka). Szablon wpisu: `src/pages/[slug].astro`, adres wpisu to `/<adres>/`, tak jak w starym WordPressie. Nowy wpis = nowy plik .md. Obrazki wpisów: `public/img/blog/wp/`.
 - `src/content/strony/`: teksty prostych stron (polityka prywatności).
 - `src/data/przekierowania.json`: stare adresy podstron WordPressa i ich nowe odpowiedniki (do przekierowań 301 przy starcie).

@@ -44,4 +44,21 @@ document.querySelectorAll<HTMLElement>('[data-nl-send]').forEach((btn) => {
     if (done) done.hidden = false;
   });
 });
+
+// Kontakt: dopóki strona nie wysyła maili sama, przycisk otwiera program pocztowy z gotową wiadomością
+document.querySelectorAll<HTMLElement>('[data-contact-send]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const wrap = btn.closest('[data-contact-form]') as HTMLElement | null;
+    const form = wrap?.querySelector('form');
+    if (!wrap || !form) return;
+    if (!form.reportValidity()) return;
+    const v = (n: string) => (form.querySelector<HTMLInputElement | HTMLTextAreaElement>(`[name="${n}"]`)?.value ?? '').trim();
+    const role = document.querySelector<HTMLElement>('[data-role][aria-pressed="true"]')?.textContent?.trim() ?? '';
+    const body = [`Imię: ${v('imie')}`, `E-mail: ${v('email')}`, v('telefon') && `Telefon: ${v('telefon')}`, role && `Czym się zajmuję: ${role}`, '', v('temat')].filter((x) => x !== false && x !== undefined).join('\n');
+    location.href = `mailto:sebastian@panwokularach.pl?subject=${encodeURIComponent('Bezpłatna rozmowa: ' + v('imie'))}&body=${encodeURIComponent(body)}`;
+    wrap.hidden = true;
+    const done = wrap.parentElement?.querySelector<HTMLElement>('[data-contact-done]');
+    if (done) done.hidden = false;
+  });
+});
 </script>

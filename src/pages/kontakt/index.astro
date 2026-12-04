@@ -1,0 +1,147 @@
+---
+import Base from '../../layouts/Base.astro';
+import Filters from '../../components/Filters.astro';
+const roles = [{"label": "Produkcja lub hurtownia","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Sklep internetowy","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Coś innego","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"}];
+const topics = [{"n": "01","q": "Jak ułożyć strategię i plan sprzedaży w internecie?"},{"n": "02","q": "Czy mój pomysł na sprzedaż online ma sens?"},{"n": "03","q": "Od czego zacząć sprzedaż w internecie?"},{"n": "04","q": "Czy opłaca się inwestować w sklep internetowy?"},{"n": "05","q": "Jak poukładać e-commerce i marketing w firmie?"},{"n": "06","q": "Dlaczego sprzedaż nie rośnie, choć marketing kosztuje coraz więcej?"},{"n": "07","q": "Jak platforma B2B może zwiększyć sprzedaż?"},{"n": "08","q": "Jaką technologię wybrać dla sklepu albo platformy?"}];
+const steps = [{"n": "01","t": "Piszesz","d": "Wypełniasz formularz albo wysyłasz maila. Wystarczy kilka zdań o tym, co nie działa."},{"n": "02","t": "Ustalamy termin","d": "Odpisuję w ciągu jednego dnia roboczego i proponuję termin rozmowy."},{"n": "03","t": "Rozmawiamy 30 minut","d": "Pytam o liczby, klientów i to, co już było próbowane. Mówię wprost, od czego bym zaczął."},{"n": "04","t": "Dostajesz podsumowanie","d": "Mail z najważniejszymi wnioskami i propozycją kolejnych kroków. Decyzja należy do Ciebie."}];
+const faq = [{"q": "Z jakim tematem mogę przyjść?","a": "Z każdym, który dotyczy sprzedaży i marketingu w internecie: od pierwszego pomysłu, przez wybór platformy, po sklep, który działa, ale nie rośnie."},{"q": "Czy rozmowa jest bezpłatna?","a": "Tak. To 30 minut bez opłat i bez zobowiązań."},{"q": "Kto prowadzi rozmowę?","a": "Ja, osobiście. Pracuję sam, więc rozmawiasz z osobą, która potem robi pracę."},{"q": "Czy po rozmowie dostanę ofertę?","a": "Dostajesz maila z podsumowaniem i propozycją kolejnych kroków. Jeśli chcesz, przygotowuję ofertę z zakresem, czasem i ceną netto."},{"q": "Czy pracujesz z firmami z mojej branży?","a": "Pracuję tylko z jednym klientem z danej branży. Dlatego na początku pytam, czym zajmuje się Twoja firma."},{"q": "Czy muszę coś przygotować?","a": "Nie musisz. Jeśli masz pod ręką podstawowe liczby, na przykład sprzedaż, liczbę zamówień i koszty reklamy, rozmowa będzie konkretniejsza."}];
+const title = "Kontakt: umów bezpłatną rozmowę | panWokularach";
+const description = "30 minut rozmowy o sprzedaży i marketingu w internecie, bez opłat i bez zobowiązań. Odpisuję osobiście w ciągu jednego dnia roboczego.";
+---
+<Base title={title} description={description}>
+<style is:global>
+.f input,.f textarea { font:inherit;font-size:16px;text-transform:none;letter-spacing:0;padding:14px;border:1px solid #111;background:#fff;color:#111;min-height:48px;box-sizing:border-box;width:100% }
+.f label { display:flex;flex-direction:column;gap:8px }
+.pwe dt { font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px }
+.pwe dd { margin:0 0 16px;font-size:16px;line-height:1.5 }
+</style>
+
+<div class="w">
+<section class="sec">
+<div class="num">001</div>
+<div style="display:flex;flex-wrap:wrap;gap:48px;padding:32px 0 56px 32px">
+<div style="flex:1.1 1 520px;display:flex;flex-direction:column;gap:28px">
+<p class="m" style="margin:0;color:#444">Kontakt / bezpłatna rozmowa</p>
+<h1 class="a" style="margin:0;font-size:clamp(56px,7vw,104px);line-height:1.15">Pogadajmy<br>o Twojej<br><span style="color:#FF3B1F">sprzedaży.</span></h1>
+<p style="margin:0;font-size:19px;line-height:1.5;max-width:540px">30 minut rozmowy o sprzedaży i marketingu w internecie. Opowiadasz, z czym się mierzysz, a ja mówię, od czego bym zaczął. Bez opłat i bez zobowiązań.</p>
+<div style="display:flex;flex-direction:column;border-top:1px solid #111">
+<div style="display:flex;gap:20px;padding:16px 0;border-bottom:1px solid #111"><span class="a" style="font-size:28px;line-height:1;color:#1238F0;width:44px;flex:none">01</span><p style="margin:0;font-size:17px;line-height:1.45"><b>Rozmawiasz ze mną.</b> Nie z handlowcem ani opiekunem klienta, tylko z osobą, która potem robi pracę.</p></div>
+<div style="display:flex;gap:20px;padding:16px 0;border-bottom:1px solid #111"><span class="a" style="font-size:28px;line-height:1;color:#1238F0;width:44px;flex:none">02</span><p style="margin:0;font-size:17px;line-height:1.45"><b>Odpisuję osobiście</b> w ciągu jednego dnia roboczego.</p></div>
+<div style="display:flex;gap:20px;padding:16px 0;border-bottom:1px solid #111"><span class="a" style="font-size:28px;line-height:1;color:#1238F0;width:44px;flex:none">03</span><p style="margin:0;font-size:17px;line-height:1.45"><b>Po rozmowie dostajesz maila</b> z podsumowaniem i propozycją kolejnych kroków.</p></div>
+</div>
+<p class="m" style="margin:0;color:#444">Wolisz od razu napisać? <a href="mailto:sebastian@panwokularach.pl" style="text-transform:none;letter-spacing:0;font-size:15px">sebastian@panwokularach.pl</a></p>
+</div>
+<div style="flex:1 1 420px;min-width:0">
+<div id="formularz" style="background:#F2EE3B;padding:32px;box-sizing:border-box">
+<div data-contact-form>
+<p class="m" style="margin:0 0 6px">Formularz</p>
+<h2 class="a" style="margin:0 0 24px;font-size:40px;line-height:1.15">Umów 30 minut rozmowy</h2>
+<form class="f" style="display:flex;flex-direction:column;gap:16px">
+<label class="m">Imię *<input type="text" name="imie" autocomplete="given-name" required></label>
+<label class="m">E-mail firmowy *<input type="email" name="email" autocomplete="email" required></label>
+<label class="m">Telefon (nieobowiązkowo)<input type="tel" name="telefon" autocomplete="tel"></label>
+<div style="display:flex;flex-direction:column;gap:8px"><span class="m">Czym się zajmujesz?</span>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+{roles.map((r) => (<Fragment><button type="button" data-role style={r.style}>{r.label}</button></Fragment>))}
+</div></div>
+<label class="m">O czym chcesz porozmawiać? *<textarea name="temat" rows="4" required placeholder="Na przykład: mamy platformę B2B, a klienci dalej zamawiają przez telefon." style="resize:vertical"></textarea></label>
+<label style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-size:14px;line-height:1.45"><input type="checkbox" required style="width:18px;height:18px;min-height:0;margin:1px 0 0;accent-color:#111;flex:none">Zgadzam się na przetwarzanie moich danych, żeby otrzymać odpowiedź na tę wiadomość. *</label>
+<button type="button" data-contact-send style="background:#111;color:#F2EE3B;border:0;padding:16px 28px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;min-height:52px;align-self:flex-start">Umawiam rozmowę ↗</button>
+<p style="margin:0;font-size:13px;line-height:1.5;color:#333">Administratorem danych jest panWokularach Sebastian Śnieciński, ul. Długa 88/7, 31-146 Kraków. Szczegóły znajdziesz w <a href="/polityka-prywatnosci-panwokularach/">polityce prywatności</a>. Bez zobowiązań.</p>
+</form>
+</div>
+<div data-contact-done hidden>
+<p class="m" style="margin:0 0 10px">Gotowe</p>
+<p class="a" style="margin:0 0 14px;font-size:40px;line-height:1.15">Wiadomość jest gotowa.</p>
+<p style="margin:0;font-size:17px;line-height:1.5">Otworzyłem Twój program pocztowy z gotową treścią. Wyślij ją, a odpiszę osobiście w ciągu jednego dnia roboczego i zaproponuję termin rozmowy. Nie otworzył się? Napisz na <a href="mailto:sebastian@panwokularach.pl">sebastian@panwokularach.pl</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">002</div>
+<div style="padding:32px 0 56px 32px">
+<p class="m" style="margin:0 0 12px;color:#444">Z czym możesz przyjść</p>
+<h2 class="a" style="margin:0 0 32px;font-size:clamp(40px,4.6vw,68px);line-height:1.15">Zapytaj mnie o to,<br>co nie daje Ci spać.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));border-top:1px solid #111">
+{topics.map((t) => (<Fragment><div style="display:flex;gap:16px;padding:18px 16px 18px 0;border-bottom:1px solid #111"><span class="m" style="color:#c42a12;flex:none;padding-top:3px">{t.n}</span><span style="font-size:18px;font-weight:600;line-height:1.35">{t.q}</span></div></Fragment>))}
+</div>
+</div>
+</section>
+</div>
+
+<section style="background:#111;color:#F3EFE6">
+<div class="w" style="padding-top:56px;padding-bottom:56px">
+<p class="m" style="margin:0 0 12px;color:#999">003 / Jak to wygląda</p>
+<h2 class="a" style="margin:0 0 36px;font-size:clamp(40px,4.6vw,68px);line-height:1.15">Cztery kroki,<br><span style="color:#F2EE3B">żadnych niespodzianek.</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:0 24px">
+{steps.map((s) => (<Fragment><div style="border-top:4px solid #F2EE3B;padding:20px 0"><span class="a" style="font-size:56px;line-height:1;color:#F2EE3B">{s.n}</span><p style="margin:14px 0 8px;font-size:20px;font-weight:600">{s.t}</p><p style="margin:0;font-size:16px;line-height:1.5;color:#ccc">{s.d}</p></div></Fragment>))}
+</div>
+</div>
+</section>
+
+<div class="w">
+<section class="sec" style="border-top:0">
+<div class="num">004</div>
+<div style="padding:32px 0 56px 32px;display:flex;flex-direction:column;gap:28px">
+<div><p class="m" style="margin:0 0 12px;color:#444">Z kim pracuję najczęściej</p>
+<h2 class="a" style="margin:0;font-size:clamp(40px,4.6vw,68px);line-height:1.15">Dwie ścieżki, jedna zasada:<br>siedzę po Twojej stronie.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))">
+<a href="/oferta/#b2b" style="background:#1238F0;color:#fff;text-decoration:none;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:240px;box-sizing:border-box"><span class="m">01 / Producenci, dystrybutorzy, firmy B2B</span><span style="font-size:20px;line-height:1.45">Sprzedajesz firmom i chcesz przenieść zamówienia z telefonu i maila do internetu, bez kłótni z partnerami i handlowcami.</span><span style="margin-top:auto;font-weight:600">Usługi dla B2B ↗</span></a>
+<a href="/oferta/#sklepy" style="background:#F2EE3B;color:#111;text-decoration:none;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:240px;box-sizing:border-box"><span class="m">02 / Sklepy internetowe</span><span style="font-size:20px;line-height:1.45">Prowadzisz sklep i chcesz wiedzieć, gdzie uciekają klienci i pieniądze, a potem poprawić to, co najbardziej podnosi wynik.</span><span style="margin-top:auto;font-weight:600">Usługi dla sklepów ↗</span></a>
+</div>
+<p style="margin:0;font-size:17px;line-height:1.5;max-width:760px;color:#333">Najczęściej to małe i średnie firmy, które mają już kilkuosobowy zespół albo są gotowe go zbudować.</p>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">005</div>
+<div style="padding:32px 0 56px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end"><h2 class="a" style="margin:0;font-size:clamp(40px,4.6vw,68px);line-height:1.15">Co z takich<br>rozmów wynika</h2><a href="/realizacje/" style="font-weight:600">Wszystkie realizacje ↗</a></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));border-top:1px solid #111">
+<a href="/realizacje/" style="padding:24px 24px 24px 0;border-bottom:1px solid #111;text-decoration:none;display:flex;flex-direction:column;gap:8px"><span class="a" style="font-size:64px;line-height:1.1;color:#FF3B1F">80%</span><span class="m">Xpartner / LATEX OPONY</span><span style="font-size:16px;line-height:1.45">zamówień przez platformę B2B po dwóch latach</span></a>
+<a href="/realizacje/" style="padding:24px 24px 24px 0;border-bottom:1px solid #111;text-decoration:none;display:flex;flex-direction:column;gap:8px"><span class="a" style="font-size:64px;line-height:1.1;color:#FF3B1F">3 h → 5 min</span><span class="m">Feelgood</span><span style="font-size:16px;line-height:1.45">czas przygotowania wyceny dla klienta</span></a>
+<a href="/realizacje/" style="padding:24px 24px 24px 0;border-bottom:1px solid #111;text-decoration:none;display:flex;flex-direction:column;gap:8px"><span class="a" style="font-size:64px;line-height:1.1;color:#FF3B1F">+66%</span><span class="m">EURO-tools</span><span style="font-size:16px;line-height:1.45">liczby zamówień miesiąc do miesiąca po wdrożeniu</span></a>
+</div>
+<figure style="margin:0;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;border-top:1px solid #111;padding-top:28px">
+<blockquote style="margin:0;flex:3 1 520px;font-size:clamp(24px,2.6vw,36px);line-height:1.3;font-weight:600">„Kończę spotkanie z głową pełną nowych pomysłów i możliwości.”</blockquote>
+<figcaption class="m" style="flex:1 1 220px;color:#444">[Imię i nazwisko]<br>[stanowisko, firma]</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">006</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px">
+<h2 class="a" style="margin:0;flex:1 1 300px;font-size:64px;line-height:1.1">Pytania<br>przed rozmową</h2>
+<div style="flex:2 1 560px;border-top:1px solid #111">
+{faq.map((q) => (<Fragment><details style="border-bottom:1px solid #111;padding:20px 0"><summary style="font-size:20px;font-weight:600;cursor:pointer">{q.q}</summary><p style="margin:12px 0 0;line-height:1.6;color:#333">{q.a}</p></details></Fragment>))}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">007</div>
+<div style="display:flex;flex-wrap:wrap;gap:40px;padding:32px 0 56px 32px;align-items:center">
+<div style="flex:0 1 420px;height:364px;position:relative;min-width:0">
+<div style="position:absolute;top:56px;right:0;bottom:0;left:48px;background:#1238F0"></div>
+<img src="/img/sebastian-2.webp" alt="Sebastian Śnieciński poprawia okulary" style="position:absolute;bottom:0;left:0;width:100%;height:auto;filter:drop-shadow(5px 0 0 #fff) drop-shadow(-5px 0 0 #fff) drop-shadow(0 -5px 0 #fff)">
+<span class="m" style="position:absolute;top:68px;right:14px;color:#fff">Fig. 04</span>
+</div>
+<div style="flex:2 1 460px;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-weight:800;font-size:clamp(36px,4.4vw,64px);line-height:1.05;letter-spacing:-.02em;text-transform:uppercase">Odpisuję na każdego<br><span style="color:#FF3B1F">maila osobiście.</span></h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:20px;border-top:1px solid #111;padding-top:20px">
+<div class="m" style="line-height:1.9"><b style="font-family:Archivo,sans-serif;font-size:15px;text-transform:none;letter-spacing:0">panWokularach Sebastian Śnieciński</b><br>ul. Długa 88/7<br>31-146 Kraków<br>Kraków / pon–pt</div>
+<div class="m" style="line-height:1.9"><a href="mailto:sebastian@panwokularach.pl" style="text-transform:none;letter-spacing:0;font-size:15px">sebastian@panwokularach.pl</a><br><a href="https://www.linkedin.com/in/sebastiansniecinski/">LinkedIn</a><br><a href="https://www.youtube.com/@panWokularach_pl">YouTube</a><br><a href="https://www.instagram.com/panwokularach/">Instagram</a><br><a href="https://www.facebook.com/panwokularach.blog">Facebook</a></div>
+</div>
+<a href="#formularz" style="align-self:flex-start;background:#111;color:#F3EFE6;text-decoration:none;padding:16px 24px;font-weight:600">Wróć do formularza ↑</a>
+</div>
+</div>
+</section>
+</div>
+
+
+<Filters />
+</Base>

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Filters from '../../components/Filters.astro';
-const roles = [{"label": "Producent lub hurtownia","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Sklep internetowy","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Pracuję w marketingu","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"}];
+const roles = [{"label": "Produkcja lub hurtownia","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Sklep internetowy","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"},{"label": "Marketing","pick": null,"style": "min-height:44px;padding:10px 14px;cursor:pointer;font:inherit;font-size:14px;border:1px solid #111;background:#fff;color:#111"}];
 const title = "Newsletter o e-commerce i sprzedaży online | panWokularach";
 const description = "Raz na jakiś czas konkretny list o sprzedaży w internecie: bez lania wody, z przykładami do wdrożenia od razu.";
 ---
@@ -12,8 +12,8 @@ const description = "Raz na jakiś czas konkretny list o sprzedaży w internecie
 <div class="num">001</div>
 <div style="padding:40px 0 56px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
 <div style="flex:1.2 1 520px;display:flex;flex-direction:column;gap:24px">
-<p class="m" style="margin:0">Newsletter · co tydzień</p>
-<h1 class="a" style="margin:0;font-size:clamp(60px,7.4vw,112px);line-height:1.05">Raz w tygodniu.<br>Jedna konkretna<br><span style="color:#FF3B1F">rzecz.</span></h1>
+<p class="m" style="margin:0">Newsletter · co dwa tygodnie</p>
+<h1 class="a" style="margin:0;font-size:clamp(60px,7.4vw,112px);line-height:1.05">Raz na dwa tygodnie.<br>Jedna konkretna<br><span style="color:#FF3B1F">rzecz.</span></h1>
 <p style="margin:0;font-size:19px;line-height:1.5;max-width:540px">Krótki mail o sprzedaży, marketingu i komunikacji w internecie. Jeden problem z życia firmy i sposób, jak go rozwiązać. Bez żargonu i bez lania wody.</p>
 </div>
 <div id="zapis" style="flex:1 1 420px;background:#F2EE3B;border:1px solid #111;padding:32px;box-sizing:border-box">
@@ -23,7 +23,7 @@ const description = "Raz na jakiś czas konkretny list o sprzedaży w internecie
 <label class="m" style="display:flex;flex-direction:column;gap:8px">Imię<input type="text" autocomplete="given-name" style="padding:14px;border:1px solid #111;background:#fff;font:inherit;font-size:16px;text-transform:none;letter-spacing:0;min-height:48px;box-sizing:border-box"></label>
 <label class="m" style="display:flex;flex-direction:column;gap:8px">E-mail<input type="email" autocomplete="email" style="padding:14px;border:1px solid #111;background:#fff;font:inherit;font-size:16px;text-transform:none;letter-spacing:0;min-height:48px;box-sizing:border-box"></label>
 <fieldset style="border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
-<legend class="m" style="padding:0;margin-bottom:8px">Kim jesteś? (pomaga mi dobrać tematy)</legend>
+<legend class="m" style="padding:0;margin-bottom:8px">Czym się zajmujesz? (pomaga mi dobrać tematy)</legend>
 <div style="display:flex;flex-wrap:wrap;gap:8px">
 {roles.map((r) => (<Fragment><button type="button" data-role style={r.style}>{r.label}</button></Fragment>))}
 </div>
@@ -91,7 +91,7 @@ const description = "Raz na jakiś czas konkretny list o sprzedaży w internecie
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px">
 <div style="background:#111;color:#F3EFE6;padding:24px;min-height:180px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box"><span class="a" style="font-size:40px;color:#F2EE3B">1</span><p style="margin:0;font-size:18px;line-height:1.4">Wpisujesz imię i e-mail.</p></div>
 <div style="background:#111;color:#F3EFE6;padding:24px;min-height:180px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box"><span class="a" style="font-size:40px;color:#F2EE3B">2</span><p style="margin:0;font-size:18px;line-height:1.4">Potwierdzasz zapis jednym kliknięciem w mailu.</p></div>
-<div style="background:#111;color:#F3EFE6;padding:24px;min-height:180px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box"><span class="a" style="font-size:40px;color:#F2EE3B">3</span><p style="margin:0;font-size:18px;line-height:1.4">Raz w tygodniu dostajesz jedną wiadomość.</p></div>
+<div style="background:#111;color:#F3EFE6;padding:24px;min-height:180px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box"><span class="a" style="font-size:40px;color:#F2EE3B">3</span><p style="margin:0;font-size:18px;line-height:1.4">Raz na dwa tygodnie dostajesz jedną wiadomość.</p></div>
 <div style="background:#111;color:#F3EFE6;padding:24px;min-height:180px;display:flex;flex-direction:column;gap:12px;box-sizing:border-box"><span class="a" style="font-size:40px;color:#F2EE3B">4</span><p style="margin:0;font-size:18px;line-height:1.4">Wypisujesz się w każdej chwili, linkiem w stopce maila.</p></div>
 </div>
 <a href="#zapis" style="display:inline-block;margin-top:32px;background:#FF3B1F;color:#111;text-decoration:none;padding:16px 28px;font-weight:600">Zapisuję się ↗</a>

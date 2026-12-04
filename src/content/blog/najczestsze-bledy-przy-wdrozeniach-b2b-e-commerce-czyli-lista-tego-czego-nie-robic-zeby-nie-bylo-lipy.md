@@ -204,7 +204,7 @@ Kolejność ma większe znaczenie niż wybór platformy. Najpierw opisz, jak dzi
 
 Na koniec zaplanuj dwie rzeczy, o których zapomina się najczęściej. Kto uczy klientów zamawiać w nowym serwisie i po jakich liczbach poznacie za rok, że projekt się udał.
 
-Jeżeli chcesz to omówić na swoim przypadku, umów **[bezpłatną konsultację](/#kontakt)**. Trzydzieści minut wystarczy, żeby nazwać największe ryzyko w projekcie. A jeżeli szukasz kogoś, kto poprowadzi projekt od analizy po działający serwis, tym jest **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**.
+Jeżeli chcesz to omówić na swoim przypadku, umów **[bezpłatną konsultację](/kontakt/)**. Trzydzieści minut wystarczy, żeby nazwać największe ryzyko w projekcie. A jeżeli szukasz kogoś, kto poprowadzi projekt od analizy po działający serwis, tym jest **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**.
 
 ## FAQ – najczęstsze pytania o błędy przy wdrożeniu platformy B2B
 

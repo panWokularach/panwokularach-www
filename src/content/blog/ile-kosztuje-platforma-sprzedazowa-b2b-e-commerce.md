@@ -270,7 +270,7 @@ Kolejność jest prosta. Najpierw proces zakupowy i wyjątki, potem stan danych 
 
 Jeżeli jesteś przed wyborem platformy albo trzymasz w ręku kilka ofert, które mówią co innego, zacznij od **[strategii i wyboru technologii dla e-commerce](/uslugi/projekt-funkcjonalny-i-wybor-wykonawcy/)**. Jeżeli decyzja już zapadła i potrzebujesz kogoś, kto przeprowadzi projekt od analizy do działającego serwisu, sprawdź **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**. A gdy masz serwis, ale brakuje planu, co rozwijać najpierw, pomoże **[doradztwo e-commerce](/oferta/)** prowadzone w sprintach 1-2 tygodniowych.
 
-**Chcesz sprawdzić, które pozycje budżetu są w Twoim przypadku największym ryzykiem? Umów [bezpłatną konsultację](/#kontakt). W trzydzieści minut da się nazwać, od czego zależy rząd wielkości Twojego projektu.**
+**Chcesz sprawdzić, które pozycje budżetu są w Twoim przypadku największym ryzykiem? Umów [bezpłatną konsultację](/kontakt/). W trzydzieści minut da się nazwać, od czego zależy rząd wielkości Twojego projektu.**
 
 ## FAQ – najczęstsze pytania o koszty platformy B2B
 

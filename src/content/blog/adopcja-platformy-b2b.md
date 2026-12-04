@@ -176,7 +176,7 @@ Policz udział zamówień złożonych samodzielnie przez klientów, którzy maj�
 
 Potem wróć do rzeczy, które opisałem wyżej. Przygotuj konta z danymi klientów, przejdź z kontrahentami pierwsze zamówienia, ustaw zasady prowizji tak, żeby handlowiec nie tracił na zamówieniu złożonym w serwisie, i wskaż osobę, która ma adopcję w swoich obowiązkach. To praca rozłożona na kilka miesięcy.
 
-Jeśli chcesz omówić sytuację u siebie, umów się na **[bezpłatną konsultację](/#kontakt)**. Przejdziemy przez Twoje liczby i powiem wprost, czy problem siedzi w serwisie, w danych, czy w sposobie, w jaki wprowadzacie do niego ludzi.
+Jeśli chcesz omówić sytuację u siebie, umów się na **[bezpłatną konsultację](/kontakt/)**. Przejdziemy przez Twoje liczby i powiem wprost, czy problem siedzi w serwisie, w danych, czy w sposobie, w jaki wprowadzacie do niego ludzi.
 
 ## FAQ – najczęstsze pytania o adopcję platformy B2B
 

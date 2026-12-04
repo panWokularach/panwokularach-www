@@ -174,7 +174,7 @@ Pytanie „jak nazwać sklep internetowy” jest w istocie pytaniem o to, ile sw
 
 Nazwa Twojej firmy i nazwa dla sklepu internetowego mogą się różnić, o ile wiesz, po co. Wyróżnienie na tle konkurencji bierze się z konsekwencji w używaniu jednego oznaczenia, a nie z pomysłowości samego wyrazu. Zanim zapłacisz za domenę, przejdź trzy sprawdzenia Twojej nazwy: bazy znaków, domenę i media społecznościowe.
 
-Jeżeli stoisz przed tą decyzją i chcesz przegadać ją z kimś, kto przeszedł to po stronie firm, umów się na **[bezpłatną konsultację](/#kontakt)**. Takie tematy prowadzę w krótkich sprintach w ramach **[doradztwa e-commerce](/oferta/)** – od listy pomysłów do nazwy sprawdzonej pod kątem domeny, znaku towarowego i planów na kolejne rynki.
+Jeżeli stoisz przed tą decyzją i chcesz przegadać ją z kimś, kto przeszedł to po stronie firm, umów się na **[bezpłatną konsultację](/kontakt/)**. Takie tematy prowadzę w krótkich sprintach w ramach **[doradztwa e-commerce](/oferta/)** – od listy pomysłów do nazwy sprawdzonej pod kątem domeny, znaku towarowego i planów na kolejne rynki.
 
 ## FAQ – najczęstsze pytania o nazwę sklepu internetowego
 

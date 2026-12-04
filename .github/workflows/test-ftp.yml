@@ -11,7 +11,7 @@ jobs:
       - name: Czy wszystkie adresy działają na podglądzie
         run: |
           ok=0; zle=0
-          for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ media/ newsletter/ polityka-prywatnosci-panwokularach/ robots.txt $(ls src/content/blog | sed 's/\.md$/\//') $(ls src/data/uslugi.json >/dev/null && jq -r '.[].slug' src/data/uslugi.json | sed 's#^#uslugi/#;s#$#/#'); do
+          for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ media/ newsletter/ kontakt/ polityka-prywatnosci-panwokularach/ robots.txt $(ls src/content/blog | sed 's/\.md$/\//') $(ls src/data/uslugi.json >/dev/null && jq -r '.[].slug' src/data/uslugi.json | sed 's#^#uslugi/#;s#$#/#'); do
             c=$(curl -sk -o /dev/null -w '%{http_code}' --max-time 20 "https://nowa.panwokularach.pl/$p")
             if [ "$c" = 200 ]; then ok=$((ok+1)); else zle=$((zle+1)); echo "| BŁĄD $c /$p"; fi
           done

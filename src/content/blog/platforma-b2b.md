@@ -211,7 +211,7 @@ Kolejność uruchamiania sprzedaży online rozpisałem krok po kroku we wpisie *
 
 Jeżeli decyzja już zapadła i potrzebujesz kogoś, kto przeprowadzi projekt od rozpoznania i planu, przez wdrożenie, po rozliczenie wyniku, sprawdź **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**. Prowadzenie takiego projektu zajmuje zwykle od trzech do dziewięciu miesięcy, zależnie od skali.
 
-A jeżeli jesteś na wcześniejszym etapie i chcesz najpierw sprawdzić, czy w ogóle jest co robić, umów **[bezpłatną konsultację](/#kontakt)**. Trzydzieści minut wystarczy, żeby nazwać, od czego zależy rząd wielkości Twojego projektu, i powiedzieć wprost, jeżeli uznam, że nie mogę pomóc.
+A jeżeli jesteś na wcześniejszym etapie i chcesz najpierw sprawdzić, czy w ogóle jest co robić, umów **[bezpłatną konsultację](/kontakt/)**. Trzydzieści minut wystarczy, żeby nazwać, od czego zależy rząd wielkości Twojego projektu, i powiedzieć wprost, jeżeli uznam, że nie mogę pomóc.
 
 ## FAQ – najczęstsze pytania o platformę B2B
 

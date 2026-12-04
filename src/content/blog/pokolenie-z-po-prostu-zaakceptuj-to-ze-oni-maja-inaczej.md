@@ -127,7 +127,7 @@ Zmiana pokoleniowa po stronie kupujących nie jest prognozą na przyszłą dekad
 
 Dobra wiadomość jest taka, że nie musisz wywracać firmy. Wystarczy udostępnić to, co i tak wiesz o swoim produkcie, w formie, którą da się przeczytać, porównać i przekazać dalej bez Twojego udziału. Relacja, doświadczenie i rozmowa w odpowiednim momencie zostają tam, gdzie były.
 
-Jeśli chcesz to poukładać na spokojnie, zacznijmy od rozmowy. Umów **[bezpłatną konsultację](/#kontakt)**, na której przejdziemy przez Twoją obecną ścieżkę zakupową i pokażę Ci, gdzie tracisz młodszych kupujących. Jeśli już wiesz, co chcesz zmienić, i szukasz kogoś do pracy nad tym w krótkich odsłonach, sprawdź, jak wygląda moje **[doradztwo e-commerce](/oferta/)**.
+Jeśli chcesz to poukładać na spokojnie, zacznijmy od rozmowy. Umów **[bezpłatną konsultację](/kontakt/)**, na której przejdziemy przez Twoją obecną ścieżkę zakupową i pokażę Ci, gdzie tracisz młodszych kupujących. Jeśli już wiesz, co chcesz zmienić, i szukasz kogoś do pracy nad tym w krótkich odsłonach, sprawdź, jak wygląda moje **[doradztwo e-commerce](/oferta/)**.
 
 ## FAQ – najczęstsze pytania o pokolenie Z w B2B
 

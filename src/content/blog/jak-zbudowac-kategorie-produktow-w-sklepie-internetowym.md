@@ -142,7 +142,7 @@ Pamiętaj, że budując drzewo kategorii, decydujesz jednocześnie o adresach UR
 
 Niezależnie od tego, czy sprzedajesz na **[Allegro, czy we własnym sklepie internetowym](/allegro-czy-wlasny-sklep-internetowy-jak-zaczac-sprzedawac-swoje-produkty-przez-internet/)** – w marketplace drzewo kategorii jest Ci narzucone. We własnym sklepie projektujesz je sam, co daje wolność, ale i odpowiedzialność.
 
-Jeśli masz makietę sklepu z drzewem kategorii do zatwierdzenia i nie wiesz, po czym poznać, czy jest dobre, jeśli Twój obecny sklep ma kategorie, które przez lata dorastały na doczepkę, albo jeśli planujesz **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)** od zera – zapisz się na **[bezpłatną konsultację](/#kontakt)**. W 30 minut przejrzymy, gdzie jesteś i co wymaga uwagi w pierwszej kolejności.
+Jeśli masz makietę sklepu z drzewem kategorii do zatwierdzenia i nie wiesz, po czym poznać, czy jest dobre, jeśli Twój obecny sklep ma kategorie, które przez lata dorastały na doczepkę, albo jeśli planujesz **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)** od zera – zapisz się na **[bezpłatną konsultację](/kontakt/)**. W 30 minut przejrzymy, gdzie jesteś i co wymaga uwagi w pierwszej kolejności.
 
 ## FAQ – najczęstsze pytania o drzewo kategorii
 

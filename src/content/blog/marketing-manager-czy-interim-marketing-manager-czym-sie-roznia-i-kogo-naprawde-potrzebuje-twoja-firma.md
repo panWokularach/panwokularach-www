@@ -153,7 +153,7 @@ Na rynku pracuje wielu managerów, którzy po latach etatu przeszli na model int
 Pogadajmy, o sprzedaży i marketingu w internetach!
 Opowiedz mi o swoich celach, czy problemach z którymi się zmagasz.
 
-[Kliknij tutaj](/#kontakt)
+[Kliknij tutaj](/kontakt/)
 [![Interim Manager i stała współpraca](/img/blog/wp/2026/07/blog-interim-manager_2_panWokularach-1200x729.webp)](/uslugi/interim-manager/)
 
 ### Interim Manager i stała współpraca

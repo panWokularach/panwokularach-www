@@ -114,7 +114,7 @@ Bez tych liczb każda decyzja o budżecie, o zmianach na stronie, o kampaniach m
 
 Każdy błąd, o którym pisałem, ma jedną wspólną cechę. To decyzja, którą można było podjąć inaczej, gdyby ktoś zadał właściwe pytanie we właściwym momencie. Błędy strategiczne – zły cel, zły odbiorca, brak danych – są droższe od błędów taktycznych, bo ciągną za sobą kolejne złe decyzje. Nie chodzi o to, żeby planować w nieskończoność i nigdy nie wystartować. Chodzi o to, żeby te pięć decyzji – cel, odbiorca, zakres oferty, technologia i sposób mierzenia – podjąć świadomie, zanim pociągną za sobą kolejne.
 
-**Jeśli masz firmę, która sprzedaje od lat, i zastanawiasz się, jak przenieść tę sprzedaż do internetu bez przepalania budżetu, zacznij od rozmowy. [Bezpłatna konsultacja](/#kontakt) to trzydzieści minut, w których mogę pomóc Ci zidentyfikować, na którym z tych pięciu punktów stoisz – i co zrobić jako pierwsze.**
+**Jeśli masz firmę, która sprzedaje od lat, i zastanawiasz się, jak przenieść tę sprzedaż do internetu bez przepalania budżetu, zacznij od rozmowy. [Bezpłatna konsultacja](/kontakt/) to trzydzieści minut, w których mogę pomóc Ci zidentyfikować, na którym z tych pięciu punktów stoisz – i co zrobić jako pierwsze.**
 
 ## FAQ – najczęstsze pytania o błędy przy starcie sprzedaży online
 

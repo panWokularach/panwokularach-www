@@ -134,7 +134,7 @@ Jeśli natomiast szukasz kogoś do codziennej obsługi sklepu, wystawiania produ
 
 **Dziewięć powodów, jedna wspólna myśl**: współpraca z zewnętrznym konsultantem eCommerce to dla wielu firm najszybsza i najbezpieczniejsza droga przez cyfrową transformację. **Szybki start, audyt zamiast onboardingu**, doświadczenie z wielu branż, **korzystny rachunek kosztów**, dostęp do sprawdzonych dostawców, obiektywizm, **odpowiedzialność za rekomendacje**, wsparcie we wdrożeniu i łatwe zakończenie współpracy. To argumenty, które słyszę od Klientów, a nie marketingowe hasła.
 
-**Czy to oznacza, że każda firma powinna natychmiast szukać konsultanta?** Nie. Ale jeśli Twoja firma stoi przed wyzwaniem cyfrowej transformacji, a wewnętrznych kompetencji brakuje lub potrzebujesz świeżego spojrzenia, to [**warto przynajmniej rozważyć taką rozmowę**](/#kontakt). Najgorsze, co może się stać, to godzina spędzona na ciekawej dyskusji o Twoim biznesie.
+**Czy to oznacza, że każda firma powinna natychmiast szukać konsultanta?** Nie. Ale jeśli Twoja firma stoi przed wyzwaniem cyfrowej transformacji, a wewnętrznych kompetencji brakuje lub potrzebujesz świeżego spojrzenia, to [**warto przynajmniej rozważyć taką rozmowę**](/kontakt/). Najgorsze, co może się stać, to godzina spędzona na ciekawej dyskusji o Twoim biznesie.
 
 ## FAQ, czyli najczęściej zadawane pytania
 
@@ -164,7 +164,7 @@ Najlepiej od rozmowy i audytu. Audyt ekosystemu eCommerce lub gotowości do cyfr
 
 ### O autorze
 
-**Nazywam się Sebastian Śnieciński** i jestem konsultantem eCommerce B2B z ponad 20-letnim doświadczeniem w cyfrowej transformacji firm produkcyjnych, dystrybucyjnych i hurtowych. Buduję markę panwokularach | internety tłumaczy, blog i serwis doradczy dla firm B2B, które chcą zacząć sprzedawać online lub robić to skuteczniej. Jeśli po lekturze tego artykułu masz pytania o to, jak zewnętrzne wsparcie mogłoby wyglądać w Twojej firmie, zapraszam do kontaktu przez panwokularach.pl. [Zaczniemy od rozmowy, a nie od faktury](/#kontakt).
+**Nazywam się Sebastian Śnieciński** i jestem konsultantem eCommerce B2B z ponad 20-letnim doświadczeniem w cyfrowej transformacji firm produkcyjnych, dystrybucyjnych i hurtowych. Buduję markę panwokularach | internety tłumaczy, blog i serwis doradczy dla firm B2B, które chcą zacząć sprzedawać online lub robić to skuteczniej. Jeśli po lekturze tego artykułu masz pytania o to, jak zewnętrzne wsparcie mogłoby wyglądać w Twojej firmie, zapraszam do kontaktu przez panwokularach.pl. [Zaczniemy od rozmowy, a nie od faktury](/kontakt/).
 
 ![Aż 75% klientów B2B chce kupować samodzielnie, bez udziału sprzedawcy](/img/blog/wp/2025/08/blog-az-75-klientow_panWokularach-2-1200x719.webp)![Aż 75% klientów chce kupować samodzielnie](/img/blog/wp/2025/08/blog-az-75-klientow_panWokularach-1-1200x719.webp)![blog az 75% klientow_panWokularach](/img/blog/wp/2025/08/blog-az-75-klientow_panWokularach-1200x719.webp)![Marki chcą więzi, ale nie pokazują nic, co łączy](/img/blog/wp/2025/08/blog-marki-nie-daja_panWokularach-1200x719.webp)![Marketing się nie opłaca i jest cholernie drogi](/img/blog/wp/2025/08/blog-nie-mierzysz_panWokularach-1200x719.webp)![Serwis e-commerce B2B nie zastąpi myślenia](/img/blog/wp/2025/08/blog-myslenie_panWokularach-1200x719.webp)![blog co jesli_panWokularach](/img/blog/wp/2025/08/blog-co-jesli_panWokularach-1200x719.webp)![blog co mysli_panWokularach](/img/blog/wp/2025/07/blog-co-mysli_panWokularach-1200x719.webp)
 
@@ -173,7 +173,7 @@ Najlepiej od rozmowy i audytu. Audyt ekosystemu eCommerce lub gotowości do cyfr
 Pogadajmy, o sprzedaży i marketingu w internetach!
 Opowiedz mi o swoich celach, czy problemach z którymi się zmagasz.
 
-[Kliknij tutaj](/#kontakt)
+[Kliknij tutaj](/kontakt/)
 [![](/img/blog/wp/2024/12/sprzeaz_panWokularach-1200x719.webp)](/nie-czekaj-na-idealne-warunki/)
 
 ### Wsparcie w marketingu i sprzedaży online

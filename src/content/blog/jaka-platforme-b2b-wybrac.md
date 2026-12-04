@@ -256,7 +256,7 @@ Jeżeli chcesz przejść przez to z kimś, kto nie sprzedaje platform ani wdroż
 
 Jeżeli nie masz pewności, czy firma jest gotowa na ten krok, przeczytaj najpierw wpis o tym, **[kiedy zacząć sprzedaż online B2B i po czym poznać, że firma jest gotowa](/nie-czekaj-na-idealne-warunki/)**.
 
-Najprościej zacząć od rozmowy. Umów **[bezpłatną konsultację](/#kontakt)**, a przejdziemy razem przez Twoje odpowiedzi i oferty, które masz na biurku.
+Najprościej zacząć od rozmowy. Umów **[bezpłatną konsultację](/kontakt/)**, a przejdziemy razem przez Twoje odpowiedzi i oferty, które masz na biurku.
 
 ## FAQ – najczęstsze pytania o wybór platformy B2B
 

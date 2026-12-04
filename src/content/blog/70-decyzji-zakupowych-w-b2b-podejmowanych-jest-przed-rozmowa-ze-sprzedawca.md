@@ -194,7 +194,7 @@ Jeżeli Twoi handlowcy mówią, że leady z internetu są słabe, sprawdź hipot
 
 To nie jest argument przeciwko działowi sprzedaży, tylko za przesunięciem części jego pracy na stronę. Handlowiec, który nie musi tłumaczyć podstaw, zajmuje się dopasowaniem rozwiązania i domykaniem tematów, których żadna strona nie domknie. Tak wygląda dziś sprzedaż B2B i pozyskiwanie nowych klientów w kanale online.
 
-Jeżeli chcesz sprawdzić, na jakim etapie procesu zakupowego tracisz dziś klientów, umów się na **[bezpłatną konsultację](/#kontakt)**. Przejdziemy przez Twoją ścieżkę klienta i to, czego na niej brakuje, a jeżeli zdecydujesz się pracować dalej, ułożymy to w ramach **[doradztwa e-commerce](/oferta/)**.
+Jeżeli chcesz sprawdzić, na jakim etapie procesu zakupowego tracisz dziś klientów, umów się na **[bezpłatną konsultację](/kontakt/)**. Przejdziemy przez Twoją ścieżkę klienta i to, czego na niej brakuje, a jeżeli zdecydujesz się pracować dalej, ułożymy to w ramach **[doradztwa e-commerce](/oferta/)**.
 
 ## FAQ – najczęstsze pytania o proces zakupowy B2B
 

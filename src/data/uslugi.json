@@ -120,7 +120,7 @@
    {
     "name": "Podział klientów",
     "time": "tydzień 1–2",
-    "desc": "Grupuję klientów według obrotu i sposobu zamawiania. Ustalam, kto zostaje przy handlowcu, a kto może zamawiać sam."
+    "desc": "Grupuję klientów według obrotu i sposobu zamawiania. Ustalam, kto zostaje przy handlowcu, a kto może zamawiać samodzielnie."
    },
    {
     "name": "Zasady cenowe",
@@ -307,7 +307,7 @@
   ],
   "P": "Wykonawca pracuje, ale nikt w firmie nie ma czasu ani wiedzy, żeby go pilnować. Odbiory są na słowo, a terminy się przesuwają.",
   "W": "Pilnuję harmonogramu i odbiorów, połączenia z programem magazynowym, testów, szkolenia handlowców i startu. Jestem po Twojej stronie, nie wykonawcy.",
-  "E": "Platforma rusza, a klienci zamawiają sami. W LATEX OPONY pomyłki w zamówieniach spadły praktycznie do zera.",
+  "E": "Platforma rusza, a klienci zamawiają samodzielnie. W LATEX OPONY pomyłki w zamówieniach spadły praktycznie do zera.",
   "steps": [
    {
     "name": "Start",
@@ -402,7 +402,7 @@
   ],
   "P": "Platforma działa, ale klienci dalej wolą telefon i maila. Nie wiesz, czy winna jest platforma, ceny, dane czy ludzie.",
   "W": "Sprawdzam liczby, przechodzę zamówienie oczami klienta, oceniam opisy produktów, ceny indywidualne i połączenia z innymi programami. Rozmawiam z handlowcami i kilkoma klientami. Audyt robię osobiście.",
-  "E": "Wiesz, dlaczego klienci nie zamawiają sami i co zmienić najpierw.",
+  "E": "Wiesz, dlaczego klienci nie zamawiają samodzielnie i co zmienić najpierw.",
   "steps": [
    {
     "name": "Start i dostępy",
@@ -548,7 +548,7 @@
   "proof": null,
   "faq": [
    {
-    "q": "Czy mogę wdrożyć zmiany sam?",
+    "q": "Czy mogę wdrożyć zmiany samodzielnie?",
     "a": "Tak. Raport jest napisany tak, żeby dało się go zrozumieć bez mnie. Część klientów wdraża sama, część wraca po pomoc."
    },
    {
@@ -584,7 +584,7 @@
   ],
   "P": "Masz krótką listę pytań i mały budżet, a pełny audyt to na razie za dużo.",
   "W": "Trzy spotkania i krótki przegląd najważniejszych miejsc w sklepie: strona główna, kategoria, karta produktu i koszyk.",
-  "E": "Lista szybkich wygranych, które wdrożysz sam albo z obecnym wykonawcą.",
+  "E": "Lista szybkich wygranych, które wdrożysz samodzielnie albo z obecnym wykonawcą.",
   "steps": [
    {
     "name": "Spotkanie 1",
@@ -622,7 +622,7 @@
   "factors": "Cena jest stała dla jednego sklepu w jednym języku. Każda kolejna wersja językowa podnosi cenę.",
   "forwho": [
    "Małe i średnie sklepy",
-   "Właściciele, którzy rozwijają sklep sami albo z jedną agencją"
+   "Firmy, które rozwijają sklep samodzielnie albo z jedną agencją"
   ],
   "notfor": [
    "Duży sklep z wieloma kanałami. Lepszy będzie audyt (2.1)."

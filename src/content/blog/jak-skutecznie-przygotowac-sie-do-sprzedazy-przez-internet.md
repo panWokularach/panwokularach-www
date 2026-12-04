@@ -181,7 +181,7 @@ Zrób eksport katalogu i zobacz, ile pól trzeba ręcznie poprawić. Usiądź z 
 
 Gdy tabela odpowiedzialności jest wypełniona, a dane i procesy dopięte, budowa serwisu przestaje być loterią i staje się projektem z policzalnym zakresem – tak wygląda **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**, które kończy się w terminie.
 
-Jeżeli chcesz sprawdzić, na ile Twoja firma jest przygotowana, i usłyszeć, od czego zacząć w Twojej sytuacji, umów się na **[bezpłatną konsultację](/#kontakt)**. Trzydzieści minut zwykle wystarczy, żeby wskazać obszar, który przy starcie zaboli najbardziej.
+Jeżeli chcesz sprawdzić, na ile Twoja firma jest przygotowana, i usłyszeć, od czego zacząć w Twojej sytuacji, umów się na **[bezpłatną konsultację](/kontakt/)**. Trzydzieści minut zwykle wystarczy, żeby wskazać obszar, który przy starcie zaboli najbardziej.
 
 ## FAQ – najczęstsze pytania o start firmy w e-commerce
 

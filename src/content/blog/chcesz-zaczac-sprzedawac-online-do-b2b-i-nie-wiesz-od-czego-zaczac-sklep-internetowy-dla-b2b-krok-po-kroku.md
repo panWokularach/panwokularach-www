@@ -226,7 +226,7 @@ Gdybym miał streścić cały tekst w jednej liście działań, wyglądałaby ta
 
 Dziewiąty krok nie kończy projektu. Od uruchomienia liczysz 90 dni i co tydzień sprawdzasz pięć liczb z sekcji wyżej, bo to one mówią, czy kontrahenci zamawiają, czy tylko założyli konta.
 
-Nie ma w tym planie nic spektakularnego i to jest jego zaleta. Jeżeli chcesz przejść przez te kroki na swoich danych, umów **[bezpłatną konsultację](/#kontakt)** – trzydzieści minut wystarczy, żeby nazwać największe ryzyko w Twoim projekcie. A jeżeli decyzja już zapadła i szukasz kogoś, kto poprowadzi całość od analizy po działający serwis, tym jest **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**.
+Nie ma w tym planie nic spektakularnego i to jest jego zaleta. Jeżeli chcesz przejść przez te kroki na swoich danych, umów **[bezpłatną konsultację](/kontakt/)** – trzydzieści minut wystarczy, żeby nazwać największe ryzyko w Twoim projekcie. A jeżeli decyzja już zapadła i szukasz kogoś, kto poprowadzi całość od analizy po działający serwis, tym jest **[wdrożenie serwisu B2B i sklepu internetowego](/uslugi/prowadzenie-wdrozenia/)**.
 
 ## FAQ – najczęstsze pytania o uruchomienie sklepu B2B
 
