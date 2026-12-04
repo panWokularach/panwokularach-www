@@ -14,7 +14,7 @@ jobs:
           LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
           {
-          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/ https://nowa.panwokularach.pl/robots.txt; do
+          for u in $(for p in "" oferta/ jak-pracuje/ realizacje/ cennik/ o-mnie/ blog/ jaka-platforme-b2b-wybrac/ media/ newsletter/ img/blog/ile.webp; do echo https://nowa.panwokularach.pl/$p; done); do
             echo "--- $u"
             curl -sSk -o /tmp/b -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate'
             grep -oiE '<title>[^<]*|Disallow: /|symbol zast' /tmp/b | head -2
