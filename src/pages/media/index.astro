@@ -5,7 +5,7 @@ import Filters from '../../components/Filters.astro';
 // Nagrania w kolejności od Sebastiana. Miniatury: public/img/media/<id>.webp (pobiera je workflow „Pobranie miniatur z YouTube”).
 const yt = 'https://www.youtube.com/watch?v=';
 const all = [
-  { id: 'VoEMbpHbGaY', t: '244s', kind: 'Rozmowa', title: 'Marketing B2B: wyniki rosną, ale gdzie jest zysk? Jak skalować sprzedaż B2B?', host: 'Landingi', hostUrl: 'https://www.youtube.com/@LandingiVideos', role: 'Gość' },
+  { id: 'VoEMbpHbGaY', t: '244s', kind: 'Rozmowa', title: 'Marketing B2B: wyniki rosną, ale gdzie jest zysk? Jak skalować sprzedaż B2B?', host: 'Landingi', person: 'Błażej Abel, CEO Landingi', hostUrl: 'https://www.youtube.com/@LandingiVideos', role: 'Gość' },
   { id: '5FJzudy3gT0', t: '', kind: 'Rozmowa', title: 'Marketing B2B i personal branding: jak zdobywać klientów i skalować usługi?', host: 'Paul Pachowicz', hostUrl: 'https://www.youtube.com/@paulpachowiczEVOsales', role: 'Gość' },
   { id: 'rA3oBCIppr8', t: '16s', kind: 'Rozmowa', title: 'Tu tracisz klienta i nawet o tym nie wiesz: najdroższa sekunda w e-commerce', host: 'Anna Julia Skaggs', hostUrl: 'https://www.youtube.com/@panWokularach_pl', role: 'Współprowadzący' },
   { id: 'uZUezZOSbjg', t: '8s', kind: 'Podcast', title: 'Jak używam Claude w e-commerce, żeby zarabiać HAJS', host: 'panWokularach', hostUrl: 'https://www.youtube.com/@panWokularach_pl', role: '' },
@@ -93,7 +93,7 @@ const description = "Mój podcast na YouTube i rozmowy z innymi twórcami o e-co
 <div style="flex:2 1 560px;border-top:1px solid #111">
 {talks.map((v) => (
 <a class="row" href={v.url} target="_blank" rel="noopener" style="flex-wrap:wrap">
-<span style="flex:1 1 200px;font-size:20px;font-weight:700">{v.host}</span>
+<span style="flex:1 1 200px;font-size:20px;font-weight:700">{(v as { person?: string }).person ?? v.host}</span>
 <span style="flex:1.6 1 280px;color:#333">{v.title}</span>
 <span class="m">{v.role}</span>
 <span>↗</span>
