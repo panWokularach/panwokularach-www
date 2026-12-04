@@ -8,13 +8,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Sprawdzenie adresu podglądu
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
           {
-          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
+          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/ https://nowa.panwokularach.pl/robots.txt; do
             echo "--- $u"
             curl -sSk -o /tmp/b -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate'
-            wc -c < /tmp/b; head -c 600 /tmp/b; echo
+            grep -oiE '<title>[^<]*|Disallow: /|symbol zast' /tmp/b | head -2
           done
           echo "--- certyfikat"
           echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -ext subjectAltName 2>&1 | tail -1
+          echo "--- lista FTP"; sudo apt-get install -y -qq lftp >/dev/null; timeout 60 lftp -c "set net:max-retries 1; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \\"$FTP_USERNAME\\" ftp://$FTP_SERVER; cls -1a"
           } 2>&1 | sed 's/^/| /'
