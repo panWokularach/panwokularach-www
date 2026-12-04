@@ -43,6 +43,14 @@ const noindex = import.meta.env.PUBLIC_NOINDEX !== 'false';
 <meta property="og:url" content={canonical}>
 {!noindex && <link rel="sitemap" href="/sitemap-index.xml">}
 {image && <meta property="og:image" content={new URL(image, Astro.site)}>}
+<script type="application/ld+json" set:html={JSON.stringify({
+  '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'panWokularach Sebastian Śnieciński',
+  url: Astro.site?.href, email: 'sebastian@panwokularach.pl', image: new URL('/icon-512.png', Astro.site).href,
+  description: 'Niezależny konsultant e-commerce dla producentów, hurtowni, dystrybutorów i sklepów internetowych.',
+  address: { '@type': 'PostalAddress', streetAddress: 'ul. Długa 88/7', postalCode: '31-146', addressLocality: 'Kraków', addressCountry: 'PL' },
+  founder: { '@type': 'Person', name: 'Sebastian Śnieciński' },
+  sameAs: ['https://www.linkedin.com/in/sebastiansniecinski/', 'https://www.youtube.com/@panWokularach_pl', 'https://www.instagram.com/panwokularach/', 'https://www.facebook.com/panwokularach.blog'],
+})} />
 <slot name="head" />
 </head>
 <body>

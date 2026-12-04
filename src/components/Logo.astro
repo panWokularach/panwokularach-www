@@ -1,7 +1,9 @@
 ---
-// Jedyny obowiązujący wariant logo (z nagłówka strony głównej): nazwa z czerwoną kropką i podpis.
-// Na ciemnym tle stawiamy go na jasnej plakietce, żeby wyglądał zawsze tak samo.
+// Jedyny obowiązujący wariant logo (z nagłówka): nazwa z czerwoną kropką i podpis.
+// Na ciemnym tle ten sam układ w wersji białej (onDark), kropka zostaje czerwona.
 interface Props { onDark?: boolean }
 const { onDark = false } = Astro.props;
+const name = onDark ? '#ffffff' : '#14142b';
+const sub = onDark ? '#bdbdbd' : '#444';
 ---
-<a href="/" aria-label="panWokularach, strona główna" style={`display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none${onDark ? ';background:#F3EFE6;padding:10px 14px' : ''}`}><span style="font-family:Poppins,system-ui,sans-serif;font-weight:700;font-size:22px;line-height:1.2;color:#14142b;text-transform:none;letter-spacing:0">panWokularach<span style="color:#e80505">.</span></span><span class="m" style="color:#444;white-space:nowrap">Niezależny konsultant e-commerce</span></a>
+<a href="/" aria-label="panWokularach, strona główna" style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;text-decoration:none"><span style={`font-family:Poppins,system-ui,sans-serif;font-weight:700;font-size:22px;line-height:1.2;color:${name};text-transform:none;letter-spacing:0`}>panWokularach<span style="color:#e80505">.</span></span><span class="m" style={`color:${sub};white-space:nowrap`}>Niezależny konsultant e-commerce</span></a>

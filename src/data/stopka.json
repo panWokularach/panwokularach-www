@@ -1,0 +1,156 @@
+{
+  "opis": "Pomagam producentom, hurtowniom i sklepom internetowym sprzedawać w internecie. Ponad 25 lat w e-commerce. Pracuję sam i po Twojej stronie.",
+  "kolumny": [
+    {
+      "tytul": "Usługi dla firm B2B",
+      "linki": [
+        [
+          "/uslugi/diagnoza/",
+          "Diagnoza sprzedaży online"
+        ],
+        [
+          "/uslugi/strategia-bez-konfliktu-z-dystrybutorami/",
+          "Strategia bez konfliktu z dystrybutorami"
+        ],
+        [
+          "/uslugi/projekt-funkcjonalny-i-wybor-wykonawcy/",
+          "Projekt platformy B2B i wybór wykonawcy"
+        ],
+        [
+          "/uslugi/prowadzenie-wdrozenia/",
+          "Prowadzenie wdrożenia platformy B2B"
+        ],
+        [
+          "/uslugi/audyt-platformy-b2b/",
+          "Audyt platformy B2B"
+        ]
+      ]
+    },
+    {
+      "tytul": "Usługi dla sklepów",
+      "linki": [
+        [
+          "/uslugi/audyt-sklepu-internetowego/",
+          "Audyt sklepu internetowego"
+        ],
+        [
+          "/uslugi/warsztat-szybkich-wygranych/",
+          "Warsztat szybkich wygranych"
+        ],
+        [
+          "/uslugi/nowy-sklep-lub-zmiana-platformy/",
+          "Nowy sklep lub zmiana platformy"
+        ],
+        [
+          "/uslugi/zewnetrzny-dzial-e-commerce/",
+          "Zewnętrzny dział e-commerce"
+        ]
+      ]
+    },
+    {
+      "tytul": "Dla obu ścieżek",
+      "linki": [
+        [
+          "/uslugi/konsultacje/",
+          "Konsultacje e-commerce"
+        ],
+        [
+          "/uslugi/email-marketing-i-marketing-automation/",
+          "Email marketing i marketing automation"
+        ],
+        [
+          "/uslugi/interim-manager/",
+          "Interim manager e-commerce"
+        ],
+        [
+          "/uslugi/wsparcie-w-rekrutacji/",
+          "Wsparcie w rekrutacji"
+        ]
+      ]
+    },
+    {
+      "tytul": "Poradniki",
+      "linki": [
+        [
+          "/jaka-platforme-b2b-wybrac/",
+          "Jaką platformę B2B wybrać?"
+        ],
+        [
+          "/porownanie-platform-b2b/",
+          "Porównanie platform B2B"
+        ],
+        [
+          "/ile-kosztuje-platforma-sprzedazowa-b2b-e-commerce/",
+          "Ile kosztuje platforma B2B?"
+        ],
+        [
+          "/platforma-b2b-abonament-czy-dedykowana/",
+          "Platforma B2B: abonament czy dedykowana"
+        ],
+        [
+          "/allegro-czy-wlasny-sklep-internetowy-jak-zaczac-sprzedawac-swoje-produkty-przez-internet/",
+          "Allegro czy własny sklep internetowy?"
+        ],
+        [
+          "/jak-zbudowac-kategorie-produktow-w-sklepie-internetowym/",
+          "Kategorie produktów w sklepie"
+        ],
+        [
+          "/blog/",
+          "Wszystkie artykuły"
+        ]
+      ]
+    },
+    {
+      "tytul": "panWokularach",
+      "linki": [
+        [
+          "/o-mnie/",
+          "O mnie"
+        ],
+        [
+          "/jak-pracuje/",
+          "Jak pracuję"
+        ],
+        [
+          "/realizacje/",
+          "Realizacje i case study"
+        ],
+        [
+          "/cennik/",
+          "Cennik usług"
+        ],
+        [
+          "/media/",
+          "Podcast i rozmowy"
+        ],
+        [
+          "/newsletter/",
+          "Newsletter"
+        ],
+        [
+          "/kontakt/",
+          "Kontakt i bezpłatna rozmowa"
+        ]
+      ]
+    }
+  ],
+  "social": [
+    [
+      "https://www.linkedin.com/in/sebastiansniecinski/",
+      "LinkedIn"
+    ],
+    [
+      "https://www.youtube.com/@panWokularach_pl",
+      "YouTube"
+    ],
+    [
+      "https://www.instagram.com/panwokularach/",
+      "Instagram"
+    ],
+    [
+      "https://www.facebook.com/panwokularach.blog",
+      "Facebook"
+    ]
+  ]
+}

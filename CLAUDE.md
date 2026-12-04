@@ -7,7 +7,7 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 - Tylko po polsku, w pierwszej osobie liczby pojedynczej („pomagam”, nie „pomagamy”).
 - Zwracamy się do jednej osoby („masz”, „Twoja firma”), nigdy do wielu („macie”, „Wasza”). Forma neutralna płciowo: bez form typu „zrobiłeś”, „gotowy”, „sam”; zamiast tego „samodzielnie”, „czym się zajmujesz?”, „masz pewność”.
 - Newsletter wychodzi raz na dwa tygodnie.
-- Logo: tylko wariant z nagłówka (komponent `src/components/Logo.astro`). Na ciemnym tle ten sam wariant na jasnej plakietce (`<Logo onDark />`).
+- Logo: tylko wariant z nagłówka (komponent `src/components/Logo.astro`). Na ciemnym tle ten sam układ w wersji białej, kropka zostaje czerwona (`<Logo onDark />`), bez plakietki.
 - Prosty język dla mniej wprawnego odbiorcy, bez żargonu (zamiast „software house” piszemy „firma programistyczna”, zamiast „integracja z ERP” piszemy o programach, które mają się ze sobą łączyć).
 - Nie używać pauz ani półpauz jako znaków interpunkcyjnych. Zamiast myślnika: przecinek, dwukropek, nawias albo nowe zdanie. Półpauza tylko w zakresach (2–3 tygodnie, 5–50 tys.).
 - Nie wymyślać liczb ani faktów. Każda liczba musi mieć źródło albo pochodzić od Sebastiana.
@@ -17,7 +17,7 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 ## Struktura
 
 - `src/layouts/Base.astro`: szablon strony (fonty, meta, nagłówek, stopka).
-- `src/components/Header.astro`, `Footer.astro`: menu i stopka.
+- `src/components/Header.astro`, `Footer.astro`: menu i stopka. Linki w stopce (usługi, poradniki, podstrony, social media) edytuje się w `src/data/stopka.json`.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
 - `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, kontakt, polityka-prywatnosci-panwokularach. Wszystkie przyciski „Umów rozmowę” prowadzą do /kontakt/.
