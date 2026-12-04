@@ -16,6 +16,7 @@ jobs:
             echo "--- $u"
             curl -sSk -o /dev/null -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate|^location|^server' || echo "błąd połączenia"
           done
+          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/ https://nowa.panwokularach.pl/404.html; do echo "--- TRESC $u"; curl -sSk --max-time 20 "$u" | grep -oiE '<title>[^<]*</title>|generator[^>]*|noindex' | head -4; done
           echo "--- certyfikat"
           echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName -enddate 2>&1 | head -5
           } 2>&1 | sed 's/^/| /'
