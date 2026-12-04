@@ -7,16 +7,16 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Sprawdzenie adresu
+      - name: Co widzi konto FTP
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
         run: |
+          sudo apt-get install -y -qq lftp >/dev/null
           {
-          echo "DNS nowa.panwokularach.pl -> $(dig +short A nowa.panwokularach.pl | tr '\n' ' ')"
-          echo "DNS panwokularach.pl -> $(dig +short A panwokularach.pl | tr '\n' ' ')"
-          for u in https://nowa.panwokularach.pl/ http://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
-            echo "--- $u"
-            curl -sSk -o /dev/null -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate|^location|^server' || echo "błąd połączenia"
-          done
-          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/ https://nowa.panwokularach.pl/404.html; do echo "--- TRESC $u"; curl -sSk --max-time 20 "$u" | grep -oiE '<title>[^<]*</title>|generator[^>]*|noindex' | head -4; done
-          echo "--- certyfikat"
-          echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName -enddate 2>&1 | head -5
+          echo "FTP_SERVER_DIR ma ${#FTP_SERVER_DIR} znaków, zaczyna się od: ${FTP_SERVER_DIR:0:1}"
+          echo "Login zawiera @: $([[ $FTP_USERNAME == *@* ]] && echo tak || echo nie)"
+          lftp -c "set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== start'; ls -la; echo '=== domains/'; ls -la domains/; echo '=== domains/panwokularach.pl/public_html (fragment)'; cls -1 domains/panwokularach.pl/public_html/ | head -40; echo '=== nowa/'; ls -la domains/panwokularach.pl/public_html/nowa/; echo '=== public_html/nowa'; ls -la public_html/nowa/"
           } 2>&1 | sed 's/^/| /'
