@@ -19,7 +19,6 @@ Sekrety (zakładka *Secrets*):
 | `FTP_SERVER` | adres serwera FTP z panelu cyber_Folks |
 | `FTP_USERNAME` | login konta FTP |
 | `FTP_PASSWORD` | hasło konta FTP |
-| `FTP_SERVER_DIR` | folder strony na serwerze, zakończony ukośnikiem |
 
 Zmienne (zakładka *Variables*):
 

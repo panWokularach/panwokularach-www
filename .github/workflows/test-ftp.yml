@@ -18,5 +18,5 @@ jobs:
           {
           echo "FTP_SERVER_DIR ma ${#FTP_SERVER_DIR} znaków, zaczyna się od: ${FTP_SERVER_DIR:0:1}"
           echo "Login zawiera @: $([[ $FTP_USERNAME == *@* ]] && echo tak || echo nie)"
-          timeout 60 lftp -c "set net:max-retries 1; set net:timeout 15; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== start'; pwd; ls -la; echo '=== drzewo'; find --maxdepth=2 . | grep -v '/_astro/' | head -80"
+          timeout 60 lftp -c "set net:max-retries 1; set net:timeout 15; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== start'; pwd; ls -la; echo '=== sprzątanie'; rm -r domains; echo '=== po sprzątaniu'; ls -la"
           } 2>&1 | sed 's/^/| /'
