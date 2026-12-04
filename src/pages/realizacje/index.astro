@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import Filters from '../../components/Filters.astro';
+const cases = [{"s": "b2b","href": "#xpartner","bg": "#1238F0","fg": "#fff","num": "#fff","name": "Xpartner","tag": "Platforma B2B / LATEX OPONY","problem": "zamówienia przez telefon i przedstawicieli, często na papierze.","big": "80%","effect": "zamówień przez platformę po dwóch latach od uruchomienia.","no": "01","box": "background:#1238F0;color:#fff;text-decoration:none;padding:28px;min-height:460px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;border-right:1px solid #111","numStyle": "margin-top:auto;font-size:56px;line-height:1.1;color:#fff"},{"s": "b2b","href": "#feelgood","bg": "#F3EFE6","fg": "#111","num": "#FF3B1F","name": "Feelgood","tag": "Sklep B2B / odzież reklamowa","problem": "wycena trwała 3 godziny, trzy wcześniejsze próby sklepu się nie udały.","big": "79% · 25%","effect": "79% pozyskanych klientów z moich działań, 25% przychodu z nowego kanału online (po roku).","no": "02","box": "background:#F3EFE6;color:#111;text-decoration:none;padding:28px;min-height:460px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;border-right:1px solid #111","numStyle": "margin-top:auto;font-size:56px;line-height:1.1;color:#FF3B1F"},{"s": "b2b","href": "#eurotools","bg": "#F2EE3B","fg": "#111","num": "#111","name": "EURO-tools","tag": "Sklep producenta / kosze do segregacji","problem": "mimo rosnącego popytu sprzedaż online stała w miejscu.","big": "+66% / +93%","effect": "liczby i wartości zamówień miesiąc do miesiąca, w pierwszych miesiącach po wdrożeniu.","no": "03","box": "background:#F2EE3B;color:#111;text-decoration:none;padding:28px;min-height:460px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;border-right:1px solid #111","numStyle": "margin-top:auto;font-size:56px;line-height:1.1;color:#111"},{"s": "sklep","href": "#","bg": "#FF3B1F","fg": "#111","num": "#111","name": "Lancerto","tag": "Sklep / moda męska","problem": "dużo zwrotów.","big": "Mniej zwrotów","effect": "dzięki chatbotowi, asystentowi zakupów zintegrowanemu ze sklepem.","no": "04","box": "background:#FF3B1F;color:#111;text-decoration:none;padding:28px;min-height:460px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;border-right:1px solid #111","numStyle": "margin-top:auto;font-size:56px;line-height:1.1;color:#111"}];
+const tabs = [{"label": "Wszystkie","pick": null,"style": "min-height:44px;padding:10px 16px;cursor:pointer;border:1px solid #111;background:#111;color:#F3EFE6","id": "*"},{"label": "01 Producenci i dystrybutorzy","pick": null,"style": "min-height:44px;padding:10px 16px;cursor:pointer;border:1px solid #111;background:transparent;color:#111","id": "b2b"},{"label": "02 Sklepy internetowe","pick": null,"style": "min-height:44px;padding:10px 16px;cursor:pointer;border:1px solid #111;background:transparent;color:#111","id": "sklep"}];
+const details = [{"id": "xpartner","num": "002","accent": "color:#1238F0","seg": "Realizacja / Producenci i dystrybutorzy","title": "Xpartner: platforma B2B dla LATEX OPONY","box": "background:#1238F0;color:#fff;padding:28px","url": "https://panwokularach.pl/xpartner-pl/","client": "LATEX OPONY, jeden z większych dystrybutorów opon w Polsce. Odbiorcy to serwisy oponiarskie w całym kraju. Sprzedaż szła przez telefon i przedstawicieli, a zamówienia często zapisywano na papierze.","problems": ["Pomyłki przy ręcznym przepisywaniu parametrów opon","Zamówienia po 18:00 odkładane albo tracone","Zimowy szczyt nie do obsłużenia bez nowych handlowców","Promocje docierały do klientów nawet po 7 dniach","Klienci dzwonili po faktury"],"steps": [{"n": "01","t": "Jedna cena na platformie i przez telefon"},{"n": "02","t": "Handlowcy jako współtwórcy platformy od początku"},{"n": "03","t": "Onboarding klientów w serwisach: handlowcy uczą, a nie zamawiają za klienta"},{"n": "04","t": "Konfigurator doboru opon, felg i łańcuchów"},{"n": "05","t": "Integracja z ERP: ceny, stany, limity kredytowe i blokada przy zaległościach"},{"n": "06","t": "API i EDI z dostawcami i sklepami klientów"},{"n": "07","t": "Faktury do pobrania na platformie"}],"results": [{"big": "80%","label": "zamówień przez platformę po 2 latach"},{"big": "7 dni → min.","label": "czas dotarcia promocji do klientów"},{"big": "3 min","label": "dobór produktu w konfiguratorze, 3 kliknięcia"}],"note": "Zimowy szczyt obsłużony bez nowych handlowców, zamówienia możliwe także po 18:00."},{"id": "feelgood","num": "003","accent": "color:#c42a12","seg": "Realizacja / Producent, sprzedaż B2B","title": "Feelgood.pl: sklep B2B dla producenta odzieży reklamowej","box": "background:#111;color:#F3EFE6;padding:28px","url": "https://panwokularach.pl/feelgood-pl-sklep-internetowy-b2b-dla-producenta-odziezy-reklamowej/","client": "Producent odzieży reklamowej. Odbiorcy to agencje marketingowe i eventowe w Polsce i w UE. Sprzedaż szła przez telefon i maile, a każdą wycenę handlowiec liczył ręcznie.","problems": ["Wycena trwała 3 godziny, często do następnego dnia","Handlowcy liczyli zamiast sprzedawać","Klienci nie mogli sprawdzić ceny i odchodzili do konkurencji","Małe zamówienia były nieopłacalne","Trzy wcześniejsze próby sklepu się nie udały"],"steps": [{"n": "01","t": "Konfigurator krok po kroku z ceną liczoną na bieżąco i przyciskiem „wyceń i zamów”"},{"n": "02","t": "Oferta w jednym zdaniu: „Ubierzemy Twój biznes”"},{"n": "03","t": "Lejek w dwóch etapach z przypomnieniem o niedokończonej konfiguracji"},{"n": "04","t": "Kampanie na najlepiej sprzedające się i najbardziej marżowe kategorie"},{"n": "05","t": "Treści pod frazy klientów w Polsce i za granicą"},{"n": "06","t": "Mailing podzielony na grupy, dwa razy w miesiącu"}],"results": [{"big": "3 h → 5 min","label": "czas wyceny"},{"big": "79%","label": "pozyskanych klientów z moich działań (po roku)"},{"big": "25%","label": "przychodu z nowego kanału online (po roku)"}],"note": "Trzy lata współpracy: pół roku przygotowań, pół roku wdrożenia, potem rozwój."},{"id": "eurotools","num": "004","accent": "color:#111","seg": "Realizacja / Producent, sklep B2C i B2B","title": "EURO-tools.pl: sklep producenta koszy do segregacji odpadów","box": "background:#F2EE3B;color:#111;padding:28px","url": "https://panwokularach.pl/euro-tools-pl-sklep-internetowy-dla-producenta-koszy-do-segregacji-odpadow/","client": "Polski producent modułowych koszy do segregacji odpadów, działa od 2010 roku. Sprzedawał głównie firmom przez własnych handlowców, a rok przed projektem ruszył na Allegro.","problems": ["Mimo rosnącego popytu sprzedaż online stała w miejscu","Kategorie według logiki firmy, nie klienta, słaba wersja na telefon","Firmy nie było widać w Google ani w narzędziach AI","Brak integracji z BASE: dane przepisywane ręcznie","Brak strategii i osoby z doświadczeniem w e-commerce"],"steps": [{"n": "01","t": "Analiza ścieżki zakupowej i rozmowa z właścicielem"},{"n": "02","t": "Strategia: segmenty klientów i przewagi polskiego producenta"},{"n": "03","t": "Kategorie według frakcji, pojemności i miejsca, sklep projektowany pod telefon"},{"n": "04","t": "Sklep i Allegro w jednym miejscu dzięki integracji z BASE"},{"n": "05","t": "Treści pod frazy klientów, blog, FAQ, wizytówka Google i opinie"},{"n": "06","t": "Kampanie Meta Ads i szkolenia zespołu"}],"results": [{"big": "+66%","label": "liczby zamówień miesiąc do miesiąca"},{"big": "+93%","label": "wartości zamówień miesiąc do miesiąca"},{"big": "ok. +16%","label": "średniej wartości koszyka"}],"note": "Pierwsze miesiące po wdrożeniu. „Traktuję te wyniki jako start, a nie metę.”"}];
+const title = "Realizacje: Xpartner, Feelgood, EURO-tools, Lancerto | panWokularach";
+const description = "Projekty e-commerce B2B i sklepów internetowych: problem, co zrobiłem i jakie były wyniki.";
+---
+<Base title={title} description={description}>
+
+<div class="w">
+<section class="sec">
+<div class="num">001</div>
+<div style="padding:32px 0 40px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:2 1 640px"><p class="m" style="margin:0 0 20px;color:#444">Realizacje</p>
+<h1 class="a" style="margin:0;font-size:clamp(56px,7vw,104px);line-height:1.15">Projekty, które<br>da się <span style="color:#FF3B1F">policzyć.</span></h1></div>
+<p style="margin:0;flex:1 1 300px;font-size:19px;line-height:1.5">Każdy projekt opisuję tak samo: jaki był problem, co zrobiłem i co z tego wyszło.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Filtr realizacji">
+{tabs.map((t) => (<Fragment>
+<button type="button" data-pick data-group="cases" data-val={t.id} class="m" style={t.style}>{t.label}</button>
+</Fragment>))}
+</div>
+</div>
+</section>
+</div>
+
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));border-top:1px solid #111;border-bottom:1px solid #111">
+{cases.map((c) => (<div data-item="cases" data-f={c.s} style="display:contents">
+<a href={c.href} style={c.box}>
+<span class="a" style="font-size:22px">{c.no}</span>
+<span class="a" style="font-size:52px;line-height:1.05">{c.name}</span>
+<span class="m">{c.tag}</span>
+<span style="font-size:15px;line-height:1.5;margin-top:8px">Problem: {c.problem}</span>
+<span class="a" style={c.numStyle}>{c.big}</span>
+<span style="font-size:15px;line-height:1.45">{c.effect}</span>
+<span style="margin-top:8px">→</span>
+</a>
+</div>))}
+</section>
+
+<div class="w">
+{details.map((d) => (<Fragment>
+<section id={d.id} class="sec" style="border-top:0;margin-top:72px">
+<div class="num" style="border-top:1px solid #111">{d.num}</div>
+<div style="border-top:1px solid #111;padding:32px 0 56px 32px;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end;justify-content:space-between">
+<div style="flex:2 1 600px"><p class="m" style={`margin:0 0 16px;${d.accent}`}>{d.seg}</p><h2 class="a" style="margin:0;font-size:clamp(44px,5.4vw,80px);line-height:1.15">{d.title}</h2></div>
+<p style="margin:0;flex:1 1 320px;font-size:17px;line-height:1.55">{d.client}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:40px">
+<div style={d.box}><p class="m" style="margin:0 0 14px">Problem</p>
+{d.problems.map((p) => (<Fragment><p style="margin:0;padding:10px 0;border-top:1px solid currentColor;font-size:17px;line-height:1.45">{p}</p></Fragment>))}
+</div>
+<div><p class="m" style="margin:0 0 14px">Co zrobiłem</p>
+<div style="border-bottom:1px solid #111">
+{d.steps.map((t) => (<Fragment><p style="margin:0;padding:10px 0;border-top:1px solid #111;font-size:17px;line-height:1.45;display:flex;gap:14px"><b class="a" style="font-weight:400;flex:none;width:30px">{t.n}</b><span>{t.t}</span></p></Fragment>))}
+</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));border-top:1px solid #111;border-bottom:1px solid #111">
+{d.results.map((r) => (<Fragment><div style="padding:20px 24px 20px 0"><span class="a" style="font-size:clamp(48px,5vw,80px);line-height:1.1;color:#FF3B1F">{r.big}</span><p class="m" style="margin:6px 0 0">{r.label}</p></div></Fragment>))}
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between">
+<p class="m" style="margin:0;max-width:640px;color:#444">{d.note}</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href={d.url} style="border:1px solid #111;text-decoration:none;padding:16px 22px;font-weight:600">Pełne case study ↗</a><a href="/#kontakt" style="background:#111;color:#F3EFE6;text-decoration:none;padding:16px 22px;font-weight:600">Masz podobny problem? Umów rozmowę ↗</a></div>
+</div>
+</div>
+</section>
+</Fragment>))}
+</div>
+
+<section style="background:#111;color:#F3EFE6">
+<div class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:28px;padding-top:32px;padding-bottom:32px">
+<span class="m" style="color:#999">005</span>
+<span class="a" style="font-size:clamp(44px,5.4vw,80px);font-style:italic;color:#bdbdbd">Problem</span><span style="flex:1 1 40px;height:1px;background:#777"></span>
+<span class="a" style="font-size:clamp(44px,5.4vw,80px);font-style:italic;color:#bdbdbd">Wartość</span><span style="flex:1 1 40px;height:1px;background:#777"></span>
+<span class="a" style="font-size:clamp(44px,5.4vw,80px);font-style:italic;color:#F2EE3B">Efekt</span>
+<span class="m" style="margin-left:auto;color:#ccc">Tak opisuję<br>każdy projekt.</span>
+</div>
+</section>
+
+
+<Filters />
+</Base>

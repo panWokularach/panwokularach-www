@@ -17,8 +17,10 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 - `src/components/Header.astro`, `Footer.astro`: menu i stopka.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
+- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter oraz artykuł `jaka-platforme-b2b-wybrac` (adresy wpisów jak w starym WordPressie, bez /blog/).
+- `src/components/Filters.astro`: filtry na Blogu, w Realizacjach i Mediach oraz wybór roli i zapis w newsletterze.
 - `src/pages/uslugi/[slug].astro` + `src/data/uslugi.json`: podstrony usług. Żeby zmienić cenę albo zakres usługi, edytuj tylko `uslugi.json`.
-- `public/img/`: zdjęcia (WebP).
+- `public/img/`: zdjęcia (WebP), `public/img/blog/`: okładki wpisów.
 
 ## Paleta i typografia
 

@@ -1,0 +1,97 @@
+---
+import Base from '../../layouts/Base.astro';
+import Filters from '../../components/Filters.astro';
+const items = [{"kind": "Podcast","title": "Najdroższy moment w e-commerce: gdzie tracimy klienta w procesie decyzji","meta": "z Anną Julią Skaggs · [data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#1238F0","kindStyle": "color:#1238F0"},{"kind": "Film","title": "[Tytuł filmu]","meta": "[data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#111","kindStyle": "color:#111"},{"kind": "Film","title": "[Tytuł filmu]","meta": "[data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#111","kindStyle": "color:#111"},{"kind": "Rozmowa","title": "[Tytuł rozmowy]","meta": "[kanał gospodarza] · [data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#c42a12","kindStyle": "color:#c42a12"},{"kind": "Podcast","title": "[Tytuł odcinka]","meta": "[data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#1238F0","kindStyle": "color:#1238F0"},{"kind": "Film","title": "[Tytuł filmu]","meta": "[data]","len": "[mm:ss]","url": "[link]","thumb": "position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:#111","kindStyle": "color:#111"}];
+const tabs = [{"label": "Wszystkie","pick": null,"style": "min-height:44px;padding:8px 14px;cursor:pointer;border:1px solid #111;background:#111;color:#F3EFE6","id": "*"},{"label": "Filmy","pick": null,"style": "min-height:44px;padding:8px 14px;cursor:pointer;border:1px solid #111;background:transparent;color:#111","id": "Film"},{"label": "Podcast","pick": null,"style": "min-height:44px;padding:8px 14px;cursor:pointer;border:1px solid #111;background:transparent;color:#111","id": "Podcast"},{"label": "Rozmowy","pick": null,"style": "min-height:44px;padding:8px 14px;cursor:pointer;border:1px solid #111;background:transparent;color:#111","id": "Rozmowa"}];
+const title = "Media: filmy, podcast i rozmowy | panWokularach";
+const description = "Moje filmy na YouTube, odcinki podcastu i rozmowy z innymi twórcami o e-commerce i marketingu.";
+---
+<Base title={title} description={description}>
+
+<div class="w">
+<section class="sec" style="border-top:1px solid #111">
+<div class="num">001</div>
+<div style="padding:40px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end">
+<div style="flex:1.4 1 560px;display:flex;flex-direction:column;gap:24px">
+<p class="m" style="margin:0">Media / YouTube, podcast, rozmowy</p>
+<h1 class="a" style="margin:0;font-size:clamp(64px,8vw,120px);line-height:1.02">Oglądaj.<br>Słuchaj.<br><span style="color:#FF3B1F">Wdrażaj.</span></h1>
+<p style="margin:0;font-size:19px;line-height:1.5;max-width:560px">Te same tematy co na blogu, tylko do słuchania w samochodzie albo oglądania przy kawie. Moje filmy, podcast i rozmowy z innymi twórcami.</p>
+</div>
+<div style="flex:1 1 320px;display:flex;flex-direction:column;border-top:1px solid #111">
+<a href="[link do kanału YouTube]" class="row" style="min-height:64px"><span style="width:44px;height:44px;background:#FF3B1F;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 L15 9 L5 15 Z" fill="#111"/></svg></span><span style="flex:1;font-size:20px;font-weight:600">YouTube</span><span class="m">Filmy i podcast</span><span>↗</span></a>
+<a href="[link do podcastu w Spotify]" class="row" style="min-height:64px;border-bottom:1px solid #111"><span style="width:44px;height:44px;background:#1238F0;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8 Q10 5 16 8 M5 11 Q10 9 15 11 M6 14 Q10 12.5 14 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><span style="flex:1;font-size:20px;font-weight:600">Spotify</span><span class="m">Podcast</span><span>↗</span></a>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">002</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:32px;align-items:stretch">
+<a href="[link do odcinka]" style="flex:1.5 1 560px;aspect-ratio:16/9;background:#111;display:flex;align-items:center;justify-content:center;position:relative;text-decoration:none;min-width:0">
+<span class="m" style="position:absolute;top:16px;left:16px;color:#F2EE3B">Najnowszy odcinek</span>
+<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="none" stroke="#F3EFE6" stroke-width="2"/><path d="M26 20 L46 32 L26 44 Z" fill="#F3EFE6"/></svg>
+<span class="m" style="position:absolute;bottom:16px;right:16px;color:#bdbdbd">[czas trwania]</span>
+</a>
+<div style="flex:1 1 340px;display:flex;flex-direction:column;gap:16px">
+<p class="m" style="margin:0;color:#1238F0">Podcast · rozmowa z Anną Julią Skaggs</p>
+<h2 style="margin:0;font-size:clamp(28px,2.8vw,40px);line-height:1.15;font-weight:800">Najdroższy moment w e-commerce: gdzie tracimy klienta w procesie decyzji</h2>
+<p style="margin:0;font-size:17px;line-height:1.5;color:#333">Dwa spojrzenia na to samo: sprzedaż w internecie i marka. Rozmawiamy o tym, gdzie klient odpada, zanim w ogóle trafi do koszyka.</p>
+<p class="m" style="margin:0;color:#444">[data publikacji]</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:auto">
+<a href="[link do odcinka na YouTube]" style="background:#111;color:#fff;text-decoration:none;padding:14px 20px;font-weight:600">Oglądaj na YouTube ↗</a>
+<a href="[link do odcinka w Spotify]" style="border:1px solid #111;color:#111;text-decoration:none;padding:13px 20px;font-weight:600">Słuchaj w Spotify ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">003</div>
+<div style="padding:32px 0 48px 32px">
+<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;margin-bottom:24px">
+<h2 class="a" style="margin:0;font-size:clamp(40px,4.6vw,64px);line-height:1.05">Wszystkie nagrania</h2>
+<div style="display:flex;flex-wrap:wrap;gap:8px">{tabs.map((t) => (<Fragment><button type="button" data-pick data-group="media" data-val={t.id} class="m" style={t.style}>{t.label}</button></Fragment>))}</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px 24px">
+{items.map((v) => (<div data-item="media" data-f={v.kind} style="display:contents">
+<a href={v.url} style="display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#111">
+<span style={v.thumb}><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="none" stroke="#F3EFE6" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="#F3EFE6"/></svg><span class="m" style="position:absolute;bottom:10px;right:10px;color:#F3EFE6">{v.len}</span></span>
+<span class="m" style={v.kindStyle}>{v.kind}</span>
+<span style="font-size:20px;font-weight:600;line-height:1.3">{v.title}</span>
+<span class="m" style="color:#555">{v.meta}</span>
+</a>
+</div>))}
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="num">004</div>
+<div style="padding:32px 0 48px 32px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 300px"><h2 class="a" style="margin:0 0 16px;font-size:clamp(40px,4.6vw,64px);line-height:1.05">Rozmowy<br>z innymi twórcami</h2><p style="margin:0;font-size:17px;line-height:1.5;max-width:340px">Podcasty i kanały, w których byłem gościem albo współprowadzącym.</p></div>
+<div style="flex:2 1 560px;border-top:1px solid #111">
+<a class="row" href="https://www.linkedin.com/in/anna-julia-skaggs/" style="flex-wrap:wrap"><span style="flex:1 1 220px;font-size:20px;font-weight:700">Anna Julia Skaggs</span><span style="flex:1.4 1 260px;color:#333">Wspólny podcast: sprzedaż w internecie kontra marka i doświadczenie klienta</span><span class="m">Podcast</span><span>↗</span></a>
+<a class="row" href="#" style="flex-wrap:wrap"><span style="flex:1 1 220px;font-size:20px;font-weight:700">[Nazwa podcastu lub kanału]</span><span style="flex:1.4 1 260px;color:#333">[Temat rozmowy]</span><span class="m">[Gość]</span><span>↗</span></a>
+<a class="row" href="#" style="flex-wrap:wrap;border-bottom:1px solid #111"><span style="flex:1 1 220px;font-size:20px;font-weight:700">[Nazwa podcastu lub kanału]</span><span style="flex:1.4 1 260px;color:#333">[Temat rozmowy]</span><span class="m">[Gość]</span><span>↗</span></a>
+</div>
+</div>
+</section>
+</div>
+
+<section style="background:#1238F0;color:#fff">
+<div class="w" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;padding-top:56px;padding-bottom:56px">
+<div style="flex:2 1 520px"><p class="m" style="margin:0 0 12px">005 / Dla twórców</p><h2 class="a" style="margin:0 0 12px;font-size:clamp(40px,4.8vw,72px);line-height:1.05">Prowadzisz podcast<br>albo kanał?</h2><p style="margin:0;font-size:18px;line-height:1.5;max-width:560px">Chętnie porozmawiam o sprzedaży w internecie dla producentów, hurtowni i sklepów. Prostym językiem, na przykładach z firm.</p></div>
+<a href="mailto:sebastian@panwokularach.pl" style="background:#F2EE3B;color:#111;text-decoration:none;padding:18px 28px;font-weight:600;font-size:17px">Zaproś mnie do rozmowy ↗</a>
+</div>
+</section>
+
+<section style="background:#F2EE3B;border-bottom:1px solid #111">
+<div class="w" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;padding-top:32px;padding-bottom:32px">
+<p class="a" style="margin:0;font-size:clamp(28px,3vw,44px);line-height:1.1">Nowe odcinki dostaniesz też w newsletterze.</p>
+<a href="/newsletter/" style="background:#111;color:#F2EE3B;text-decoration:none;padding:16px 24px;font-weight:600">Zapisz się ↗</a>
+</div>
+</section>
+
+
+<Filters />
+</Base>

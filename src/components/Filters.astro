@@ -1,0 +1,47 @@
+<script>
+// Filtry na stronach Blog, Realizacje i Media oraz wybór roli i wysyłka w newsletterze.
+// Przycisk: data-pick data-group="g" data-val="x". Element listy: data-item="g" data-f="x". Wartość "*" pokazuje wszystko.
+const groups = new Map<string, HTMLElement[]>();
+document.querySelectorAll<HTMLElement>('[data-pick][data-group]').forEach((b) => {
+  const g = b.dataset.group!;
+  if (!groups.has(g)) groups.set(g, []);
+  groups.get(g)!.push(b);
+});
+groups.forEach((btns, g) => {
+  const on = (btns.find((b) => b.dataset.val === '*') ?? btns[0]).getAttribute('style') ?? '';
+  const off = (btns.find((b) => b.dataset.val !== '*') ?? btns[0]).getAttribute('style') ?? '';
+  const items = document.querySelectorAll<HTMLElement>(`[data-item="${g}"]`);
+  btns.forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.val === '*'));
+    b.addEventListener('click', () => {
+      const v = b.dataset.val;
+      btns.forEach((x) => { x.setAttribute('style', x === b ? on : off); x.setAttribute('aria-pressed', String(x === b)); });
+      items.forEach((it) => { it.hidden = !(v === '*' || it.dataset.f === v); });
+    });
+  });
+});
+
+// Newsletter: wybór roli (jedna z kilku) i potwierdzenie zapisu
+const roles = document.querySelectorAll<HTMLElement>('[data-role]');
+roles.forEach((b) => {
+  const off = b.getAttribute('style') ?? '';
+  const on = off.replace('background:#fff;color:#111', 'background:#111;color:#F2EE3B');
+  b.dataset.off = off; b.dataset.on = on;
+  b.setAttribute('aria-pressed', 'false');
+  b.addEventListener('click', () => roles.forEach((x) => {
+    x.setAttribute('style', (x === b ? x.dataset.on : x.dataset.off) ?? '');
+    x.setAttribute('aria-pressed', String(x === b));
+  }));
+});
+document.querySelectorAll<HTMLElement>('[data-nl-send]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    const form = btn.closest('[data-nl-form]') as HTMLElement | null;
+    const email = form?.querySelector<HTMLInputElement>('input[type="email"]');
+    if (email && !email.checkValidity()) { email.reportValidity(); return; }
+    if (!form) return;
+    form.hidden = true;
+    const done = form.parentElement?.querySelector<HTMLElement>('[data-nl-done]');
+    if (done) done.hidden = false;
+  });
+});
+</script>
