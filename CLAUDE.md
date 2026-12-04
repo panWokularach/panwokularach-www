@@ -17,7 +17,11 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 - `src/components/Header.astro`, `Footer.astro`: menu i stopka.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
-- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter oraz artykuł `jaka-platforme-b2b-wybrac` (adresy wpisów jak w starym WordPressie, bez /blog/).
+- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, polityka-prywatnosci-panwokularach.
+- Blog: wpisy w `src/content/blog/<adres>.md` (Markdown z nagłówkiem: tytuł, opis, data, kategorie, segment, okładka). Szablon wpisu: `src/pages/[slug].astro`, adres wpisu to `/<adres>/`, tak jak w starym WordPressie. Nowy wpis = nowy plik .md. Obrazki wpisów: `public/img/blog/wp/`.
+- `src/content/strony/`: teksty prostych stron (polityka prywatności).
+- `src/data/przekierowania.json`: stare adresy podstron WordPressa i ich nowe odpowiedniki (do przekierowań 301 przy starcie).
+- `.github/workflows/pobierz-wordpress.yml`: ponowne pobranie wpisów ze starego bloga (gałąź `wp-import`), np. tuż przed startem, jeśli doszły nowe wpisy.
 - `src/components/Filters.astro`: filtry na Blogu, w Realizacjach i Mediach oraz wybór roli i zapis w newsletterze.
 - `src/pages/uslugi/[slug].astro` + `src/data/uslugi.json`: podstrony usług. Żeby zmienić cenę albo zakres usługi, edytuj tylko `uslugi.json`.
 - `public/img/`: zdjęcia (WebP), `public/img/blog/`: okładki wpisów.

@@ -14,8 +14,10 @@ import Footer from '../components/Footer.astro';
 interface Props {
   title: string;
   description: string;
+  image?: string;
+  type?: 'website' | 'article';
 }
-const { title, description } = Astro.props;
+const { title, description, image, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Do czasu startu strona nie jest indeksowana. Przy starcie ustaw w GitHubie zmienną PUBLIC_NOINDEX na "false".
 const noindex = import.meta.env.PUBLIC_NOINDEX !== 'false';
@@ -29,12 +31,14 @@ const noindex = import.meta.env.PUBLIC_NOINDEX !== 'false';
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
 {noindex && <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">}
-<meta property="og:type" content="website">
+<meta property="og:type" content={type}>
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content={title}>
 <meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}>
-<link rel="sitemap" href="/sitemap-index.xml">
+{!noindex && <link rel="sitemap" href="/sitemap-index.xml">}
+{image && <meta property="og:image" content={new URL(image, Astro.site)}>}
+<slot name="head" />
 </head>
 <body>
 <div style="width:100%">

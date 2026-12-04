@@ -1,0 +1,27 @@
+---
+// Polityka prywatności przeniesiona ze starego WordPressa (ten sam adres). Treść: src/content/strony/polityka-prywatnosci.md
+import Base from '../../layouts/Base.astro';
+import { getEntry, render } from 'astro:content';
+import { plDate } from '../../lib/blog';
+const page = (await getEntry('strony', 'polityka-prywatnosci'))!;
+const { Content } = await render(page);
+---
+<Base title="Polityka prywatności i cookies | panWokularach" description="Jak przetwarzam dane osobowe i jakich plików cookies używa strona panwokularach.pl.">
+<div class="w">
+<section class="sec">
+<div class="num">001</div>
+<div style="padding:32px 0 64px 32px">
+<p class="m" style="margin:0 0 12px;color:#444">Dokument{page.data.updated && ` · aktualizacja ${plDate(page.data.updated)}`}</p>
+<h1 class="a" style="margin:0 0 40px;font-size:clamp(44px,6vw,88px);line-height:1.15">Polityka prywatności</h1>
+<article class="doc" style="max-width:760px"><Content /></article>
+</div>
+</section>
+</div>
+<style is:global>
+.doc { font-size:17px; line-height:1.7 }
+.doc p { margin:0 0 16px }
+.doc ul, .doc ol { margin:0 0 18px; padding-left:22px }
+.doc li { margin:0 0 6px }
+.doc h2, .doc h3 { margin:36px 0 12px; font-size:22px; font-weight:800; line-height:1.3 }
+</style>
+</Base>

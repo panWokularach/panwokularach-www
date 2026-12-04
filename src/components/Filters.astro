@@ -16,7 +16,7 @@ groups.forEach((btns, g) => {
     b.addEventListener('click', () => {
       const v = b.dataset.val;
       btns.forEach((x) => { x.setAttribute('style', x === b ? on : off); x.setAttribute('aria-pressed', String(x === b)); });
-      items.forEach((it) => { it.hidden = !(v === '*' || it.dataset.f === v); });
+      items.forEach((it) => { it.hidden = !(v === '*' || (it.dataset.f ?? '').split('|').includes(v!)); });
     });
   });
 });
