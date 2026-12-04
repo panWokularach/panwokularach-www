@@ -16,7 +16,7 @@ jobs:
           set -e
           mkdir -p wp/json wp/media
           B=https://panwokularach.pl/wp-json/wp/v2
-          for t in posts categories tags media; do
+          for t in posts pages categories tags media; do
             p=1
             while :; do
               code=$(curl -sS -o wp/json/$t-$p.json -w '%{http_code}' -A 'Mozilla/5.0 panwokularach-migracja' "$B/$t?per_page=100&page=$p&context=view")
