@@ -7,16 +7,14 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Co widzi konto FTP
-        env:
-          FTP_SERVER: ${{ secrets.FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+      - name: Sprawdzenie adresu podglądu
         run: |
-          sudo apt-get install -y -qq lftp >/dev/null
           {
-          echo "FTP_SERVER_DIR ma ${#FTP_SERVER_DIR} znaków, zaczyna się od: ${FTP_SERVER_DIR:0:1}"
-          echo "Login zawiera @: $([[ $FTP_USERNAME == *@* ]] && echo tak || echo nie)"
-          timeout 60 lftp -c "set net:max-retries 1; set net:timeout 15; set ftp:ssl-force true; set ftp:ssl-protect-data true; open --env-password -u \"$FTP_USERNAME\" ftp://$FTP_SERVER; echo '=== start'; pwd; ls -la; echo '=== sprzątanie'; rm -r domains; echo '=== po sprzątaniu'; ls -la"
+          for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
+            echo "--- $u"
+            curl -sSk -o /tmp/b -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate'
+            grep -oiE '<title>[^<]*</title>' /tmp/b | head -1
+          done
+          echo "--- certyfikat"
+          echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -ext subjectAltName 2>&1 | tail -1
           } 2>&1 | sed 's/^/| /'
