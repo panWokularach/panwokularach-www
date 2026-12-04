@@ -14,7 +14,7 @@ jobs:
           echo "DNS panwokularach.pl -> $(dig +short A panwokularach.pl | tr '\n' ' ')"
           for u in https://nowa.panwokularach.pl/ http://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
             echo "--- $u"
-            curl -sS -o /dev/null -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate|^location|^server' || echo "błąd połączenia"
+            curl -sSk -o /dev/null -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate|^location|^server' || echo "błąd połączenia"
           done
           echo "--- certyfikat"
           echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName -enddate 2>&1 | head -5
