@@ -1,0 +1,31 @@
+name: Pobranie miniatur z YouTube
+
+# Miniatury filmów do zakładki Media trzymamy na własnym serwerze (bez ładowania obrazków od Google).
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Identyfikatory filmów oddzielone spacją"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobranie i zamiana na WebP
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          sudo apt-get install -y -qq webp >/dev/null
+          mkdir -p out
+          for id in $IDS; do
+            curl -sSf -o /tmp/$id.jpg "https://i.ytimg.com/vi/$id/maxresdefault.jpg" || curl -sSf -o /tmp/$id.jpg "https://i.ytimg.com/vi/$id/hqdefault.jpg"
+            cwebp -quiet -q 80 -resize 1280 0 /tmp/$id.jpg -o out/$id.webp && echo "ok $id $(stat -c%s out/$id.webp)"
+          done
+      - name: Zapis na gałęzi media-import
+        run: |
+          cd out && git init -q -b media-import && git config user.name github-actions && git config user.email actions@github.com
+          git add -A && git commit -q -m "Miniatury YouTube" && git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" media-import
