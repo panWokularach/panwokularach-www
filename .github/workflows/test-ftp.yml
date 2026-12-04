@@ -13,7 +13,7 @@ jobs:
           for u in https://nowa.panwokularach.pl/ https://nowa.panwokularach.pl/uslugi/diagnoza/; do
             echo "--- $u"
             curl -sSk -o /tmp/b -D - --max-time 20 "$u" | grep -iE '^HTTP|^www-authenticate'
-            grep -oiE '<title>[^<]*</title>' /tmp/b | head -1
+            wc -c < /tmp/b; head -c 600 /tmp/b; echo
           done
           echo "--- certyfikat"
           echo | openssl s_client -connect nowa.panwokularach.pl:443 -servername nowa.panwokularach.pl 2>/dev/null | openssl x509 -noout -ext subjectAltName 2>&1 | tail -1
