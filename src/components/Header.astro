@@ -1,11 +1,11 @@
 ---
 import Logo from './Logo.astro';
-// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient (z drugą listą), Szkolenia, Cennik.
+// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient i Szkolenia (każde z drugą listą), Cennik. „Tajemniczy klient” jest też w głównym menu.
 // Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
 const TK = ['/tajemniczy-klient/', '/uslugi/tajemniczy-klient-', '/uslugi/szkolenie-z-obslugi-klienta-'];
 const path = Astro.url.pathname;
 const inTK = TK.some((p) => path.startsWith(p));
-const inCoop = inTK || path.startsWith('/oferta/') || path.startsWith('/cennik/') || path.startsWith('/uslugi/');
+const inCoop = !inTK && (path.startsWith('/oferta/') || path.startsWith('/cennik/') || path.startsWith('/uslugi/'));
 const sub: [string, string, string][] = [
   ['/oferta/', 'Oferta', 'wszystkie usługi z zakresem i ceną'],
   ['/oferta/#sklepy', 'Sklepy internetowe', 'audyt, nowy sklep, dział e-commerce'],
@@ -14,13 +14,19 @@ const sub: [string, string, string][] = [
   ['/tajemniczy-klient/#szkolenia', 'Szkolenia', 'obsługa klienta: wideo, online, w firmie'],
   ['/cennik/', 'Cennik', 'ceny netto i formy współpracy'],
 ];
-// Pod „Tajemniczy klient” rozwija się druga lista: badanie w sklepie i w dziale handlowym.
-const tkSub: [string, string, string][] = [
-  ['/uslugi/tajemniczy-klient-w-sklepie-internetowym/', 'Tajemniczy klient w sklepie internetowym', 'zamówienie, dostawa, zwrot, reklamacja'],
-  ['/uslugi/tajemniczy-klient-w-dziale-sprzedazy/', 'Tajemniczy klient w dziale handlowym', 'zapytanie, oferta, telefon, rozmowa o cenie'],
-];
+// Pod „Tajemniczy klient” i „Szkolenia” rozwija się druga lista.
+const kids: Record<string, [string, string, string][]> = {
+  '/tajemniczy-klient/': [
+    ['/uslugi/tajemniczy-klient-w-sklepie-internetowym/', 'Tajemniczy klient w sklepie internetowym', 'zamówienie, dostawa, zwrot, reklamacja'],
+    ['/uslugi/tajemniczy-klient-w-dziale-sprzedazy/', 'Tajemniczy klient w dziale handlowym', 'zapytanie, oferta, telefon, rozmowa o cenie'],
+  ],
+  '/tajemniczy-klient/#szkolenia': [
+    ['/uslugi/szkolenie-z-obslugi-klienta-w-sklepie-internetowym/', 'Szkolenie z obsługi klienta w sklepie internetowym', 'wideo, online albo w Twojej firmie'],
+    ['/uslugi/szkolenie-z-obslugi-klienta-w-dziale-sprzedazy/', 'Szkolenie z obsługi klienta w dziale handlowym', 'wideo, online albo w Twojej firmie'],
+  ],
+};
 const links: [string, string, boolean][] = [
-  ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
+  ['/tajemniczy-klient/', 'Tajemniczy klient', inTK], ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
   ['/realizacje/', 'Realizacje', path.startsWith('/realizacje/')], ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
   ['/blog/', 'Blog', path.startsWith('/blog/')], ['/media/', 'Media', path.startsWith('/media/')],
   ['/newsletter/', 'Newsletter', path.startsWith('/newsletter/')], ['/kontakt/', 'Kontakt', path.startsWith('/kontakt/')],
@@ -34,10 +40,10 @@ const off = 'text-underline-offset:4px';
 <div class="dd">
 <a href="/oferta/" aria-haspopup="true" aria-current={inCoop ? 'page' : undefined} style={inCoop ? on : off}>Współpraca <span aria-hidden="true" style="font-size:11px">▾</span></a>
 <div class="ddm">
-{sub.map(([href, label, note]) => href === '/tajemniczy-klient/' ? (
+{sub.map(([href, label, note]) => kids[href] ? (
   <div class="ddsub">
     <a href={href} aria-haspopup="true" aria-current={path === href ? 'page' : undefined}><span class="ddarr">{label}<span aria-hidden="true">▸</span></span><span class="m">{note}</span></a>
-    <div class="ddm2">{tkSub.map(([h, l, n]) => <a href={h} aria-current={path === h ? 'page' : undefined}>{l}<span class="m">{n}</span></a>)}</div>
+    <div class="ddm2">{kids[href].map(([h, l, n]) => <a href={h} aria-current={path === h ? 'page' : undefined}>{l}<span class="m">{n}</span></a>)}</div>
   </div>
 ) : <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
 </div>

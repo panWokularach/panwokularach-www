@@ -18,7 +18,7 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 ## Struktura
 
 - `src/layouts/Base.astro`: szablon strony (fonty, meta, nagłówek, stopka).
-- `src/components/Header.astro`, `Footer.astro`: menu i stopka. Menu: Współpraca (rozwija się: Oferta, Sklepy internetowe, Producenci i dystrybutorzy, Tajemniczy klient z drugą listą: w sklepie internetowym i w dziale handlowym, Szkolenia, Cennik), Jak pracuję, Realizacje, O mnie, Blog, Media, Newsletter, Kontakt. Linki w stopce (usługi, poradniki, podstrony, social media) edytuje się w `src/data/stopka.json`.
+- `src/components/Header.astro`, `Footer.astro`: menu i stopka. Menu: Współpraca (rozwija się: Oferta, Sklepy internetowe, Producenci i dystrybutorzy, Tajemniczy klient z drugą listą: w sklepie internetowym i w dziale handlowym, Szkolenia z drugą listą: szkolenie w sklepie internetowym i w dziale handlowym, Cennik), Tajemniczy klient, Jak pracuję, Realizacje, O mnie, Blog, Media, Newsletter, Kontakt. Linki w stopce (usługi, poradniki, podstrony, social media) edytuje się w `src/data/stopka.json`.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
 - `src/pages/<zakładka>/index.astro`: oferta, tajemniczy-klient, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, kontakt, polityka-prywatnosci-panwokularach. Wszystkie przyciski „Umów rozmowę” prowadzą do /kontakt/.
