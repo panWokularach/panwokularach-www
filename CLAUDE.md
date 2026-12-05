@@ -17,16 +17,16 @@ Strona panwokularach.pl Sebastiana Śniecińskiego (niezależny konsultant e-com
 ## Struktura
 
 - `src/layouts/Base.astro`: szablon strony (fonty, meta, nagłówek, stopka).
-- `src/components/Header.astro`, `Footer.astro`: menu i stopka. Linki w stopce (usługi, poradniki, podstrony, social media) edytuje się w `src/data/stopka.json`.
+- `src/components/Header.astro`, `Footer.astro`: menu i stopka. Menu: Współpraca (rozwija się: Oferta, Cennik), Tajemniczy klient, Jak pracuję, Realizacje, O mnie, Blog, Media, Newsletter, Kontakt. Linki w stopce (usługi, poradniki, podstrony, social media) edytuje się w `src/data/stopka.json`.
 - `src/styles/global.css`: wspólne style (klasy `.w`, `.sec`, `.num`, `.a`, `.m`, `.row`).
 - `src/pages/index.astro`: strona główna.
-- `src/pages/<zakładka>/index.astro`: oferta, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, kontakt, polityka-prywatnosci-panwokularach. Wszystkie przyciski „Umów rozmowę” prowadzą do /kontakt/.
+- `src/pages/<zakładka>/index.astro`: oferta, tajemniczy-klient, jak-pracuje, realizacje, cennik, o-mnie, blog, media, newsletter, kontakt, polityka-prywatnosci-panwokularach. Wszystkie przyciski „Umów rozmowę” prowadzą do /kontakt/.
 - Blog: wpisy w `src/content/blog/<adres>.md` (Markdown z nagłówkiem: tytuł, opis, data, kategorie, segment, okładka). Szablon wpisu: `src/pages/[slug].astro`, adres wpisu to `/<adres>/`, tak jak w starym WordPressie. Nowy wpis = nowy plik .md. Obrazki wpisów: `public/img/blog/wp/`.
 - `src/content/strony/`: teksty prostych stron (polityka prywatności).
 - `src/data/przekierowania.json`: stare adresy podstron WordPressa i ich nowe odpowiedniki (do przekierowań 301 przy starcie).
 - `.github/workflows/pobierz-wordpress.yml`: ponowne pobranie wpisów ze starego bloga (gałąź `wp-import`), np. tuż przed startem, jeśli doszły nowe wpisy.
 - `src/components/Filters.astro`: filtry na Blogu, w Realizacjach i Mediach oraz wybór roli i zapis w newsletterze.
-- `src/pages/uslugi/[slug].astro` + `src/data/uslugi.json`: podstrony usług. Żeby zmienić cenę albo zakres usługi, edytuj tylko `uslugi.json`.
+- `src/pages/uslugi/[slug].astro` + `src/data/uslugi.json`: podstrony usług. Żeby zmienić cenę albo zakres usługi, edytuj tylko `uslugi.json`. Usługi 1.6, 1.7, 2.5, 2.6 to tajemniczy klient i szkolenia z obsługi klienta (pole `formats`: trzy formy szkolenia: wideo, online, w firmie klienta). Ich ceny to na razie „Wycena indywidualna”.
 - `public/img/`: zdjęcia (WebP), `public/img/blog/`: okładki wpisów.
 
 ## Paleta i typografia

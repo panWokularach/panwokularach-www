@@ -23,6 +23,14 @@
         [
           "/uslugi/audyt-platformy-b2b/",
           "Audyt platformy B2B"
+        ],
+        [
+          "/uslugi/tajemniczy-klient-w-dziale-sprzedazy/",
+          "Tajemniczy klient w dziale sprzedaży"
+        ],
+        [
+          "/uslugi/szkolenie-z-obslugi-klienta-w-dziale-sprzedazy/",
+          "Szkolenie z obsługi klienta w sprzedaży"
         ]
       ]
     },
@@ -44,6 +52,14 @@
         [
           "/uslugi/zewnetrzny-dzial-e-commerce/",
           "Zewnętrzny dział e-commerce"
+        ],
+        [
+          "/uslugi/tajemniczy-klient-w-sklepie-internetowym/",
+          "Tajemniczy klient w sklepie internetowym"
+        ],
+        [
+          "/uslugi/szkolenie-z-obslugi-klienta-w-sklepie-internetowym/",
+          "Szkolenie z obsługi klienta w sklepie"
         ]
       ]
     },
@@ -104,6 +120,10 @@
     {
       "tytul": "panWokularach",
       "linki": [
+        [
+          "/tajemniczy-klient/",
+          "Tajemniczy klient i szkolenia"
+        ],
         [
           "/o-mnie/",
           "O mnie"

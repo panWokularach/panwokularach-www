@@ -25,6 +25,9 @@ const pwe = [
   { n: '03', lab: 'Efekt', txt: u.E, c: '#111' },
 ];
 const next = u.next.map((s) => bySlug[s]);
+// szkolenia: trzy formy; tajemniczy klient: odesłanie do szkolenia, które odpowiada na wyniki badania
+const formats = (u as any).formats as { name: string; desc: string }[] | undefined;
+const training = !formats ? next.find((x) => (x as any).formats) : undefined;
 const nextSeg = (x) => SEG[x.seg];
 let n = 7;
 const proofNum = u.proof ? '00' + n++ : null;
@@ -83,6 +86,23 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 <div style="padding:28px;border:1px solid #111;margin:0 -1px -1px 0;display:flex;flex-direction:column;gap:12px"><span class="a" style={`font-size:40px;color:${p.c}`}>{p.n}</span><span class="m">{p.lab}</span><p style="margin:0;font-size:18px;line-height:1.5">{p.txt}</p></div>
 ))}
 </div>
+{formats && (
+<div style="margin-top:40px">
+<h3 class="a" style="margin:0 0 8px;font-size:clamp(28px,3vw,40px);line-height:1.2">Trzy formy szkolenia</h3>
+<p style="margin:0 0 20px;font-size:17px;line-height:1.55;max-width:760px;color:#333">Każda forma jest inna i dopasowana do sposobu prowadzenia. Każde szkolenie odpowiada na potrzeby i problemy, które wyszły w badaniu <a href={`/uslugi/${u.next[0]}/`}>tajemniczego klienta</a>, albo na te, które opiszesz na rozmowie.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
+{formats.map((f, i) => (
+<div style={`padding:28px;border:1px solid #111;margin:0 -1px -1px 0;display:flex;flex-direction:column;gap:10px;background:${i === 2 ? '#F2EE3B' : 'transparent'}`}><span class="m">{String(i + 1).padStart(2, '0')}{i === 2 ? ' / szkolenie dedykowane' : ''}</span><span style="font-size:22px;font-weight:700">{f.name}</span><p style="margin:0;font-size:17px;line-height:1.5">{f.desc}</p></div>
+))}
+</div>
+</div>
+)}
+{training && (
+<a href={`/uslugi/${training.slug}/`} style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;background:#111;color:#F3EFE6;text-decoration:none;padding:28px 32px">
+<span style="flex:1 1 420px;display:flex;flex-direction:column;gap:8px"><span class="m" style="color:#F2EE3B">Po badaniu</span><span style="font-size:22px;font-weight:700;line-height:1.3">{training.name}</span><span style="font-size:16px;line-height:1.5;color:#ccc">Szkolenie odpowiada na problemy, które wyszły w badaniu. Forma: wideo, online albo dedykowane szkolenie w Twojej firmie.</span></span>
+<span style="font-weight:600">Zobacz szkolenie ↗</span>
+</a>
+)}
 </div>
 </section>
 

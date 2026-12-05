@@ -474,6 +474,205 @@
   "key": "AudytB2B"
  },
  {
+  "slug": "tajemniczy-klient-w-dziale-sprzedazy",
+  "no": "1.6",
+  "seg": "b2b",
+  "key": "TKB2B",
+  "name": "Tajemniczy klient w dziale sprzedaży",
+  "lead": "Sprawdzam, jak Twój dział handlowy obsługuje firmę, która pyta o ofertę. Tak, jak zrobiłby to prawdziwy klient.",
+  "price": "Wycena",
+  "unit": "indywidualna, po krótkiej rozmowie",
+  "time": "zależy od liczby scenariuszy",
+  "fmt": "Badanie z raportem i omówieniem",
+  "hours": "ustalamy na rozmowie startowej",
+  "quotes": [
+   "„Zapytania przychodzą, a odpowiedzi idą tygodniami.”",
+   "„Handlowcy mówią, że klient chciał tylko cenę.”",
+   "„Nie wiem, co słyszy klient, który dzwoni do nas pierwszy raz.”"
+  ],
+  "P": "Nie wiesz, jak naprawdę wygląda pierwszy kontakt z Twoją firmą: jak szybko ktoś odpowiada na zapytanie, czy oddzwania, czy dopytuje o potrzebę i czy oferta na nią odpowiada.",
+  "W": "Wcielam się w klienta i przechodzę scenariusze, które wspólnie ustalimy: zapytanie przez formularz, mail i telefon, prośba o wycenę, pytanie o produkt, reklamacja. Sprawdzam czas odpowiedzi, wiedzę o produkcie, jakość rozmowy, kompletność oferty i to, czy ktoś przypomina się po jej wysłaniu.",
+  "E": "Widzisz swoją firmę oczami klienta. Wiesz, gdzie tracisz zapytania, i dostajesz konkretną listę rzeczy do poprawy. To podstawa szkolenia dla zespołu.",
+  "steps": [
+   {
+    "name": "Rozmowa startowa",
+    "time": "na start",
+    "desc": "Cele badania, kanały kontaktu i to, co ma się wydarzyć po zapytaniu klienta."
+   },
+   {
+    "name": "Scenariusze",
+    "time": "przed badaniem",
+    "desc": "Ustalamy role klientów, kanały, pytania i kryteria oceny."
+   },
+   {
+    "name": "Badanie",
+    "time": "zależnie od liczby kontaktów",
+    "desc": "Kontakty z działem sprzedaży jak prawdziwy klient. Notatki z każdego kontaktu."
+   },
+   {
+    "name": "Raport",
+    "time": "po badaniu",
+    "desc": "Wyniki dla każdego kanału i scenariusza: mocne strony, błędy i priorytety zmian."
+   },
+   {
+    "name": "Spotkanie",
+    "time": "na koniec",
+    "desc": "Omówienie z zarządem lub kierownikiem sprzedaży i propozycja szkolenia dla zespołu."
+   }
+  ],
+  "deliv": [
+   "Raport z wynikami dla każdego scenariusza i kanału kontaktu",
+   "Ocena: czas odpowiedzi, wiedza o produkcie, jakość rozmowy, kompletność oferty, przypomnienie po ofercie",
+   "Lista najważniejszych zmian według wpływu na sprzedaż",
+   "Propozycja szkolenia, które odpowiada na wyniki"
+  ],
+  "incl": [
+   "Kanały: formularz na stronie, mail, telefon, czat i media społecznościowe",
+   "Rozwiązanie sprawy przy pierwszym kontakcie",
+   "Zgodność odpowiedzi z tym, co obiecujesz na stronie i w ofercie",
+   "Spójność obsługi między kanałami"
+  ],
+  "excl": [
+   "Oceny pojedynczych osób do celów kadrowych",
+   "Ankiet wśród Twoich obecnych klientów"
+  ],
+  "factors": "Cena zależy od liczby scenariuszy, kanałów i kontaktów oraz od tego, czy badanie ma być jednorazowe, czy powtarzane co jakiś czas.",
+  "forwho": [
+   "Producenci i dystrybutorzy, którzy dostają zapytania od firm i nie wiedzą, ile z nich kończy się zamówieniem",
+   "Firmy przed szkoleniem albo zmianami w dziale handlowym",
+   "Zarząd, który chce zobaczyć firmę oczami klienta"
+  ],
+  "notfor": [
+   "Nie masz jeszcze stałego sposobu obsługi zapytań. Zacznij od diagnozy (1.1).",
+   "Szukasz winnych w zespole. Badam sposób obsługi klienta, nie poluję na pojedyncze osoby."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czy handlowcy będą wiedzieć o badaniu?",
+    "a": "Termin i scenariusze zna tylko osoba, która zamawia badanie. Zespół może wiedzieć, że takie badania się odbywają, ale nie wie, który klient jest tajemniczy."
+   },
+   {
+    "q": "Co dostaję po badaniu?",
+    "a": "Raport z wynikami, listę zmian i propozycję szkolenia. Szkolenie odpowiada na to, co wyszło w badaniu, i może mieć formę wideo, online albo odbyć się w Twojej firmie."
+   },
+   {
+    "q": "Czy badanie można powtórzyć?",
+    "a": "Tak. Powtórzenie po szkoleniu pokazuje, czy zmiany działają w codziennej pracy."
+   }
+  ],
+  "next": [
+   "szkolenie-z-obslugi-klienta-w-dziale-sprzedazy",
+   "strategia-bez-konfliktu-z-dystrybutorami"
+  ]
+ },
+ {
+  "slug": "szkolenie-z-obslugi-klienta-w-dziale-sprzedazy",
+  "no": "1.7",
+  "seg": "b2b",
+  "key": "SzkolB2B",
+  "name": "Szkolenie z obsługi klienta w dziale sprzedaży",
+  "lead": "Szkolenie, które buduje konkretne umiejętności Twojego zespołu sprzedaży. Pokazuje, jak rozwiązywać prawdziwe sytuacje z Twoich zapytań i rozmów.",
+  "price": "Wycena",
+  "unit": "indywidualna, zależnie od formy szkolenia",
+  "time": "zależy od formy i programu",
+  "fmt": "Wideo, online albo w Twojej firmie",
+  "hours": "program dopasowany do potrzeb zespołu",
+  "quotes": [
+   "„Po szkoleniu wszyscy byli zadowoleni, a po miesiącu nic się nie zmieniło.”",
+   "„Każdy handlowiec odpowiada klientom po swojemu.”",
+   "„Nowe osoby uczą się na klientach.”"
+  ],
+  "P": "Zespół gubi zapytania, odpowiada za późno albo nie dopytuje o potrzebę klienta. Ogólne szkolenie ze sprzedaży tego nie zmienia, bo nie dotyczy Twoich sytuacji.",
+  "W": "Buduję szkolenie na podstawie wyników badania tajemniczego klienta albo rozmowy o Twoich problemach. Bierzemy sytuacje, które poszły źle, i ćwiczymy, jak je rozwiązać. Formę wybierasz Ty: wideo, online albo szkolenie w Twojej firmie.",
+  "E": "Zespół ma konkretne umiejętności i wie, co robić w sytuacjach, które naprawdę się zdarzają. Zmianę widać w kolejnym badaniu tajemniczego klienta.",
+  "formats": [
+   {
+    "name": "Szkolenie wideo",
+    "desc": "Nagrane krótkie moduły, które zespół ogląda we własnym tempie. Ten sam standard trafia też do nowych osób w dziale sprzedaży."
+   },
+   {
+    "name": "Szkolenie online",
+    "desc": "Spotkania na żywo z ćwiczeniami na przykładach z badania. Zespół pyta, ćwiczy rozmowy i od razu dostaje informację zwrotną."
+   },
+   {
+    "name": "Szkolenie w Twojej firmie",
+    "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Ćwiczymy na Twoich produktach, Twoich klientach i sytuacjach, które wyszły w badaniu."
+   }
+  ],
+  "steps": [
+   {
+    "name": "Potrzeby",
+    "time": "na start",
+    "desc": "Wyniki badania tajemniczego klienta albo rozmowa o tym, co nie działa."
+   },
+   {
+    "name": "Program",
+    "time": "przed szkoleniem",
+    "desc": "Program zbudowany pod problemy Twojego zespołu, nie ogólny kurs."
+   },
+   {
+    "name": "Szkolenie",
+    "time": "w wybranej formie",
+    "desc": "Wideo, online albo w Twojej firmie. Ćwiczenia na prawdziwych sytuacjach."
+   },
+   {
+    "name": "Materiały",
+    "time": "po szkoleniu",
+    "desc": "Wzory rozmów i maili, odpowiedzi na trudne pytania, lista kontrolna."
+   },
+   {
+    "name": "Sprawdzenie",
+    "time": "po kilku tygodniach",
+    "desc": "Opcjonalnie powtórne badanie tajemniczego klienta, które pokazuje efekt."
+   }
+  ],
+  "deliv": [
+   "Program szkolenia oparty na wynikach badania lub Twoich problemach",
+   "Ćwiczenia na Twoich produktach i sytuacjach",
+   "Materiały dla zespołu: wzory rozmów i maili, odpowiedzi na trudne pytania",
+   "Wskazówki dla kierownika sprzedaży, jak utrwalić zmiany"
+  ],
+  "incl": [
+   "Pierwszy kontakt i dopytanie o potrzebę klienta",
+   "Odpowiedź na zapytanie i przygotowanie oferty",
+   "Przypomnienie się po ofercie i rozmowa o cenie",
+   "Reklamacje i trudne rozmowy"
+  ],
+  "excl": [
+   "Szkoleń z obsługi programów, z których korzysta zespół",
+   "Ocen pracowników do celów kadrowych"
+  ],
+  "factors": "Cena zależy od formy szkolenia, liczby uczestników i tego, czy program powstaje na podstawie badania tajemniczego klienta, czy od zera.",
+  "forwho": [
+   "Działy sprzedaży u producentów i dystrybutorów",
+   "Firmy po badaniu tajemniczego klienta",
+   "Zespoły, do których dochodzą nowe osoby"
+  ],
+  "notfor": [
+   "Szukasz ogólnego szkolenia z technik sprzedaży. Moje szkolenie dotyczy Twoich sytuacji, nie teorii."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czym różnią się formy szkolenia?",
+    "a": "Każda forma jest inna i dopasowana do sposobu prowadzenia. Wideo to nagrane moduły do obejrzenia w dowolnym momencie. Online to spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane i zbudowane według potrzeb zespołu."
+   },
+   {
+    "q": "Czy muszę najpierw zamówić tajemniczego klienta?",
+    "a": "Nie musisz, ale wtedy szkolenie najlepiej trafia w problemy. Bez badania program buduję na podstawie rozmowy z Tobą i przykładów z codziennej pracy."
+   },
+   {
+    "q": "Jak sprawdzić, czy szkolenie zadziałało?",
+    "a": "Najprościej powtórzyć badanie tajemniczego klienta po kilku tygodniach i porównać wyniki."
+   }
+  ],
+  "next": [
+   "tajemniczy-klient-w-dziale-sprzedazy",
+   "prowadzenie-wdrozenia"
+  ]
+ },
+ {
   "slug": "audyt-sklepu-internetowego",
   "no": "2.1",
   "seg": "shop",
@@ -832,6 +1031,204 @@
    "email-marketing-i-marketing-automation"
   ],
   "key": "Dzial"
+ },
+ {
+  "slug": "tajemniczy-klient-w-sklepie-internetowym",
+  "no": "2.5",
+  "seg": "shop",
+  "key": "TKSklep",
+  "name": "Tajemniczy klient w sklepie internetowym",
+  "lead": "Robię zakupy w Twoim sklepie jak prawdziwy klient: od wejścia na stronę, przez zamówienie i dostawę, po zwrot i reklamację.",
+  "price": "Wycena",
+  "unit": "indywidualna, po krótkiej rozmowie",
+  "time": "zależy od liczby zakupów i scenariuszy",
+  "fmt": "Badanie z raportem i omówieniem",
+  "hours": "ustalamy na rozmowie startowej",
+  "quotes": [
+   "„Klienci piszą, że nikt nie odpowiada na czacie.”",
+   "„Zwroty są, ale nie wiem dlaczego.”",
+   "„W panelu wszystko wygląda dobrze, a opinie są słabe.”"
+  ],
+  "P": "Z panelu sklepu nie widać, jak naprawdę czuje się klient: czy łatwo znajduje produkt, rozumie koszty dostawy, dostaje szybką odpowiedź i bez kłopotu oddaje towar.",
+  "W": "Przechodzę całą drogę klienta: wyszukiwanie i filtrowanie produktów, koszyk, formularze, płatność, na telefonie i na komputerze. Piszę i dzwonię do obsługi, czekam na paczkę, sprawdzam zgodność zamówienia, opakowanie, zwrot i reklamację.",
+  "E": "Wiesz, gdzie klient się męczy, rezygnuje albo traci zaufanie. Dostajesz listę poprawek i podstawę do szkolenia zespołu obsługi.",
+  "steps": [
+   {
+    "name": "Rozmowa startowa",
+    "time": "na start",
+    "desc": "Cele badania, kanały obsługi i to, co obiecujesz klientom w regulaminie."
+   },
+   {
+    "name": "Scenariusze",
+    "time": "przed badaniem",
+    "desc": "Produkty, pytania do obsługi, zwrot, reklamacja, telefon i komputer."
+   },
+   {
+    "name": "Zakupy i kontakt",
+    "time": "zależnie od liczby zakupów",
+    "desc": "Zamówienia jak prawdziwy klient, pytania do obsługi, dostawa i zwrot."
+   },
+   {
+    "name": "Raport",
+    "time": "po badaniu",
+    "desc": "Wyniki dla każdego etapu i kanału: co działa, co przeszkadza, co poprawić najpierw."
+   },
+   {
+    "name": "Spotkanie",
+    "time": "na koniec",
+    "desc": "Omówienie z osobą decyzyjną i propozycja szkolenia dla zespołu obsługi."
+   }
+  ],
+  "deliv": [
+   "Raport z całej drogi klienta: strona, zakup, obsługa, dostawa, zwrot",
+   "Ocena: czas odpowiedzi, liczba kroków do zakupu, błędy, jakość obsługi, czas dostawy i zwrotu",
+   "Lista najważniejszych zmian według wpływu na sprzedaż i opinie",
+   "Propozycja szkolenia, które odpowiada na wyniki"
+  ],
+  "incl": [
+   "Wyszukiwanie, filtry, koszyk i formularze, na telefonie i komputerze",
+   "Obsługa: mail, czat, telefon i media społecznościowe",
+   "Dostawa: terminowość, zgodność zamówienia, opakowanie",
+   "Zwrot i reklamacja: łatwość zgłoszenia, czas reakcji, zwrot pieniędzy"
+  ],
+  "excl": [
+   "Wdrożenia zmian w sklepie",
+   "Ankiet wśród Twoich obecnych klientów"
+  ],
+  "factors": "Cena zależy od liczby zakupów i scenariuszy, tego, czy badanie obejmuje zwroty i reklamacje, oraz od tego, czy ma być jednorazowe, czy powtarzane.",
+  "forwho": [
+   "Sklepy, w których rosną zwroty albo spadają oceny i opinie",
+   "Sklepy, które chcą sprawdzić obsługę, magazyn i firmę kurierską",
+   "Właściciele, którzy chcą zobaczyć sklep oczami klienta"
+  ],
+  "notfor": [
+   "Chcesz tylko sprawdzić stronę sklepu, bez obsługi i dostawy. Lepszy będzie audyt sklepu (2.1)."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czym to się różni od audytu sklepu?",
+    "a": "Audyt sklepu sprawdza liczby i stronę. Tajemniczy klient sprawdza całe doświadczenie zakupu: obsługę, dostawę, opakowanie, zwrot i reklamację."
+   },
+   {
+    "q": "Kto płaci za zamówione produkty?",
+    "a": "Zasady ustalamy na starcie. Produkty mogą na przykład wrócić do sklepu w ramach badanego zwrotu."
+   },
+   {
+    "q": "Co dostaję po badaniu?",
+    "a": "Raport, listę zmian i propozycję szkolenia dla zespołu obsługi. Szkolenie może mieć formę wideo, online albo odbyć się w Twojej firmie."
+   }
+  ],
+  "next": [
+   "szkolenie-z-obslugi-klienta-w-sklepie-internetowym",
+   "audyt-sklepu-internetowego"
+  ]
+ },
+ {
+  "slug": "szkolenie-z-obslugi-klienta-w-sklepie-internetowym",
+  "no": "2.6",
+  "seg": "shop",
+  "key": "SzkolSklep",
+  "name": "Szkolenie z obsługi klienta w sklepie internetowym",
+  "lead": "Szkolenie, które buduje konkretne umiejętności zespołu obsługi sklepu. Pokazuje, jak rozwiązywać prawdziwe sprawy klientów: od pytania o produkt po zwrot i reklamację.",
+  "price": "Wycena",
+  "unit": "indywidualna, zależnie od formy szkolenia",
+  "time": "zależy od formy i programu",
+  "fmt": "Wideo, online albo w Twojej firmie",
+  "hours": "program dopasowany do potrzeb zespołu",
+  "quotes": [
+   "„Każdy odpisuje klientom inaczej.”",
+   "„Reklamacje ciągną się tygodniami.”",
+   "„Klienci wystawiają złe opinie za obsługę, nie za produkt.”"
+  ],
+  "P": "Zespół odpowiada za wolno, każdy po swojemu, a trudne sprawy (zwroty, reklamacje, spóźnione paczki) kończą się złą opinią. Ogólne szkolenie z obsługi klienta nie dotyczy Twojego sklepu.",
+  "W": "Buduję szkolenie na podstawie wyników badania tajemniczego klienta albo rozmowy o Twoich problemach. Pracujemy na prawdziwych wiadomościach, rozmowach i zgłoszeniach. Formę wybierasz Ty: wideo, online albo szkolenie w Twojej firmie.",
+  "E": "Zespół odpowiada szybciej i spójnie, rozwiązuje sprawy przy pierwszym kontakcie, a klienci wracają zamiast wystawiać złe opinie.",
+  "formats": [
+   {
+    "name": "Szkolenie wideo",
+    "desc": "Nagrane krótkie moduły dla osób, które odpisują klientom, pakują zamówienia i obsługują zwroty. Dobre także na start dla nowych osób."
+   },
+   {
+    "name": "Szkolenie online",
+    "desc": "Spotkania na żywo z ćwiczeniami na prawdziwych wiadomościach, rozmowach i zgłoszeniach z Twojego sklepu."
+   },
+   {
+    "name": "Szkolenie w Twojej firmie",
+    "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Pracujemy na Twoich procedurach, szablonach odpowiedzi i sytuacjach z badania."
+   }
+  ],
+  "steps": [
+   {
+    "name": "Potrzeby",
+    "time": "na start",
+    "desc": "Wyniki badania tajemniczego klienta albo rozmowa o tym, co nie działa."
+   },
+   {
+    "name": "Program",
+    "time": "przed szkoleniem",
+    "desc": "Program zbudowany pod sprawy, które najczęściej trafiają do Twojej obsługi."
+   },
+   {
+    "name": "Szkolenie",
+    "time": "w wybranej formie",
+    "desc": "Wideo, online albo w Twojej firmie. Ćwiczenia na prawdziwych zgłoszeniach."
+   },
+   {
+    "name": "Materiały",
+    "time": "po szkoleniu",
+    "desc": "Szablony odpowiedzi, zasady dla zwrotów i reklamacji, lista kontrolna."
+   },
+   {
+    "name": "Sprawdzenie",
+    "time": "po kilku tygodniach",
+    "desc": "Opcjonalnie powtórne badanie tajemniczego klienta, które pokazuje efekt."
+   }
+  ],
+  "deliv": [
+   "Program szkolenia oparty na wynikach badania lub Twoich problemach",
+   "Ćwiczenia na prawdziwych wiadomościach i zgłoszeniach",
+   "Szablony odpowiedzi i zasady dla zwrotów, reklamacji i opóźnień",
+   "Wskazówki dla osoby, która prowadzi obsługę klienta"
+  ],
+  "incl": [
+   "Odpowiedzi na maile, czat, telefon i wiadomości w mediach społecznościowych",
+   "Pytania o produkt, dostawę i płatność",
+   "Zwroty, reklamacje i spóźnione paczki",
+   "Odpowiedzi na opinie klientów"
+  ],
+  "excl": [
+   "Szkoleń z obsługi platformy sklepu i programów",
+   "Ocen pracowników do celów kadrowych"
+  ],
+  "factors": "Cena zależy od formy szkolenia, liczby uczestników i tego, czy program powstaje na podstawie badania tajemniczego klienta, czy od zera.",
+  "forwho": [
+   "Zespoły obsługi klienta w sklepach internetowych",
+   "Sklepy po badaniu tajemniczego klienta",
+   "Sklepy, w których obsługą zajmują się różne osoby, także sezonowo"
+  ],
+  "notfor": [
+   "Szukasz ogólnego kursu obsługi klienta. Moje szkolenie dotyczy spraw z Twojego sklepu, nie teorii."
+  ],
+  "proof": null,
+  "faq": [
+   {
+    "q": "Czym różnią się formy szkolenia?",
+    "a": "Każda forma jest inna i dopasowana do sposobu prowadzenia. Wideo to nagrane moduły do obejrzenia w dowolnym momencie. Online to spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane i zbudowane według potrzeb zespołu."
+   },
+   {
+    "q": "Czy muszę najpierw zamówić tajemniczego klienta?",
+    "a": "Nie musisz, ale wtedy szkolenie najlepiej trafia w problemy. Bez badania program buduję na podstawie rozmowy z Tobą i przykładów zgłoszeń."
+   },
+   {
+    "q": "Jak sprawdzić, czy szkolenie zadziałało?",
+    "a": "Najprościej powtórzyć badanie tajemniczego klienta po kilku tygodniach i porównać wyniki."
+   }
+  ],
+  "next": [
+   "tajemniczy-klient-w-sklepie-internetowym",
+   "zewnetrzny-dzial-e-commerce"
+  ]
  },
  {
   "slug": "konsultacje",

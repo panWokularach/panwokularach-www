@@ -1,20 +1,42 @@
 ---
 import Logo from './Logo.astro';
-// Menu. Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
-const links = [
-  ['/oferta/', 'Oferta'], ['/jak-pracuje/', 'Jak pracuję'], ['/realizacje/', 'Realizacje'], ['/cennik/', 'Cennik'],
-  ['/o-mnie/', 'O mnie'], ['/blog/', 'Blog'], ['/media/', 'Media'], ['/newsletter/', 'Newsletter'], ['/kontakt/', 'Kontakt'],
-];
+// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab) w Ofertę i Cennik.
+// Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
+const TK = ['/tajemniczy-klient/', '/uslugi/tajemniczy-klient-', '/uslugi/szkolenie-z-obslugi-klienta-'];
 const path = Astro.url.pathname;
-const isOn = (href: string) => path.startsWith(href) || (href === '/oferta/' && path.startsWith('/uslugi/'));
+const inTK = TK.some((p) => path.startsWith(p));
+const inCoop = !inTK && (path.startsWith('/oferta/') || path.startsWith('/cennik/') || path.startsWith('/uslugi/'));
+const links: [string, string, boolean][] = [
+  ['/tajemniczy-klient/', 'Tajemniczy klient', inTK], ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
+  ['/realizacje/', 'Realizacje', path.startsWith('/realizacje/')], ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
+  ['/blog/', 'Blog', path.startsWith('/blog/')], ['/media/', 'Media', path.startsWith('/media/')],
+  ['/newsletter/', 'Newsletter', path.startsWith('/newsletter/')], ['/kontakt/', 'Kontakt', path.startsWith('/kontakt/')],
+];
+const on = 'color:#FF3B1F;font-weight:600;text-underline-offset:4px';
+const off = 'text-underline-offset:4px';
 ---
-<header class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding-top:18px;padding-bottom:18px">
+<header class="w" style="display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding-top:18px;padding-bottom:18px;position:relative;z-index:20">
 <Logo />
-<nav style="display:flex;flex-wrap:wrap;gap:20px;margin-left:auto;font-size:15px;padding:0 20px;border-left:1px solid #111;border-right:1px solid #111">
-{links.map(([href, label]) => (
-  <a href={href} aria-current={isOn(href) ? 'page' : undefined} style={isOn(href) ? 'color:#FF3B1F;font-weight:600;text-underline-offset:4px' : 'text-underline-offset:4px'}>{label}</a>
+<nav aria-label="Menu główne" style="display:flex;flex-wrap:wrap;gap:20px;margin-left:auto;font-size:15px;padding:0 20px;border-left:1px solid #111;border-right:1px solid #111">
+<div class="dd">
+<a href="/oferta/" aria-haspopup="true" aria-current={inCoop ? 'page' : undefined} style={inCoop ? on : off}>Współpraca <span aria-hidden="true" style="font-size:11px">▾</span></a>
+<div class="ddm">
+<a href="/oferta/" aria-current={path.startsWith('/oferta/') ? 'page' : undefined}>Oferta<span class="m">17 usług z zakresem i ceną</span></a>
+<a href="/cennik/" aria-current={path.startsWith('/cennik/') ? 'page' : undefined}>Cennik<span class="m">ceny netto i formy współpracy</span></a>
+</div>
+</div>
+{links.map(([href, label, act]) => (
+  <a href={href} aria-current={act ? 'page' : undefined} style={act ? on : off}>{label}</a>
 ))}
 </nav>
-<span class="m" style="color:#444">Kraków / pon–pt</span>
 <a href="/kontakt/" style="font-weight:600;font-size:15px;text-decoration:none;padding:12px 0;min-height:44px;box-sizing:border-box">Umów rozmowę ↗</a>
+<style is:global>
+.dd { position:relative }
+.dd .ddm { display:none; position:absolute; top:100%; left:-16px; padding-top:12px; z-index:30; min-width:260px }
+.dd:hover .ddm, .dd:focus-within .ddm { display:flex; flex-direction:column }
+.ddm a { display:flex; flex-direction:column; gap:4px; background:#F3EFE6; border:1px solid #111; margin-top:-1px; padding:14px 16px; text-decoration:none; color:#111; font-weight:600 }
+.ddm a .m { font-weight:400; color:#555 }
+.ddm a:hover, .ddm a[aria-current] { background:#111; color:#F3EFE6 }
+.ddm a:hover .m, .ddm a[aria-current] .m { color:#bdbdbd }
+</style>
 </header>
