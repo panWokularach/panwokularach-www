@@ -9,12 +9,10 @@ const description = "Jak wygląda współpraca krok po kroku: od pierwszej rozmo
 <div class="w">
 <section class="sec">
 <div class="num">001</div>
-<div style="display:flex;flex-wrap:wrap;gap:40px;padding:32px 0 56px 32px;align-items:flex-end">
-<div style="flex:2 1 640px">
-<p class="m" style="margin:0 0 20px;color:#444">Jak pracuję</p>
-<h1 class="a" style="margin:0;font-size:clamp(56px,7vw,104px);line-height:1.2">Najpierw problem.<br>Potem rozwiązanie.<br><span style="color:#FF3B1F">Na końcu liczby.</span></h1>
-</div>
-<p style="margin:0;flex:1 1 300px;font-size:19px;line-height:1.5">Pracuję w pętli PWE. Nie płacisz za prezentacje, tylko za zmiany, które widać w wyniku.</p>
+<div style="display:flex;flex-direction:column;gap:28px;padding:32px 0 56px 32px">
+<p class="m" style="margin:0;color:#444">Jak pracuję</p>
+<h1 class="a" style="margin:0;font-size:clamp(30px,7.6vw,104px);line-height:1.2"><span style="display:block;white-space:nowrap">Najpierw problem.</span><span style="display:block;white-space:nowrap">Potem rozwiązanie.</span><span style="display:block;white-space:nowrap;color:#FF3B1F">Na końcu liczby.</span></h1>
+<p style="margin:0;max-width:640px;font-size:19px;line-height:1.5">Pracuję w pętli PWE. Nie płacisz za prezentacje, tylko za zmiany, które widać w wyniku.</p>
 </div>
 </section>
 </div>
@@ -60,13 +58,16 @@ const description = "Jak wygląda współpraca krok po kroku: od pierwszej rozmo
 <section class="sec">
 <div class="num">005</div>
 <div style="padding:40px 0 56px 32px">
-<div style="background:#111;color:#F3EFE6;min-height:420px;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:28px;box-sizing:border-box">
-<span class="m" style="color:#999">Wideo / 2 minuty</span>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:28px">
-<button type="button" aria-label="Odtwórz wideo" style="width:96px;height:96px;border-radius:50%;border:0;background:#FF3B1F;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#111"/></svg></button>
-<span class="a" style="font-size:clamp(36px,4vw,60px);line-height:1.15">Pętla PWE na przykładzie<br><span style="color:#F2EE3B">Xpartner</span></span>
+<div style="background:#111;color:#F3EFE6;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:32px;padding:28px;box-sizing:border-box;align-items:center">
+<div style="display:flex;flex-direction:column;gap:20px">
+<span class="m" style="color:#999">Wideo / rozmowa w Landingi</span>
+<p class="a" style="margin:0;font-size:clamp(28px,2.8vw,44px);line-height:1.2">Kiedy czujesz, że coś nie gra,<br><span style="color:#F2EE3B">zatrudniasz człowieka takiego jak ja.</span></p>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#ccc">Fragment rozmowy z Błażejem Ablem, CEO Landingi: „Marketing B2B: wyniki rosną, ale gdzie jest zysk? Jak skalować sprzedaż B2B?”</p>
+<a href="/media/" style="color:#F3EFE6;font-weight:600">Więcej nagrań w zakładce Media ↗</a>
 </div>
-<span class="m" style="color:#999">Opcjonalnie: nagranie do przygotowania</span>
+<div data-yt="VoEMbpHbGaY" data-start="244" style="position:relative;aspect-ratio:16/9;background:#000 url(/img/media/VoEMbpHbGaY.webp) center/cover no-repeat">
+<button type="button" aria-label="Odtwórz wideo: rozmowa w Landingi" style="position:absolute;inset:0;margin:auto;width:96px;height:96px;border-radius:50%;border:0;background:#FF3B1F;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#111"/></svg></button>
+</div>
 </div>
 </div>
 </section>
@@ -83,3 +84,16 @@ const description = "Jak wygląda współpraca krok po kroku: od pierwszej rozmo
 </section>
 </div>
 </Base>
+
+<script>
+// Wideo z YouTube ładuje się dopiero po kliknięciu (bez ciasteczek YouTube przed kliknięciem).
+document.querySelectorAll('[data-yt]').forEach((box) => {
+  box.querySelector('button')?.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?start=${box.dataset.start || 0}&autoplay=1&rel=0`;
+    f.title = 'Rozmowa w Landingi'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+    f.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0';
+    box.replaceChildren(f);
+  });
+});
+</script>
