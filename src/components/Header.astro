@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient, Szkolenia, Cennik.
+// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient (z drugą listą), Szkolenia, Cennik.
 // Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
 const TK = ['/tajemniczy-klient/', '/uslugi/tajemniczy-klient-', '/uslugi/szkolenie-z-obslugi-klienta-'];
 const path = Astro.url.pathname;
@@ -13,6 +13,11 @@ const sub: [string, string, string][] = [
   ['/tajemniczy-klient/', 'Tajemniczy klient', 'Twoja firma oczami klienta'],
   ['/tajemniczy-klient/#szkolenia', 'Szkolenia', 'obsługa klienta: wideo, online, w firmie'],
   ['/cennik/', 'Cennik', 'ceny netto i formy współpracy'],
+];
+// Pod „Tajemniczy klient” rozwija się druga lista: badanie w sklepie i w dziale handlowym.
+const tkSub: [string, string, string][] = [
+  ['/uslugi/tajemniczy-klient-w-sklepie-internetowym/', 'Tajemniczy klient w sklepie internetowym', 'zamówienie, dostawa, zwrot, reklamacja'],
+  ['/uslugi/tajemniczy-klient-w-dziale-sprzedazy/', 'Tajemniczy klient w dziale handlowym', 'zapytanie, oferta, telefon, rozmowa o cenie'],
 ];
 const links: [string, string, boolean][] = [
   ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
@@ -29,7 +34,12 @@ const off = 'text-underline-offset:4px';
 <div class="dd">
 <a href="/oferta/" aria-haspopup="true" aria-current={inCoop ? 'page' : undefined} style={inCoop ? on : off}>Współpraca <span aria-hidden="true" style="font-size:11px">▾</span></a>
 <div class="ddm">
-{sub.map(([href, label, note]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
+{sub.map(([href, label, note]) => href === '/tajemniczy-klient/' ? (
+  <div class="ddsub">
+    <a href={href} aria-haspopup="true" aria-current={path === href ? 'page' : undefined}><span class="ddarr">{label}<span aria-hidden="true">▸</span></span><span class="m">{note}</span></a>
+    <div class="ddm2">{tkSub.map(([h, l, n]) => <a href={h} aria-current={path === h ? 'page' : undefined}>{l}<span class="m">{n}</span></a>)}</div>
+  </div>
+) : <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
 </div>
 </div>
 {links.map(([href, label, act]) => (
@@ -43,6 +53,12 @@ const off = 'text-underline-offset:4px';
 .dd:hover .ddm, .dd:focus-within .ddm { display:flex; flex-direction:column }
 .ddm a { display:flex; flex-direction:column; gap:4px; background:#F3EFE6; border:1px solid #111; margin-top:-1px; padding:14px 16px; text-decoration:none; color:#111; font-weight:600 }
 .ddm a .m { font-weight:400; color:#555 }
+.ddsub { position:relative; display:flex; flex-direction:column }
+.ddarr { display:flex; justify-content:space-between; gap:12px }
+.ddsub .ddm2 { display:none; position:absolute; left:100%; top:0; margin-left:-1px; min-width:320px; flex-direction:column }
+.ddsub:hover .ddm2, .ddsub:focus-within .ddm2 { display:flex }
+.ddsub:hover > a { background:#111; color:#F3EFE6 }
+.ddsub:hover > a .m { color:#bdbdbd }
 .ddm a:hover, .ddm a[aria-current] { background:#111; color:#F3EFE6 }
 .ddm a:hover .m, .ddm a[aria-current] .m { color:#bdbdbd }
 </style>

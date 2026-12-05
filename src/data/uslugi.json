@@ -574,33 +574,33 @@
   "name": "Szkolenie z obsługi klienta w dziale sprzedaży",
   "lead": "Szkolenie, które buduje konkretne umiejętności Twojego zespołu sprzedaży. Pokazuje, jak rozwiązywać prawdziwe sytuacje z Twoich zapytań i rozmów.",
   "price": "od 2 900 zł",
-  "unit": "netto, szkolenie online do 4 godzin",
-  "time": "2–3 tygodnie z przygotowaniem",
+  "unit": "netto, szkolenie online. Wideo 4 900 zł netto, w Twojej firmie wycena indywidualna",
+  "time": "1–4 tygodnie, zależnie od formy",
   "fmt": "Wideo, online albo w Twojej firmie",
-  "hours": "program przygotowany pod Twój zespół",
+  "hours": "wideo i online: stały zakres; w firmie: zakres pod Twój zespół",
   "quotes": [
    "„Po szkoleniu wszyscy byli zadowoleni, a po miesiącu nic się nie zmieniło.”",
    "„Każdy handlowiec odpowiada klientom po swojemu.”",
    "„Nowe osoby uczą się na klientach.”"
   ],
   "P": "Zespół gubi zapytania, odpowiada za późno albo nie dopytuje o potrzebę klienta. Ogólne szkolenie ze sprzedaży tego nie zmienia, bo nie dotyczy Twoich sytuacji.",
-  "W": "Buduję szkolenie na podstawie wyników badania tajemniczego klienta albo rozmowy o Twoich problemach. Bierzemy sytuacje, które poszły źle, i ćwiczymy, jak je rozwiązać. Formę wybierasz Ty: wideo, online albo szkolenie w Twojej firmie.",
+  "W": "Formę wybierasz Ty. Wideo i online to gotowe programy na najczęstsze sytuacje w sprzedaży. Szkolenie w Twojej firmie buduję na wynikach badania tajemniczego klienta albo rozmowy o Twoich problemach: bierzemy sytuacje, które poszły źle, i ćwiczymy, jak je rozwiązać.",
   "E": "Zespół ma konkretne umiejętności i wie, co robić w sytuacjach, które naprawdę się zdarzają. Zmianę widać w kolejnym badaniu tajemniczego klienta.",
   "formats": [
    {
     "name": "Szkolenie wideo",
-    "price": "od 4 900 zł netto",
-    "desc": "Nagrane krótkie moduły, które zespół ogląda we własnym tempie. Ten sam standard trafia też do nowych osób w dziale sprzedaży."
+    "price": "4 900 zł netto, gotowy kurs, dostęp dla zespołu na 12 miesięcy",
+    "desc": "Gotowy kurs: 6 nagranych modułów po 15–20 minut, z ćwiczeniem do każdego. Zespół ogląda we własnym tempie, a nowe osoby w dziale sprzedaży dostają ten sam standard na start."
    },
    {
     "name": "Szkolenie online",
-    "price": "od 2 900 zł netto, do 4 godzin",
-    "desc": "Spotkania na żywo z ćwiczeniami na przykładach z badania. Zespół pyta, ćwiczy rozmowy i od razu dostaje informację zwrotną."
+    "price": "2 900 zł netto, 2 spotkania po 2 godziny, do 12 osób",
+    "desc": "Stały program na żywo: 2 spotkania po 2 godziny. Zespół ćwiczy rozmowy, odpowiedzi na zapytania i rozmowy o cenie i od razu dostaje informację zwrotną. Materiały po szkoleniu."
    },
    {
     "name": "Szkolenie w Twojej firmie",
-    "price": "od 5 900 zł netto za dzień, plus dojazd",
-    "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Ćwiczymy na Twoich produktach, Twoich klientach i sytuacjach, które wyszły w badaniu."
+    "price": "wycena indywidualna, program pod zdiagnozowane problemy",
+    "desc": "Szkolenie dedykowane. Zakres i program buduję od zera na problemach i wyzwaniach zdiagnozowanych w badaniu tajemniczego klienta albo na rozmowie z Tobą. Ćwiczymy na Twoich produktach, klientach i prawdziwych sytuacjach."
    }
   ],
   "steps": [
@@ -646,7 +646,7 @@
    "Szkoleń z obsługi programów, z których korzysta zespół",
    "Ocen pracowników do celów kadrowych"
   ],
-  "factors": "Szkolenie online (do 4 godzin, do 12 osób) od 2 900 zł netto. Szkolenie wideo (zestaw nagranych modułów pod Twój zespół) od 4 900 zł netto. Szkolenie w Twojej firmie (1 dzień, do 8 godzin, do 12 osób) od 5 900 zł netto plus dojazd. Po badaniu tajemniczego klienta program buduję na jego wynikach.",
+  "factors": "Szkolenie wideo: 4 900 zł netto za gotowy kurs (6 modułów po 15–20 minut, ćwiczenia, dostęp dla zespołu na 12 miesięcy). Szkolenie online: 2 900 zł netto (2 spotkania po 2 godziny, do 12 osób, materiały). Szkolenie w Twojej firmie wyceniam indywidualnie: zakres i program buduję na problemach zdiagnozowanych w badaniu tajemniczego klienta, a cena zależy od liczby dni, liczby osób i dojazdu.",
   "forwho": [
    "Działy sprzedaży u producentów i dystrybutorów",
    "Firmy po badaniu tajemniczego klienta",
@@ -659,11 +659,11 @@
   "faq": [
    {
     "q": "Czym różnią się formy szkolenia?",
-    "a": "Każda forma jest inna i dopasowana do sposobu prowadzenia. Wideo to nagrane moduły do obejrzenia w dowolnym momencie. Online to spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane i zbudowane według potrzeb zespołu."
+    "a": "Wideo i online to gotowe programy z ceną i zakresem znanym z góry. Wideo to nagrany kurs do obejrzenia w dowolnym momencie, online to dwa spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane: program buduję na problemach zdiagnozowanych w badaniu, dlatego wyceniam je indywidualnie."
    },
    {
     "q": "Czy muszę najpierw zamówić tajemniczego klienta?",
-    "a": "Nie musisz, ale wtedy szkolenie najlepiej trafia w problemy. Bez badania program buduję na podstawie rozmowy z Tobą i przykładów z codziennej pracy."
+    "a": "Przy szkoleniu wideo i online nie musisz. Szkolenie w Twojej firmie najlepiej zbudować na wynikach badania. Bez badania program przygotowuję na podstawie rozmowy z Tobą i przykładów z codziennej pracy."
    },
    {
     "q": "Jak sprawdzić, czy szkolenie zadziałało?",
@@ -1135,33 +1135,33 @@
   "name": "Szkolenie z obsługi klienta w sklepie internetowym",
   "lead": "Szkolenie, które buduje konkretne umiejętności zespołu obsługi sklepu. Pokazuje, jak rozwiązywać prawdziwe sprawy klientów: od pytania o produkt po zwrot i reklamację.",
   "price": "od 2 900 zł",
-  "unit": "netto, szkolenie online do 4 godzin",
-  "time": "2–3 tygodnie z przygotowaniem",
+  "unit": "netto, szkolenie online. Wideo 4 900 zł netto, w Twojej firmie wycena indywidualna",
+  "time": "1–4 tygodnie, zależnie od formy",
   "fmt": "Wideo, online albo w Twojej firmie",
-  "hours": "program przygotowany pod Twój zespół",
+  "hours": "wideo i online: stały zakres; w firmie: zakres pod Twój zespół",
   "quotes": [
    "„Każdy odpisuje klientom inaczej.”",
    "„Reklamacje ciągną się tygodniami.”",
    "„Klienci wystawiają złe opinie za obsługę, nie za produkt.”"
   ],
   "P": "Zespół odpowiada za wolno, każdy po swojemu, a trudne sprawy (zwroty, reklamacje, spóźnione paczki) kończą się złą opinią. Ogólne szkolenie z obsługi klienta nie dotyczy Twojego sklepu.",
-  "W": "Buduję szkolenie na podstawie wyników badania tajemniczego klienta albo rozmowy o Twoich problemach. Pracujemy na prawdziwych wiadomościach, rozmowach i zgłoszeniach. Formę wybierasz Ty: wideo, online albo szkolenie w Twojej firmie.",
+  "W": "Formę wybierasz Ty. Wideo i online to gotowe programy na najczęstsze sytuacje w obsłudze sklepu. Szkolenie w Twojej firmie buduję na wynikach badania tajemniczego klienta albo rozmowy o Twoich problemach i pracujemy w nim na prawdziwych wiadomościach, rozmowach i zgłoszeniach.",
   "E": "Zespół odpowiada szybciej i spójnie, rozwiązuje sprawy przy pierwszym kontakcie, a klienci wracają zamiast wystawiać złe opinie.",
   "formats": [
    {
     "name": "Szkolenie wideo",
-    "price": "od 4 900 zł netto",
-    "desc": "Nagrane krótkie moduły dla osób, które odpisują klientom, pakują zamówienia i obsługują zwroty. Dobre także na start dla nowych osób."
+    "price": "4 900 zł netto, gotowy kurs, dostęp dla zespołu na 12 miesięcy",
+    "desc": "Gotowy kurs: 6 nagranych modułów po 15–20 minut dla osób, które odpisują klientom, pakują zamówienia i obsługują zwroty. Dobry też na start dla nowych osób."
    },
    {
     "name": "Szkolenie online",
-    "price": "od 2 900 zł netto, do 4 godzin",
-    "desc": "Spotkania na żywo z ćwiczeniami na prawdziwych wiadomościach, rozmowach i zgłoszeniach z Twojego sklepu."
+    "price": "2 900 zł netto, 2 spotkania po 2 godziny, do 12 osób",
+    "desc": "Stały program na żywo: 2 spotkania po 2 godziny z ćwiczeniami na typowych wiadomościach, zgłoszeniach i reklamacjach. Materiały po szkoleniu."
    },
    {
     "name": "Szkolenie w Twojej firmie",
-    "price": "od 5 900 zł netto za dzień, plus dojazd",
-    "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Pracujemy na Twoich procedurach, szablonach odpowiedzi i sytuacjach z badania."
+    "price": "wycena indywidualna, program pod zdiagnozowane problemy",
+    "desc": "Szkolenie dedykowane. Zakres i program buduję od zera na problemach i wyzwaniach zdiagnozowanych w badaniu tajemniczego klienta albo na rozmowie z Tobą. Pracujemy na Twoich procedurach, szablonach odpowiedzi i prawdziwych sytuacjach."
    }
   ],
   "steps": [
@@ -1207,7 +1207,7 @@
    "Szkoleń z obsługi platformy sklepu i programów",
    "Ocen pracowników do celów kadrowych"
   ],
-  "factors": "Szkolenie online (do 4 godzin, do 12 osób) od 2 900 zł netto. Szkolenie wideo (zestaw nagranych modułów pod Twój zespół) od 4 900 zł netto. Szkolenie w Twojej firmie (1 dzień, do 8 godzin, do 12 osób) od 5 900 zł netto plus dojazd. Po badaniu tajemniczego klienta program buduję na jego wynikach.",
+  "factors": "Szkolenie wideo: 4 900 zł netto za gotowy kurs (6 modułów po 15–20 minut, ćwiczenia, dostęp dla zespołu na 12 miesięcy). Szkolenie online: 2 900 zł netto (2 spotkania po 2 godziny, do 12 osób, materiały). Szkolenie w Twojej firmie wyceniam indywidualnie: zakres i program buduję na problemach zdiagnozowanych w badaniu tajemniczego klienta, a cena zależy od liczby dni, liczby osób i dojazdu.",
   "forwho": [
    "Zespoły obsługi klienta w sklepach internetowych",
    "Sklepy po badaniu tajemniczego klienta",
@@ -1220,11 +1220,11 @@
   "faq": [
    {
     "q": "Czym różnią się formy szkolenia?",
-    "a": "Każda forma jest inna i dopasowana do sposobu prowadzenia. Wideo to nagrane moduły do obejrzenia w dowolnym momencie. Online to spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane i zbudowane według potrzeb zespołu."
+    "a": "Wideo i online to gotowe programy z ceną i zakresem znanym z góry. Wideo to nagrany kurs do obejrzenia w dowolnym momencie, online to dwa spotkania na żywo z ćwiczeniami. Szkolenie w Twojej firmie jest dedykowane: program buduję na problemach zdiagnozowanych w badaniu, dlatego wyceniam je indywidualnie."
    },
    {
     "q": "Czy muszę najpierw zamówić tajemniczego klienta?",
-    "a": "Nie musisz, ale wtedy szkolenie najlepiej trafia w problemy. Bez badania program buduję na podstawie rozmowy z Tobą i przykładów zgłoszeń."
+    "a": "Przy szkoleniu wideo i online nie musisz. Szkolenie w Twojej firmie najlepiej zbudować na wynikach badania. Bez badania program przygotowuję na podstawie rozmowy z Tobą i przykładów zgłoszeń."
    },
    {
     "q": "Jak sprawdzić, czy szkolenie zadziałało?",

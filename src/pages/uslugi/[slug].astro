@@ -89,7 +89,7 @@ const description = `${u.lead} Cena: ${u.price} ${u.unit}. Czas: ${u.time}.`;
 {formats && (
 <div style="margin-top:40px">
 <h3 class="a" style="margin:0 0 8px;font-size:clamp(28px,3vw,40px);line-height:1.2">Trzy formy szkolenia</h3>
-<p style="margin:0 0 20px;font-size:17px;line-height:1.55;max-width:760px;color:#333">Każda forma jest inna i dopasowana do sposobu prowadzenia. Każde szkolenie odpowiada na potrzeby i problemy, które wyszły w badaniu <a href={`/uslugi/${u.next[0]}/`}>tajemniczego klienta</a>, albo na te, które opiszesz na rozmowie.</p>
+<p style="margin:0 0 20px;font-size:17px;line-height:1.55;max-width:760px;color:#333">Wideo i online to gotowe programy z ceną i zakresem znanym z góry. Szkolenie w Twojej firmie jest dedykowane: odpowiada na konkretne problemy, które wyszły w badaniu <a href={`/uslugi/${u.next[0]}/`}>tajemniczego klienta</a>, albo na te, które opiszesz na rozmowie, dlatego wyceniam je indywidualnie.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
 {formats.map((f, i) => (
 <div style={`padding:28px;border:1px solid #111;margin:0 -1px -1px 0;display:flex;flex-direction:column;gap:10px;background:${i === 2 ? '#F2EE3B' : 'transparent'}`}><span class="m">{String(i + 1).padStart(2, '0')}{i === 2 ? ' / szkolenie dedykowane' : ''}</span><span style="font-size:22px;font-weight:700">{f.name}</span><p style="margin:0;font-size:17px;line-height:1.5">{f.desc}</p>{f.price && <span class="m" style="margin-top:auto;padding-top:8px;border-top:1px solid #111">{f.price}</span>}</div>
