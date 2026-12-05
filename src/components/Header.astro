@@ -1,13 +1,21 @@
 ---
 import Logo from './Logo.astro';
-// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab) w Ofertę i Cennik.
+// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient, Szkolenia, Cennik.
 // Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
 const TK = ['/tajemniczy-klient/', '/uslugi/tajemniczy-klient-', '/uslugi/szkolenie-z-obslugi-klienta-'];
 const path = Astro.url.pathname;
 const inTK = TK.some((p) => path.startsWith(p));
-const inCoop = !inTK && (path.startsWith('/oferta/') || path.startsWith('/cennik/') || path.startsWith('/uslugi/'));
+const inCoop = inTK || path.startsWith('/oferta/') || path.startsWith('/cennik/') || path.startsWith('/uslugi/');
+const sub: [string, string, string][] = [
+  ['/oferta/', 'Oferta', 'wszystkie usługi z zakresem i ceną'],
+  ['/oferta/#sklepy', 'Sklepy internetowe', 'audyt, nowy sklep, dział e-commerce'],
+  ['/oferta/#b2b', 'Producenci i dystrybutorzy', 'platforma B2B bez konfliktu z partnerami'],
+  ['/tajemniczy-klient/', 'Tajemniczy klient', 'Twoja firma oczami klienta'],
+  ['/tajemniczy-klient/#szkolenia', 'Szkolenia', 'obsługa klienta: wideo, online, w firmie'],
+  ['/cennik/', 'Cennik', 'ceny netto i formy współpracy'],
+];
 const links: [string, string, boolean][] = [
-  ['/tajemniczy-klient/', 'Tajemniczy klient', inTK], ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
+  ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
   ['/realizacje/', 'Realizacje', path.startsWith('/realizacje/')], ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
   ['/blog/', 'Blog', path.startsWith('/blog/')], ['/media/', 'Media', path.startsWith('/media/')],
   ['/newsletter/', 'Newsletter', path.startsWith('/newsletter/')], ['/kontakt/', 'Kontakt', path.startsWith('/kontakt/')],
@@ -21,8 +29,7 @@ const off = 'text-underline-offset:4px';
 <div class="dd">
 <a href="/oferta/" aria-haspopup="true" aria-current={inCoop ? 'page' : undefined} style={inCoop ? on : off}>Współpraca <span aria-hidden="true" style="font-size:11px">▾</span></a>
 <div class="ddm">
-<a href="/oferta/" aria-current={path.startsWith('/oferta/') ? 'page' : undefined}>Oferta<span class="m">17 usług z zakresem i ceną</span></a>
-<a href="/cennik/" aria-current={path.startsWith('/cennik/') ? 'page' : undefined}>Cennik<span class="m">ceny netto i formy współpracy</span></a>
+{sub.map(([href, label, note]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
 </div>
 </div>
 {links.map(([href, label, act]) => (
@@ -32,7 +39,7 @@ const off = 'text-underline-offset:4px';
 <a href="/kontakt/" style="font-weight:600;font-size:15px;text-decoration:none;padding:12px 0;min-height:44px;box-sizing:border-box">Umów rozmowę ↗</a>
 <style is:global>
 .dd { position:relative }
-.dd .ddm { display:none; position:absolute; top:100%; left:-16px; padding-top:12px; z-index:30; min-width:260px }
+.dd .ddm { display:none; position:absolute; top:100%; left:-16px; padding-top:12px; z-index:30; min-width:300px }
 .dd:hover .ddm, .dd:focus-within .ddm { display:flex; flex-direction:column }
 .ddm a { display:flex; flex-direction:column; gap:4px; background:#F3EFE6; border:1px solid #111; margin-top:-1px; padding:14px 16px; text-decoration:none; color:#111; font-weight:600 }
 .ddm a .m { font-weight:400; color:#555 }

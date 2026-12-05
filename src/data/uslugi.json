@@ -480,11 +480,11 @@
   "key": "TKB2B",
   "name": "Tajemniczy klient w dziale sprzedaży",
   "lead": "Sprawdzam, jak Twój dział handlowy obsługuje firmę, która pyta o ofertę. Tak, jak zrobiłby to prawdziwy klient.",
-  "price": "Wycena",
-  "unit": "indywidualna, po krótkiej rozmowie",
-  "time": "zależy od liczby scenariuszy",
-  "fmt": "Badanie z raportem i omówieniem",
-  "hours": "ustalamy na rozmowie startowej",
+  "price": "od 4 900 zł",
+  "unit": "netto, jednorazowo",
+  "time": "3–4 tygodnie",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 16–20 godzin mojej pracy",
   "quotes": [
    "„Zapytania przychodzą, a odpowiedzi idą tygodniami.”",
    "„Handlowcy mówią, że klient chciał tylko cenę.”",
@@ -496,27 +496,27 @@
   "steps": [
    {
     "name": "Rozmowa startowa",
-    "time": "na start",
+    "time": "30–60 minut",
     "desc": "Cele badania, kanały kontaktu i to, co ma się wydarzyć po zapytaniu klienta."
    },
    {
     "name": "Scenariusze",
-    "time": "przed badaniem",
+    "time": "tydzień 1",
     "desc": "Ustalamy role klientów, kanały, pytania i kryteria oceny."
    },
    {
     "name": "Badanie",
-    "time": "zależnie od liczby kontaktów",
+    "time": "tydzień 1–3",
     "desc": "Kontakty z działem sprzedaży jak prawdziwy klient. Notatki z każdego kontaktu."
    },
    {
     "name": "Raport",
-    "time": "po badaniu",
+    "time": "tydzień 3–4",
     "desc": "Wyniki dla każdego kanału i scenariusza: mocne strony, błędy i priorytety zmian."
    },
    {
     "name": "Spotkanie",
-    "time": "na koniec",
+    "time": "1,5–2 godziny",
     "desc": "Omówienie z zarządem lub kierownikiem sprzedaży i propozycja szkolenia dla zespołu."
    }
   ],
@@ -536,7 +536,7 @@
    "Oceny pojedynczych osób do celów kadrowych",
    "Ankiet wśród Twoich obecnych klientów"
   ],
-  "factors": "Cena zależy od liczby scenariuszy, kanałów i kontaktów oraz od tego, czy badanie ma być jednorazowe, czy powtarzane co jakiś czas.",
+  "factors": "Cena dotyczy badania do 10 kontaktów w 3 kanałach (na przykład formularz, mail i telefon), z raportem i omówieniem. Więcej scenariuszy i kanałów albo badanie powtarzane co kwartał wyceniam osobno.",
   "forwho": [
    "Producenci i dystrybutorzy, którzy dostają zapytania od firm i nie wiedzą, ile z nich kończy się zamówieniem",
    "Firmy przed szkoleniem albo zmianami w dziale handlowym",
@@ -573,11 +573,11 @@
   "key": "SzkolB2B",
   "name": "Szkolenie z obsługi klienta w dziale sprzedaży",
   "lead": "Szkolenie, które buduje konkretne umiejętności Twojego zespołu sprzedaży. Pokazuje, jak rozwiązywać prawdziwe sytuacje z Twoich zapytań i rozmów.",
-  "price": "Wycena",
-  "unit": "indywidualna, zależnie od formy szkolenia",
-  "time": "zależy od formy i programu",
+  "price": "od 2 900 zł",
+  "unit": "netto, szkolenie online do 4 godzin",
+  "time": "2–3 tygodnie z przygotowaniem",
   "fmt": "Wideo, online albo w Twojej firmie",
-  "hours": "program dopasowany do potrzeb zespołu",
+  "hours": "program przygotowany pod Twój zespół",
   "quotes": [
    "„Po szkoleniu wszyscy byli zadowoleni, a po miesiącu nic się nie zmieniło.”",
    "„Każdy handlowiec odpowiada klientom po swojemu.”",
@@ -589,26 +589,29 @@
   "formats": [
    {
     "name": "Szkolenie wideo",
+    "price": "od 4 900 zł netto",
     "desc": "Nagrane krótkie moduły, które zespół ogląda we własnym tempie. Ten sam standard trafia też do nowych osób w dziale sprzedaży."
    },
    {
     "name": "Szkolenie online",
+    "price": "od 2 900 zł netto, do 4 godzin",
     "desc": "Spotkania na żywo z ćwiczeniami na przykładach z badania. Zespół pyta, ćwiczy rozmowy i od razu dostaje informację zwrotną."
    },
    {
     "name": "Szkolenie w Twojej firmie",
+    "price": "od 5 900 zł netto za dzień, plus dojazd",
     "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Ćwiczymy na Twoich produktach, Twoich klientach i sytuacjach, które wyszły w badaniu."
    }
   ],
   "steps": [
    {
     "name": "Potrzeby",
-    "time": "na start",
+    "time": "30–60 minut",
     "desc": "Wyniki badania tajemniczego klienta albo rozmowa o tym, co nie działa."
    },
    {
     "name": "Program",
-    "time": "przed szkoleniem",
+    "time": "tydzień 1–2",
     "desc": "Program zbudowany pod problemy Twojego zespołu, nie ogólny kurs."
    },
    {
@@ -623,7 +626,7 @@
    },
    {
     "name": "Sprawdzenie",
-    "time": "po kilku tygodniach",
+    "time": "po 4–6 tygodniach",
     "desc": "Opcjonalnie powtórne badanie tajemniczego klienta, które pokazuje efekt."
    }
   ],
@@ -643,7 +646,7 @@
    "Szkoleń z obsługi programów, z których korzysta zespół",
    "Ocen pracowników do celów kadrowych"
   ],
-  "factors": "Cena zależy od formy szkolenia, liczby uczestników i tego, czy program powstaje na podstawie badania tajemniczego klienta, czy od zera.",
+  "factors": "Szkolenie online (do 4 godzin, do 12 osób) od 2 900 zł netto. Szkolenie wideo (zestaw nagranych modułów pod Twój zespół) od 4 900 zł netto. Szkolenie w Twojej firmie (1 dzień, do 8 godzin, do 12 osób) od 5 900 zł netto plus dojazd. Po badaniu tajemniczego klienta program buduję na jego wynikach.",
   "forwho": [
    "Działy sprzedaży u producentów i dystrybutorów",
    "Firmy po badaniu tajemniczego klienta",
@@ -1039,11 +1042,11 @@
   "key": "TKSklep",
   "name": "Tajemniczy klient w sklepie internetowym",
   "lead": "Robię zakupy w Twoim sklepie jak prawdziwy klient: od wejścia na stronę, przez zamówienie i dostawę, po zwrot i reklamację.",
-  "price": "Wycena",
-  "unit": "indywidualna, po krótkiej rozmowie",
-  "time": "zależy od liczby zakupów i scenariuszy",
-  "fmt": "Badanie z raportem i omówieniem",
-  "hours": "ustalamy na rozmowie startowej",
+  "price": "od 5 900 zł",
+  "unit": "netto, jednorazowo, bez kosztu zamówionych produktów",
+  "time": "4–6 tygodni",
+  "fmt": "Projekt z ceną znaną z góry",
+  "hours": "ok. 20–24 godziny mojej pracy",
   "quotes": [
    "„Klienci piszą, że nikt nie odpowiada na czacie.”",
    "„Zwroty są, ale nie wiem dlaczego.”",
@@ -1055,27 +1058,27 @@
   "steps": [
    {
     "name": "Rozmowa startowa",
-    "time": "na start",
+    "time": "30–60 minut",
     "desc": "Cele badania, kanały obsługi i to, co obiecujesz klientom w regulaminie."
    },
    {
     "name": "Scenariusze",
-    "time": "przed badaniem",
+    "time": "tydzień 1",
     "desc": "Produkty, pytania do obsługi, zwrot, reklamacja, telefon i komputer."
    },
    {
     "name": "Zakupy i kontakt",
-    "time": "zależnie od liczby zakupów",
+    "time": "tydzień 1–5",
     "desc": "Zamówienia jak prawdziwy klient, pytania do obsługi, dostawa i zwrot."
    },
    {
     "name": "Raport",
-    "time": "po badaniu",
+    "time": "tydzień 5–6",
     "desc": "Wyniki dla każdego etapu i kanału: co działa, co przeszkadza, co poprawić najpierw."
    },
    {
     "name": "Spotkanie",
-    "time": "na koniec",
+    "time": "1,5–2 godziny",
     "desc": "Omówienie z osobą decyzyjną i propozycja szkolenia dla zespołu obsługi."
    }
   ],
@@ -1095,7 +1098,7 @@
    "Wdrożenia zmian w sklepie",
    "Ankiet wśród Twoich obecnych klientów"
   ],
-  "factors": "Cena zależy od liczby zakupów i scenariuszy, tego, czy badanie obejmuje zwroty i reklamacje, oraz od tego, czy ma być jednorazowe, czy powtarzane.",
+  "factors": "Cena dotyczy do 3 zamówień z dostawą, 1 zwrotu, 1 reklamacji i kontaktu z obsługą w 3 kanałach. Koszt produktów i przesyłek pokrywa sklep. Większą próbę albo badanie powtarzane co kwartał wyceniam osobno.",
   "forwho": [
    "Sklepy, w których rosną zwroty albo spadają oceny i opinie",
    "Sklepy, które chcą sprawdzić obsługę, magazyn i firmę kurierską",
@@ -1112,7 +1115,7 @@
    },
    {
     "q": "Kto płaci za zamówione produkty?",
-    "a": "Zasady ustalamy na starcie. Produkty mogą na przykład wrócić do sklepu w ramach badanego zwrotu."
+    "a": "Koszt produktów i przesyłek pokrywa sklep. Część produktów wraca w ramach badanego zwrotu, resztę możesz zatrzymać."
    },
    {
     "q": "Co dostaję po badaniu?",
@@ -1131,11 +1134,11 @@
   "key": "SzkolSklep",
   "name": "Szkolenie z obsługi klienta w sklepie internetowym",
   "lead": "Szkolenie, które buduje konkretne umiejętności zespołu obsługi sklepu. Pokazuje, jak rozwiązywać prawdziwe sprawy klientów: od pytania o produkt po zwrot i reklamację.",
-  "price": "Wycena",
-  "unit": "indywidualna, zależnie od formy szkolenia",
-  "time": "zależy od formy i programu",
+  "price": "od 2 900 zł",
+  "unit": "netto, szkolenie online do 4 godzin",
+  "time": "2–3 tygodnie z przygotowaniem",
   "fmt": "Wideo, online albo w Twojej firmie",
-  "hours": "program dopasowany do potrzeb zespołu",
+  "hours": "program przygotowany pod Twój zespół",
   "quotes": [
    "„Każdy odpisuje klientom inaczej.”",
    "„Reklamacje ciągną się tygodniami.”",
@@ -1147,26 +1150,29 @@
   "formats": [
    {
     "name": "Szkolenie wideo",
+    "price": "od 4 900 zł netto",
     "desc": "Nagrane krótkie moduły dla osób, które odpisują klientom, pakują zamówienia i obsługują zwroty. Dobre także na start dla nowych osób."
    },
    {
     "name": "Szkolenie online",
+    "price": "od 2 900 zł netto, do 4 godzin",
     "desc": "Spotkania na żywo z ćwiczeniami na prawdziwych wiadomościach, rozmowach i zgłoszeniach z Twojego sklepu."
    },
    {
     "name": "Szkolenie w Twojej firmie",
+    "price": "od 5 900 zł netto za dzień, plus dojazd",
     "desc": "Szkolenie dedykowane, zbudowane według potrzeb Twojego zespołu. Pracujemy na Twoich procedurach, szablonach odpowiedzi i sytuacjach z badania."
    }
   ],
   "steps": [
    {
     "name": "Potrzeby",
-    "time": "na start",
+    "time": "30–60 minut",
     "desc": "Wyniki badania tajemniczego klienta albo rozmowa o tym, co nie działa."
    },
    {
     "name": "Program",
-    "time": "przed szkoleniem",
+    "time": "tydzień 1–2",
     "desc": "Program zbudowany pod sprawy, które najczęściej trafiają do Twojej obsługi."
    },
    {
@@ -1181,7 +1187,7 @@
    },
    {
     "name": "Sprawdzenie",
-    "time": "po kilku tygodniach",
+    "time": "po 4–6 tygodniach",
     "desc": "Opcjonalnie powtórne badanie tajemniczego klienta, które pokazuje efekt."
    }
   ],
@@ -1201,7 +1207,7 @@
    "Szkoleń z obsługi platformy sklepu i programów",
    "Ocen pracowników do celów kadrowych"
   ],
-  "factors": "Cena zależy od formy szkolenia, liczby uczestników i tego, czy program powstaje na podstawie badania tajemniczego klienta, czy od zera.",
+  "factors": "Szkolenie online (do 4 godzin, do 12 osób) od 2 900 zł netto. Szkolenie wideo (zestaw nagranych modułów pod Twój zespół) od 4 900 zł netto. Szkolenie w Twojej firmie (1 dzień, do 8 godzin, do 12 osób) od 5 900 zł netto plus dojazd. Po badaniu tajemniczego klienta program buduję na jego wynikach.",
   "forwho": [
    "Zespoły obsługi klienta w sklepach internetowych",
    "Sklepy po badaniu tajemniczego klienta",
