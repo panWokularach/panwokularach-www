@@ -31,9 +31,17 @@ const tkMenu: [string, string, string][] = [
   ...kids['/tajemniczy-klient/'],
   ...kids['/tajemniczy-klient/#szkolenia'],
 ];
+// Trzecia rozwijana zakładka: „Realizacje” z opisanymi case study.
+const caseMenu: [string, string, string][] = [
+  ['/realizacje/', 'Wszystkie realizacje', 'problem, co zrobiłem, wyniki'],
+  ['/xpartner-pl/', 'Xpartner', 'platforma B2B dla LATEX OPONY'],
+  ['/feelgood-pl-sklep-internetowy-b2b-dla-producenta-odziezy-reklamowej/', 'Feelgood', 'sklep B2B producenta odzieży reklamowej'],
+  ['/euro-tools-pl-sklep-internetowy-dla-producenta-koszy-do-segregacji-odpadow/', 'EURO-tools', 'sklep producenta koszy do segregacji'],
+];
+const inCases = caseMenu.some(([h]) => path === h);
 const links: [string, string, boolean][] = [
   ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
-  ['/realizacje/', 'Realizacje', path.startsWith('/realizacje/')], ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
+  ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
   ['/blog/', 'Blog', path.startsWith('/blog/')], ['/media/', 'Media', path.startsWith('/media/')],
   ['/newsletter/', 'Newsletter', path.startsWith('/newsletter/')], ['/kontakt/', 'Kontakt', path.startsWith('/kontakt/')],
 ];
@@ -60,7 +68,16 @@ const off = 'text-underline-offset:4px';
 {tkMenu.map(([href, label, note]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
 </div>
 </div>
-{links.map(([href, label, act]) => (
+{links.slice(0, 1).map(([href, label, act]) => (
+  <a href={href} aria-current={act ? 'page' : undefined} style={act ? on : off}>{label}</a>
+))}
+<div class="dd">
+<a href="/realizacje/" aria-haspopup="true" aria-current={inCases ? 'page' : undefined} style={inCases ? on : off}>Realizacje <span aria-hidden="true" style="font-size:11px">▾</span></a>
+<div class="ddm">
+{caseMenu.map(([href, label, note]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
+</div>
+</div>
+{links.slice(1).map(([href, label, act]) => (
   <a href={href} aria-current={act ? 'page' : undefined} style={act ? on : off}>{label}</a>
 ))}
 </nav>
