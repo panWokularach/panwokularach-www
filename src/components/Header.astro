@@ -1,6 +1,6 @@
 ---
 import Logo from './Logo.astro';
-// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient i Szkolenia (każde z drugą listą), Cennik. „Tajemniczy klient” jest też w głównym menu.
+// Menu. „Współpraca” rozwija się po najechaniu (i po przejściu klawiszem Tab): Oferta, Sklepy, Producenci, Tajemniczy klient i Szkolenia (każde z drugą listą), Cennik. „Tajemniczy klient” jest też w głównym menu i też się rozwija.
 // Bieżąca zakładka jest wyróżniona na czerwono, tak jak w makiecie.
 const TK = ['/tajemniczy-klient/', '/uslugi/tajemniczy-klient-', '/uslugi/szkolenie-z-obslugi-klienta-'];
 const path = Astro.url.pathname;
@@ -25,8 +25,14 @@ const kids: Record<string, [string, string, string][]> = {
     ['/uslugi/szkolenie-z-obslugi-klienta-w-dziale-sprzedazy/', 'Szkolenie z obsługi klienta w dziale handlowym', 'wideo, online albo w Twojej firmie'],
   ],
 };
+// Druga rozwijana zakładka: „Tajemniczy klient” (badania i szkolenia).
+const tkMenu: [string, string, string][] = [
+  ['/tajemniczy-klient/', 'Jak działa tajemniczy klient', 'badanie i szkolenie w jednym miejscu'],
+  ...kids['/tajemniczy-klient/'],
+  ...kids['/tajemniczy-klient/#szkolenia'],
+];
 const links: [string, string, boolean][] = [
-  ['/tajemniczy-klient/', 'Tajemniczy klient', inTK], ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
+  ['/jak-pracuje/', 'Jak pracuję', path.startsWith('/jak-pracuje/')],
   ['/realizacje/', 'Realizacje', path.startsWith('/realizacje/')], ['/o-mnie/', 'O mnie', path.startsWith('/o-mnie/')],
   ['/blog/', 'Blog', path.startsWith('/blog/')], ['/media/', 'Media', path.startsWith('/media/')],
   ['/newsletter/', 'Newsletter', path.startsWith('/newsletter/')], ['/kontakt/', 'Kontakt', path.startsWith('/kontakt/')],
@@ -46,6 +52,12 @@ const off = 'text-underline-offset:4px';
     <div class="ddm2">{kids[href].map(([h, l, n]) => <a href={h} aria-current={path === h ? 'page' : undefined}>{l}<span class="m">{n}</span></a>)}</div>
   </div>
 ) : <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
+</div>
+</div>
+<div class="dd">
+<a href="/tajemniczy-klient/" aria-haspopup="true" aria-current={inTK ? 'page' : undefined} style={inTK ? on : off}>Tajemniczy klient <span aria-hidden="true" style="font-size:11px">▾</span></a>
+<div class="ddm">
+{tkMenu.map(([href, label, note]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{label}<span class="m">{note}</span></a>)}
 </div>
 </div>
 {links.map(([href, label, act]) => (
